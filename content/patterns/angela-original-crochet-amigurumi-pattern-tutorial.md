@@ -1,5 +1,5 @@
 ---
-title: "angela original crochet amigurumi pattern tutorial with step by step instructions for pink and purple hooded doll"
+title: "[angela original] angela original crochet amigurumi pattern tutorial with step by step instructions for pink and purple hooded doll"
 date: 2026-11-17T14:56:04+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]

@@ -1,5 +1,5 @@
 ---
-title: "crochet tote bag pattern with pink glitter yarn and beige base featuring a grid symbol chart for the body"
+title: "[pattern with] crochet tote bag pattern with pink glitter yarn and beige base featuring a grid symbol chart for the body"
 date: 2026-11-17T15:27:38+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]

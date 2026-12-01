@@ -1,5 +1,5 @@
 ---
-title: "crybaby angel crochet pattern"
+title: "[crybaby angel] crybaby angel crochet pattern"
 date: 2026-11-25T14:49:29+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

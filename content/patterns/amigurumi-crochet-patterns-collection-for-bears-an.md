@@ -1,5 +1,5 @@
 ---
-title: "amigurumi crochet patterns collection for bears and dolls"
+title: "[amigurumi crochet patterns] amigurumi crochet patterns collection for bears and dolls"
 date: 2026-11-24T14:36:30+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

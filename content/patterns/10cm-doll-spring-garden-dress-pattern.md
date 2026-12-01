@@ -1,5 +1,5 @@
 ---
-title: "10cm doll spring garden dress pattern"
+title: "[10cm doll] 10cm doll spring garden dress pattern"
 date: 2026-11-22T10:03:52+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

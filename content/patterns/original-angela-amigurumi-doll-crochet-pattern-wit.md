@@ -1,5 +1,5 @@
 ---
-title: "original angela amigurumi doll crochet pattern with pink hooded outfit and magic card"
+title: "[original angela] original angela amigurumi doll crochet pattern with pink hooded outfit and magic card"
 date: 2026-11-19T14:56:47+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]

@@ -1,5 +1,5 @@
 ---
-title: "handmade crochet triangle flower branch hairpin tutorial with pink petals and green leaves"
+title: "[triangle flower] handmade crochet triangle flower branch hairpin tutorial with pink petals and green leaves"
 date: 2026-11-22T09:52:22+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

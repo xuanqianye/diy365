@@ -1,5 +1,5 @@
 ---
-title: "besplatnyi master klass po viazaniiu kriuckom miloi lama i alpaki iz pliusevoi priazi s iarkim cvetnym kovrikom posagovaia instrukciia ot ol"
+title: "[miloi lama] besplatnyi master klass po viazaniiu kriuckom miloi lama i alpaki iz pliusevoi priazi s iarkim cvetnym kovrikom posagovaia instrukciia ot ol"
 date: 2026-12-01T12:56:49+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Russian"]

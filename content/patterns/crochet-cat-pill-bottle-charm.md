@@ -1,5 +1,5 @@
 ---
-title: "crochet cat pill bottle charm"
+title: "[charm] crochet cat pill bottle charm"
 date: 2026-11-24T15:37:57+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

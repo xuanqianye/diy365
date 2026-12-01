@@ -1,5 +1,5 @@
 ---
-title: "detailed amigurumi princess elowen crochet pattern with step by step instructions for pink dress and yellow hair"
+title: "[detailed amigurumi] detailed amigurumi princess elowen crochet pattern with step by step instructions for pink dress and yellow hair"
 date: 2026-11-19T14:15:29+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]

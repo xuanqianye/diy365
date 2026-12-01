@@ -1,5 +1,5 @@
 ---
-title: "crochet doll dress patterns with cherry and bow designs"
+title: "[crochet doll dress] crochet doll dress patterns with cherry and bow designs"
 date: 2026-11-24T15:37:57+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

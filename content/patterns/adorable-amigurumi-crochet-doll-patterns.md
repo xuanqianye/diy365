@@ -1,5 +1,5 @@
 ---
-title: "adorable amigurumi crochet doll patterns"
+title: "[adorable amigurumi crochet] adorable amigurumi crochet doll patterns"
 date: 2026-11-22T10:03:52+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

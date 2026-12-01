@@ -1,5 +1,5 @@
 ---
-title: "handmade crochet flower hair stick with pink petals green leaves and pearl centers for elegant updo styling"
+title: "[flower hair] handmade crochet flower hair stick with pink petals green leaves and pearl centers for elegant updo styling"
 date: 2026-11-22T09:52:22+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

@@ -1,5 +1,5 @@
 ---
-title: "amigurumi wolf pattern with grey and orange details"
+title: "[amigurumi wolf] amigurumi wolf pattern with grey and orange details"
 date: 2026-11-24T14:51:13+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

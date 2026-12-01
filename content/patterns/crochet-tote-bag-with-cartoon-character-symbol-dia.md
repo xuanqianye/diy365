@@ -1,5 +1,5 @@
 ---
-title: "crochet tote bag with cartoon character symbol diagram pattern"
+title: "[with cartoon] crochet tote bag with cartoon character symbol diagram pattern"
 date: 2026-11-17T15:27:38+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]

@@ -1,5 +1,5 @@
 ---
-title: "grey wolf amigurumi crochet pattern with hat"
+title: "[grey wolf] grey wolf amigurumi crochet pattern with hat"
 date: 2026-11-26T11:55:02+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

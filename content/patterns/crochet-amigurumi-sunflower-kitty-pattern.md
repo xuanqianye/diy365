@@ -1,5 +1,5 @@
 ---
-title: "crochet amigurumi sunflower kitty pattern"
+title: "[amigurumi sunflower] crochet amigurumi sunflower kitty pattern"
 date: 2026-11-24T15:37:57+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Chinese Pattern"]

@@ -1,5 +1,5 @@
 ---
-title: "handmade princess amigurumi doll crochet pattern with detailed stitch abbreviations and assembly instructions"
+title: "[handmade princess] handmade princess amigurumi doll crochet pattern with detailed stitch abbreviations and assembly instructions"
 date: 2026-11-19T14:29:45+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade"]
