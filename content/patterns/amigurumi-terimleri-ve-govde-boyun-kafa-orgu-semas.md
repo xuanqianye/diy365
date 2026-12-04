@@ -1,10 +1,10 @@
 ---
 title: "amigurumi terimleri ve govde boyun kafa orgu semasi"
-date: 2026-12-04T17:02:04+08:00
+date: 2026-12-04T17:03:08+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/0358kQEiEJ3lnJDI0Ld74x.jpg
 pinImage: ["https://pic1.imgdd.cc/i/0358kQEiEJ3lnJDI0Ld74x.jpg", "https://pic1.imgdd.cc/i/0358kQFbt7Q15XozyhJ4Zv.jpg", "https://pic1.imgdd.cc/i/0358kQHMZrrcrzlWa6bxvo.jpg", "https://pic1.imgdd.cc/i/0358kQIeDyWw4l469veNdg.jpg", "https://pic1.imgdd.cc/i/0358kQKbO3NBh2kwWhuVzx.jpg", "https://pic1.imgdd.cc/i/0358kQNYSIfeZWy2ms4Vjk.jpg", "https://pic1.imgdd.cc/i/0358kQPEezh0FcJcYSP5oD.jpg", "https://pic1.imgdd.cc/i/0358kQR3LnPl3xkulPu5gO.jpg", "https://pic1.imgdd.cc/i/0358kQS0E2K89odpAG1jOz.jpg", "https://pic1.imgdd.cc/i/0358kQT5mRRfkm6sySjndH.jpg", "https://pic1.imgdd.cc/i/0358kQU1OUwLIcg4aPGtBb.jpg", "https://pic1.imgdd.cc/i/0358kQV649wPZubgvb7eTG.jpg", "https://pic1.imgdd.cc/i/0358kQWa5VSInBixz3rOVV.jpg", "https://pic1.imgdd.cc/i/0358kQXbe1ugMQcM9JmTqj.jpg", "https://pic1.imgdd.cc/i/0358kQaaNIXvPwETTVAreV.jpg", "https://pic1.imgdd.cc/i/0358kQcBhipcdqDmngxQcw.jpg", "https://pic1.imgdd.cc/i/0358kQdRIROUchyKAH7k2H.jpg", "https://pic1.imgdd.cc/i/0358kQeaMeJrOIwroh4izt.jpg", "https://pic1.imgdd.cc/i/0358kQfqjX2aG6zoPpUGn2.jpg", "https://pic1.imgdd.cc/i/0358kQh1GGmRH8YwKCGoPx.jpg", "https://pic1.imgdd.cc/i/0358kQiBCUP9oZ81Ikq17m.jpg", "https://pic1.imgdd.cc/i/0358kQjqQhjEdktj3iuWW0.jpg", "https://pic1.imgdd.cc/i/0358kQkz6WKteeynQRpp8R.jpg", "https://pic1.imgdd.cc/i/0358kQmoHPnV0olZ01wwNB.jpg", "https://pic1.imgdd.cc/i/0358kQo4qidw6iakNsazzX.jpg", "https://pic1.imgdd.cc/i/0358kQq18kwhETnLoU8oO8.jpg", "https://pic1.imgdd.cc/i/0358kQrCRfNFsbzCQyjfC8.jpg", "https://pic1.imgdd.cc/i/0358kQsDJqR3uci4jmx84x.jpg", "https://pic1.imgdd.cc/i/0358kQtNePJEnWK0LCnaH1.jpg", "https://pic1.imgdd.cc/i/0358kQuwXuJgg7h2cc4ygD.jpg", "https://pic1.imgdd.cc/i/0358kQwi78SIdhgyBzeQ4O.jpg", "https://pic1.imgdd.cc/i/0358kQy2O5eLKJAKmOaJzJ.jpg"]
 slug: amigurumi-terimleri-ve-govde-boyun-kafa-orgu-semas
-draft: true
+draft: false
 ---
