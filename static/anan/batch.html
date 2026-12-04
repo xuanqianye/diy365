@@ -288,7 +288,7 @@
         return gh("/repos/" + REPO + "/git/commits", {
           method: "POST",
           body: JSON.stringify({
-            message: "batch publish " + PUB.length + " patterns via /anan/batch",
+            message: "[CI Skip] batch publish " + PUB.length + " patterns via /anan/batch",
             tree: data.treeSha,
             parents: [data.ctx.commitSha]
           })

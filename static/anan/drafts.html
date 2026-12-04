@@ -449,7 +449,7 @@
       var c = await gh("/repos/" + REPO + "/git/commits", {
         method: "POST",
         body: JSON.stringify({
-          message: "publish " + targets.length + " drafts via /anan/drafts",
+          message: "[CI Skip] publish " + targets.length + " drafts via /anan/drafts",
           tree: treeSha,
           parents: [commitSha]
         })

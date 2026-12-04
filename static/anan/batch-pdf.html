@@ -1137,7 +1137,7 @@
         return gh("/repos/" + REPO + "/git/commits", {
           method: "POST",
           body: JSON.stringify({
-            message: "batch " + (MODE === "folder" ? "folder images" : "PDF") +
+            message: "[CI Skip] batch " + (MODE === "folder" ? "folder images" : "PDF") +
               " drafts " + ready.length + " patterns via /anan/batch-pdf",
             tree: data.treeSha,
             parents: [data.ctx.commitSha]
