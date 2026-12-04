@@ -26,6 +26,9 @@
     #preview { margin-top:12px; }
     .pv { background:#fff; border:1px solid var(--bd); border-radius:8px; padding:8px 10px; margin-bottom:6px; font-size:.85rem; }
     .pv b { color:var(--pd); }
+    .pv.dup { border-color:#e5a900; background:#fffbeb; }
+    .pv.dup b::after { content:" ⚠ 疑似重复"; color:#b47a00; font-size:.8em; }
+    .pv.skip { opacity:.55; text-decoration:line-through; }
     .ok { color:#2e9e5b; } .err { color:#d6453d; }
     a { color:var(--pd); }
   </style>
@@ -67,6 +70,8 @@
   var API = "https://api.github.com";
   var TOKEN = null;
   var PARSED = [];
+  var EXISTING = [];   // 全站已有文章的短链接列表（用于发布前查重）
+  var SKIP = {};       // 被标记为重复、发布时跳过的行
 
   var $ = function (id) { return document.getElementById(id); };
   function log(msg, cls) {
@@ -159,16 +164,73 @@
       });
   }
 
+  /* ---------- 发布前查重（防同一图解用不同标题重复入库） ---------- */
+  // 规范化标题：小写、只留字母数字和空格、取前 5 个词做签名。
+  // 仓库里的 slug 由标题前 40 字符生成，约等于前 5 个词；重复文章的 slug 前缀一致。
+  // 注意：签名只用于「警告」，不强制跳过——不同图解也可能共享开头（如 "vykroika i master klass"）。
+  function titleSig(s) {
+    var w = String(s || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim().split(" ");
+    return w.slice(0, 5).join(" ");
+  }
+  // 拉全站已有文章短链接（git tree 一次拿全，不用逐篇下载）
+  function loadExisting() {
+    TOKEN = detectToken();
+    if (!TOKEN) return Promise.resolve(false);
+    return gh("/repos/" + REPO + "/git/trees/" + BRANCH + "?recursive=1").then(function (tree) {
+      EXISTING = (tree.tree || [])
+        .filter(function (x) { return /^content\/patterns\/.*\.md$/.test(x.path); })
+        .map(function (x) { return x.path.replace(/^content\/patterns\//, "").replace(/\.md$/, ""); });
+      log("✓ 已加载全站 " + EXISTING.length + " 篇已有文章，用于查重");
+      return true;
+    }).catch(function (e) {
+      log("⚠ 查重数据加载失败（" + e.message + "），本次发布不做查重", "err");
+      return false;
+    });
+  }
+  function markDuplicates() {
+    var sigs = {};
+    EXISTING.forEach(function (slug) {
+      // 去掉日期/序号后缀还原签名：slug 形如 xxx-2026-12-04 或 xxx-2
+      var base = slug.replace(/-(20\d{2}-\d{2}-\d{2}|[a-z0-9]{6,8})$/i, "")
+                     .replace(/-\d+$/, "").replace(/-/g, " ");
+      var sig = titleSig(base);
+      if (sig.length > 12) (sigs[sig] = sigs[sig] || []).push(slug);
+    });
+    PARSED.forEach(function (a, i) {
+      var sig = titleSig(a.title);
+      var hit = sigs[sig] || [];
+      // 本批次内部也查重
+      for (var j = 0; j < i; j++) {
+        if (titleSig(PARSED[j].title) === sig) hit.push(PARSED[j].title);
+      }
+      a._dup = hit.slice(0, 3);
+      // 只高亮警告，不强制跳过：标题签名只是「可能重复」，不同图解也可能共享开头。
+      // 用户需要自己点条目确认是否跳过。
+    });
+  }
+
   function renderPreview() {
     var box = $("preview");
     box.innerHTML = "";
     if (!PARSED.length) { box.innerHTML = '<div class="pv">没有解析到任何文章，请检查格式。</div>'; return; }
     PARSED.forEach(function (a, i) {
       var d = document.createElement("div");
-      d.className = "pv";
+      d.className = "pv" + (a._dup && a._dup.length ? " dup" : "") + (SKIP[i] ? " skip" : "");
+      var dupTip = (a._dup && a._dup.length) ? "<br><span style='color:#b47a00'>⚠ 已有相似文章：" + escapeHtml(a._dup.join(" / ")) +
+        " ｜ " + (SKIP[i] ? "已跳过，点此恢复发布" : "确认不重复？点此跳过") + "</span>" : "";
       d.innerHTML = "<b>" + (i + 1) + ". " + escapeHtml(a.title) + "</b> ｜ 封面:" +
         (a.cover ? "有" : "（用首图）") + " ｜ 步骤图:" + a.steps.length + " ｜ 分类:" +
-        (a.cats.join(",") || "—") + " ｜ 短链:" + (a.slug || "（标题生成）");
+        (a.cats.join(",") || "—") + " ｜ 短链:" + (a.slug || "（标题生成）") + dupTip;
+      if (a._dup && a._dup.length) {
+        d.style.cursor = "pointer";
+        d.title = "点击切换是否发布这一篇";
+        (function (idx, el) {
+          el.addEventListener("click", function () {
+            SKIP[idx] = !SKIP[idx];
+            renderPreview();
+          });
+        })(i, d);
+      }
       box.appendChild(d);
     });
   }
@@ -181,11 +243,16 @@
     if (!TOKEN) { log("❌ 未找到 GitHub Token：请先登录 Decap 后台，或在本页手动粘贴 Token。", "err"); return; }
     if (!PARSED.length) { log("❌ 没有可发布的文章，请先「解析预览」。", "err"); return; }
 
+    var PUB = [];
+    PARSED.forEach(function (a, i) { if (!SKIP[i]) { a._idx = i; PUB.push(a); } });
+    var skipped = PARSED.length - PUB.length;
+    if (!PUB.length) { log("❌ 全部被标记为疑似重复，没有可发布的文章。点黄色条目可取消跳过。", "err"); return; }
+
     $("pubBtn").disabled = true;
-    log("开始：准备生成 " + PARSED.length + " 篇图解…");
+    log("开始：准备生成 " + PUB.length + " 篇图解" + (skipped ? "（跳过 " + skipped + " 篇疑似重复）" : "") + "…");
 
     var used = {};
-    PARSED.forEach(function (a, i) { a.filename = slugify(a, i, used); a.md = buildMd(a); });
+    PUB.forEach(function (a) { a.filename = slugify(a, a._idx, used); a.md = buildMd(a); });
 
     gh("/repos/" + REPO + "/git/refs/heads/" + BRANCH)
       .then(function (ref) {
@@ -196,8 +263,8 @@
         });
       })
       .then(function (ctx) {
-        log("正在上传 " + PARSED.length + " 个文件内容…");
-        return Promise.all(PARSED.map(function (a) {
+        log("正在上传 " + PUB.length + " 个文件内容…");
+        return Promise.all(PUB.map(function (a) {
           return gh("/repos/" + REPO + "/git/blobs", {
             method: "POST",
             body: JSON.stringify({ content: b64(a.md), encoding: "base64" })
@@ -221,7 +288,7 @@
         return gh("/repos/" + REPO + "/git/commits", {
           method: "POST",
           body: JSON.stringify({
-            message: "batch publish " + PARSED.length + " patterns via /anan/batch",
+            message: "batch publish " + PUB.length + " patterns via /anan/batch",
             tree: data.treeSha,
             parents: [data.ctx.commitSha]
           })
@@ -235,8 +302,8 @@
         });
       })
       .then(function () {
-        log("✅ 已提交 " + PARSED.length + " 篇文章，GitHub Actions 会自动构建并部署。", "ok");
-        PARSED.forEach(function (a) {
+        log("✅ 已提交 " + PUB.length + " 篇文章，GitHub Actions 会自动构建并部署。", "ok");
+        PUB.forEach(function (a) {
           log("   • " + a.title + "  →  /patterns/" + encodeURIComponent(a.filename) + "/", "ok");
         });
         log("部署通常 1–3 分钟，稍后到线上查看；如未出现请确认 Actions 运行状态。");
@@ -250,13 +317,21 @@
 
   $("parseBtn").addEventListener("click", function () {
     PARSED = parse($("data").value);
+    SKIP = {};
     renderPreview();
     $("pubBtn").disabled = !PARSED.length;
-    log("解析完成：共 " + PARSED.length + " 篇。确认无误后点「发布」。");
+    log("解析完成：共 " + PARSED.length + " 篇。正在检查是否与已有文章重复…");
+    loadExisting().then(function (ok) {
+      if (!ok) return;
+      markDuplicates();
+      renderPreview();
+      var dups = Object.keys(SKIP).length;
+      log("查重完成：" + (dups ? "发现 " + dups + " 篇标题相似（已标黄提醒，确认重复请点条目跳过）" : "未发现相似标题"), dups ? "err" : "ok");
+    });
   });
   $("pubBtn").addEventListener("click", publish);
   $("clearBtn").addEventListener("click", function () {
-    $("data").value = ""; $("preview").innerHTML = ""; PARSED = []; $("pubBtn").disabled = true; $("status").innerHTML = "";
+    $("data").value = ""; $("preview").innerHTML = ""; PARSED = []; SKIP = {}; $("pubBtn").disabled = true; $("status").innerHTML = "";
   });
 
   // 页面加载时尝试预读 token，给用户一个提示
