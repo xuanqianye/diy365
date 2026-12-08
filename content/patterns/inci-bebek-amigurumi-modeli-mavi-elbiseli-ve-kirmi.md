@@ -1,10 +1,10 @@
 ---
 title: "inci bebek amigurumi modeli mavi elbiseli ve kirmizi sepetli detayli kroko orgu bebek yapimi"
-date: 2026-12-08T15:20:57+08:00
+date: 2026-12-08T15:22:16+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/035AzhwkJCrv50eGP9V4f8.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035AzhwkJCrv50eGP9V4f8.jpg", "https://pic1.imgdd.cc/i/035Azhy3VWRY2DU2LetRVl.jpg", "https://pic1.imgdd.cc/i/035AzhzDM4b301NSHxCas7.jpg", "https://pic1.imgdd.cc/i/035Azi0WYbB7h3Kp5nj1T7.jpg", "https://pic1.imgdd.cc/i/035Azi1zD6hqz7v0YMsboF.jpg", "https://pic1.imgdd.cc/i/035Azi3OGJNNWCfdwHhFpj.jpg", "https://pic1.imgdd.cc/i/035Azi4u2NiPRR2dUS1amP.jpg", "https://pic1.imgdd.cc/i/035Azi7FTm2H2OwWulagoh.jpg", "https://pic1.imgdd.cc/i/035Azi8av9mfMzc9zYgUgT.jpg", "https://pic1.imgdd.cc/i/035AziAB4xlBJtmb9DSY19.jpg", "https://pic1.imgdd.cc/i/035AziCskaluT40PAXkqto.jpg", "https://pic1.imgdd.cc/i/035AziE0pvTdLWQQ0jDW3t.jpg", "https://pic1.imgdd.cc/i/035AziFGun2UIv52BiHjnZ.jpg", "https://pic1.imgdd.cc/i/035AziGtuRqJWr2G8lBpB0.jpg", "https://pic1.imgdd.cc/i/035AziICchMIWMgGboET3d.jpg", "https://pic1.imgdd.cc/i/035AziK7dxbYzVhZKUqkOM.jpg", "https://pic1.imgdd.cc/i/035AziLOhOjJrEeKR3VH74.jpg", "https://pic1.imgdd.cc/i/035AziPF2SqfvHTvf6V7TV.jpg", "https://pic1.imgdd.cc/i/035AziQVJWgH5d7mh3S2BY.jpg", "https://pic1.imgdd.cc/i/035AziS5fwd6PmQYoPoQji.jpg", "https://pic1.imgdd.cc/i/035AziTYKaXtQUEXKwbwgl.jpg", "https://pic1.imgdd.cc/i/035AziVEpHaTvr6m3KiQb1.jpg", "https://pic1.imgdd.cc/i/035AziWYDs2y2cnPO5ETfZ.jpg", "https://pic1.imgdd.cc/i/035AziXp5IwunbVPYC9wtm.jpg", "https://pic1.imgdd.cc/i/035AziZEip4yTHVifkZitZ.jpg", "https://pic1.imgdd.cc/i/035AziaX2wp0QNsNNx5NCK.jpg", "https://pic1.imgdd.cc/i/035AzibkCeFeI2vN9bUYVO.jpg", "https://pic1.imgdd.cc/i/035AzidfVtlq53bevmqzPF.jpg", "https://pic1.imgdd.cc/i/035AzifcINlPX2t2wb27kZ.jpg", "https://pic1.imgdd.cc/i/035AzihZGVVc3mkb4ARC0X.jpg", "https://pic1.imgdd.cc/i/035Azijj0kCjPXqyXLDEfK.jpg", "https://pic1.imgdd.cc/i/035Azil2zf76o7hm2AKJuM.jpg", "https://pic1.imgdd.cc/i/035AzilytSyQMig5tt8B5W.jpg"]
 slug: inci-bebek-amigurumi-modeli-mavi-elbiseli-ve-kirmi
-draft: true
+draft: false
 ---

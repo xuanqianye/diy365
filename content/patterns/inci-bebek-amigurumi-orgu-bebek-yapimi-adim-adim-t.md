@@ -1,10 +1,10 @@
 ---
 title: "inci bebek amigurumi orgu bebek yapimi adim adim turkce desen ve malzeme listesi"
-date: 2026-12-08T15:20:57+08:00
+date: 2026-12-08T15:22:16+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/035AzinKv5WSAwy1aeB7fW.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035AzinKv5WSAwy1aeB7fW.jpg", "https://pic1.imgdd.cc/i/035AziogGa58pj4UgjDL3Y.jpg", "https://pic1.imgdd.cc/i/035Azipt87qkNgcZgYHrOz.jpg", "https://pic1.imgdd.cc/i/035AzirXBvN3QLVhhZBM9L.jpg", "https://pic1.imgdd.cc/i/035Azisq0Fnhi0uHB9FK4J.jpg", "https://pic1.imgdd.cc/i/035Aziu5V4VUwIco0Zzoz8.jpg", "https://pic1.imgdd.cc/i/035AzivbZRw37S5i2Hnxsm.jpg", "https://pic1.imgdd.cc/i/035Aziwv45AIFJ8fUDKk3d.jpg", "https://pic1.imgdd.cc/i/035Aziy9yYSKEsXxaPq0fA.jpg", "https://pic1.imgdd.cc/i/035AzizRuFeytL4IrpA2ME.jpg", "https://pic1.imgdd.cc/i/035Azj0tCUbDfeQOowPYoR.jpg", "https://pic1.imgdd.cc/i/035Azj1vLQxirYPNIUimtB.jpg", "https://pic1.imgdd.cc/i/035Azj3dz0hmitvWifpZSP.jpg", "https://pic1.imgdd.cc/i/035Azj4tHrQJvmev6N4VH9.jpg", "https://pic1.imgdd.cc/i/035Azj6wCzOjhYNZb9QZlF.jpg", "https://pic1.imgdd.cc/i/035Azj88g8qCvpwgLCY9Ib.jpg", "https://pic1.imgdd.cc/i/035Azj9GrsVYipiVSThfeT.jpg", "https://pic1.imgdd.cc/i/035AzjAawlGA8apfsmO7wE.jpg", "https://pic1.imgdd.cc/i/035AzjBvzrUYuhGuWaQ1lm.jpg", "https://pic1.imgdd.cc/i/035AzjDMno4VfyUDq0AlSJ.jpg", "https://pic1.imgdd.cc/i/035AzjEb7uQrHcG6Pv9fau.jpg", "https://pic1.imgdd.cc/i/035AzjFvh97vKsfa1iwBh9.jpg", "https://pic1.imgdd.cc/i/035AzjHC4O0eoqBk8RrKmz.jpg", "https://pic1.imgdd.cc/i/035AzjIKwFHDuc50o8PLXJ.jpg", "https://pic1.imgdd.cc/i/035AzjKW2l2WLgqFvdx0mh.jpg", "https://pic1.imgdd.cc/i/035AzjLkf5Sq7tiOx5vcrj.jpg", "https://pic1.imgdd.cc/i/035AzjNvfmdW158nLrJifN.jpg", "https://pic1.imgdd.cc/i/035AzjP5c8jzb4CZW9vKFh.jpg", "https://pic1.imgdd.cc/i/035AzjQRdrL2Vc4jV1y6j9.jpg", "https://pic1.imgdd.cc/i/035AzjRbyLmpjZAzqTahVu.jpg", "https://pic1.imgdd.cc/i/035AzjSmIr4LtvL19yNnXz.jpg", "https://pic1.imgdd.cc/i/035AzjWUkKjVW0TK9VLp0x.jpg"]
 slug: inci-bebek-amigurumi-orgu-bebek-yapimi-adim-adim-t
-draft: true
+draft: false
 ---
