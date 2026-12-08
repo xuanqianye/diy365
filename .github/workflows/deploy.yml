@@ -23,6 +23,15 @@ on:
     branches: [main]
   workflow_dispatch:   # 保留手动触发，方便首次运行 / 调试
 
+# 防并发竞态：发布流程是两次独立提交（upload.html 图片草稿 → drafts.html
+# 发布文章），若两次 Actions 同时跑，后完成的可能 checkout 到旧快照，
+# 其 wrangler 部署会抢走生产别名，导致刚发的文章"前端不显示"。
+# concurrency 让同一分支的部署串行：cancel-in-progress=false 保证不丢部署，
+# 后排队的那次会在前一次跑完后 checkout 最新 commit，最终别名落在内容最全的部署上。
+concurrency:
+  group: diy365-pages-deploy-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: read
   deployments: write
