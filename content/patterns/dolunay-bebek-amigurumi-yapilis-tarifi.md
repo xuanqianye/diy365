@@ -1,10 +1,10 @@
 ---
 title: "dolunay bebek amigurumi yapilis tarifi"
-date: 2026-12-08T13:54:37+08:00
+date: 2026-12-08T13:55:53+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/035AxfxTCKUVwFju7IlCIW.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035AxfxTCKUVwFju7IlCIW.jpg", "https://pic1.imgdd.cc/i/035Axfye0sSe1nUIdL03cW.jpg", "https://pic1.imgdd.cc/i/035Axfzr4iTXwvqy4RYall.jpg", "https://pic1.imgdd.cc/i/035Axg0wX9vADTgkBaiUwc.jpg", "https://pic1.imgdd.cc/i/035Axg1yBSNIwku8bJ2YMW.jpg", "https://pic1.imgdd.cc/i/035Axg3Al6HQEJFzNtDNJY.jpg", "https://pic1.imgdd.cc/i/035Axg5hVQhJLW9VYqIItd.jpg", "https://pic1.imgdd.cc/i/035Axg724ZYSS0p5guGdSt.jpg", "https://pic1.imgdd.cc/i/035Axg8MLf1UkGjr1GnitT.jpg", "https://pic1.imgdd.cc/i/035Axg9dn2RdRGtBR2KUq7.jpg", "https://pic1.imgdd.cc/i/035AxgAw7H85KUNrvaK0MD.jpg", "https://pic1.imgdd.cc/i/035AxgBzid6aArhpR9FRdj.jpg", "https://pic1.imgdd.cc/i/035AxgDBu7P0FkLTMWmuPM.jpg", "https://pic1.imgdd.cc/i/035AxgEQuRyv9QvmIWtzmu.jpg", "https://pic1.imgdd.cc/i/035AxgFbp9wceirvFbWx9B.jpg", "https://pic1.imgdd.cc/i/035AxgGpBCBgfv9IxrABU8.jpg", "https://pic1.imgdd.cc/i/035AxgHtxEvpo9hCmGYxtj.jpg", "https://pic1.imgdd.cc/i/035AxgJA8Al17AWii25UfZ.jpg", "https://pic1.imgdd.cc/i/035AxgKIVoyDBjOStkXARq.jpg", "https://pic1.imgdd.cc/i/035AxgLgOSBApYBi3tLPGE.jpg", "https://pic1.imgdd.cc/i/035AxgN2PwiqpbHKeHlrHT.jpg", "https://pic1.imgdd.cc/i/035AxgOhGQ8NzzXasoCE8e.jpg", "https://pic1.imgdd.cc/i/035AxgPy7hjDz0G5Q0Atg9.jpg", "https://pic1.imgdd.cc/i/035AxgRJZ6P0agdMF3lsa5.jpg", "https://pic1.imgdd.cc/i/035AxgSh9fqjTvFCvceIY4.jpg", "https://pic1.imgdd.cc/i/035AxgUl35dMRXtF1UychK.jpg", "https://pic1.imgdd.cc/i/035AxgVx8DeTtIPfr576PA.jpg", "https://pic1.imgdd.cc/i/035AxgXjNt7J763eLIG5tW.jpg", "https://pic1.imgdd.cc/i/035AxgZ4X33x5kbv3PZkMA.jpg", "https://pic1.imgdd.cc/i/035AxgaNpgWL5vtmZXxOEa.jpg", "https://pic1.imgdd.cc/i/035AxgbXlnUVNv7hplSVLK.jpg", "https://pic1.imgdd.cc/i/035Axgcphegq45g2VycPLX.jpg", "https://pic1.imgdd.cc/i/035Axgdzw2bz1oEub0PURY.jpg", "https://pic1.imgdd.cc/i/035AxgfK7FrxPaY1aizYKX.jpg", "https://pic1.imgdd.cc/i/035AxggVi8FBg6VjhjFEwN.jpg"]
 slug: dolunay-bebek-amigurumi-yapilis-tarifi
-draft: true
+draft: false
 ---
