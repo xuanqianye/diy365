@@ -1,0 +1,10 @@
+---
+title: "pafuli amigurumi pattern part 3 head and hair tutorial"
+date: 2026-12-09T17:45:13+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
+cover: https://pic1.imgdd.cc/i/035BcfRNFPVCAbX8zp8Zx2.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035BcfRNFPVCAbX8zp8Zx2.jpg", "https://pic1.imgdd.cc/i/035BcfSFpucimIo2660s6e.jpg", "https://pic1.imgdd.cc/i/035BcfTIkqol9w5JlETcHH.jpg", "https://pic1.imgdd.cc/i/035BcfUCDfIOUggF7OoQkD.jpg", "https://pic1.imgdd.cc/i/035BcfVrkFwORnqtBw7gfy.jpg", "https://pic1.imgdd.cc/i/035BcfWt0jgYRJfvaCTjrz.jpg", "https://pic1.imgdd.cc/i/035BcfXoKUdwfyxH40aDRx.jpg", "https://pic1.imgdd.cc/i/035BcfYmxiP5bd6hP7KT5b.jpg", "https://pic1.imgdd.cc/i/035BcfZhJ76ulT9FeGILp5.jpg", "https://pic1.imgdd.cc/i/035BcfabkC5BuFA7c0mnEO.jpg", "https://pic1.imgdd.cc/i/035BcfeWxTHL4ALxP7G1c6.jpg", "https://pic1.imgdd.cc/i/035BcfgaAiMLI8mDLweCL3.jpg", "https://pic1.imgdd.cc/i/035BcfhQVzbYEbnwqAx7i7.jpg", "https://pic1.imgdd.cc/i/035Bcfiz1Wvk8nFBZor3hn.jpg", "https://pic1.imgdd.cc/i/035Bcfjq3GrpaKjvzPfA1M.jpg", "https://pic1.imgdd.cc/i/035Bcfkkge8EsQ73LQTydt.jpg", "https://pic1.imgdd.cc/i/035BcfmLEwPgCgHIArvV8D.jpg", "https://pic1.imgdd.cc/i/035BcfnGejD79ownCn9TL4.jpg", "https://pic1.imgdd.cc/i/035BcfoGMOeudUv35CV9kL.jpg", "https://pic1.imgdd.cc/i/035BcfpKqImEJ3OPfrgiyp.jpg", "https://pic1.imgdd.cc/i/035BcfqjJ0OJcH2AtKIbN9.jpg", "https://pic1.imgdd.cc/i/035BcfsRYunmULtqB3WT13.jpg", "https://pic1.imgdd.cc/i/035BcfvyavnAVdlw36VxRV.jpg", "https://pic1.imgdd.cc/i/035BcfxEmLKeDTg1oQHxLb.jpg", "https://pic1.imgdd.cc/i/035BcfyIlx88SiVgKijhTL.jpg", "https://pic1.imgdd.cc/i/035Bcfzm0mjLcUGRNk28Hg.jpg", "https://pic1.imgdd.cc/i/035Bcg0yI3jOkZT4JHTVwo.jpg", "https://pic1.imgdd.cc/i/035Bcg1ovv0tZjJ09ic57B.jpg", "https://pic1.imgdd.cc/i/035Bcg3W11lbDmav378Q1n.jpg", "https://pic1.imgdd.cc/i/035Bcg4Sb6MvgDOXIIY4RY.jpg", "https://pic1.imgdd.cc/i/035Bcg6TrMW9Q91e0yPJHE.jpg", "https://pic1.imgdd.cc/i/035Bcg7VK2HrZq09uxSmR3.jpg", "https://pic1.imgdd.cc/i/035Bcg8amN80SKNhgGEZTf.jpg"]
+slug: pafuli-amigurumi-pattern-part-3-head-and-hair-tuto
+draft: true
+---
