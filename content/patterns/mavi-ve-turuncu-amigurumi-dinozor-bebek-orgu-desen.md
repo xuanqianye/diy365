@@ -1,10 +1,10 @@
 ---
 title: "mavi ve turuncu amigurumi dinozor bebek orgu deseni ve yapim talimatlari"
-date: 2026-12-09T16:55:30+08:00
+date: 2026-12-09T16:59:01+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/035Bau6OkRmKYpqXltPUac.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035Bau6OkRmKYpqXltPUac.jpg", "https://pic1.imgdd.cc/i/035Bau7FU5RdjR4PfLzeyW.jpg", "https://pic1.imgdd.cc/i/035Bau86JlOwaaHoy5tx0k.jpg", "https://pic1.imgdd.cc/i/035Bau90Ml2O6laiGaqsAJ.jpg", "https://pic1.imgdd.cc/i/035Bau9rUZOeQuid7pwZJp.jpg", "https://pic1.imgdd.cc/i/035BauAnyvKMjbR95CiGOz.jpg", "https://pic1.imgdd.cc/i/035BauBfCmaEB4LnzMhznH.jpg", "https://pic1.imgdd.cc/i/035BauD9oHn9C4osL1SeX2.jpg", "https://pic1.imgdd.cc/i/035BauDytQOTpWOWVGj6U2.jpg", "https://pic1.imgdd.cc/i/035BauEoSZRShhy6KJKQwk.jpg", "https://pic1.imgdd.cc/i/035BauIIfdQ5B2xwc79o9S.jpg", "https://pic1.imgdd.cc/i/035BauJ88enPZ4LSxJgBFk.jpg", "https://pic1.imgdd.cc/i/035BauJzAQuxMQngk5Uqcs.jpg", "https://pic1.imgdd.cc/i/035BauKp1erdhbZuMO3CcE.jpg", "https://pic1.imgdd.cc/i/035BauLiUsBsA0G47PPCQu.jpg", "https://pic1.imgdd.cc/i/035BauNZE6J66TepED7j8e.jpg", "https://pic1.imgdd.cc/i/035BauOUwEA0amFiHgNLTG.jpg", "https://pic1.imgdd.cc/i/035BauPlzeMlQeHc56VGkB.jpg", "https://pic1.imgdd.cc/i/035BauQdbn1qRldFi4tLzT.jpg", "https://pic1.imgdd.cc/i/035BauRaTx7n5WzZ0VtDNh.jpg", "https://pic1.imgdd.cc/i/035BauTGmtyCFC3ogDeMTS.jpg", "https://pic1.imgdd.cc/i/035BauUZ76EKhagaiufmMw.jpg", "https://pic1.imgdd.cc/i/035BauVQ8d6iU92zApuKVf.jpg", "https://pic1.imgdd.cc/i/035BauWFJoAguQRInPejMg.jpg", "https://pic1.imgdd.cc/i/035BauX4mphyg92BVxmruZ.jpg", "https://pic1.imgdd.cc/i/035BauZ8IBrPqepQyof6IT.jpg", "https://pic1.imgdd.cc/i/035Baua232PFSGmcZwkHNR.jpg", "https://pic1.imgdd.cc/i/035Bauaqq87gJcVpH0SW7a.jpg", "https://pic1.imgdd.cc/i/035BaucuLNM8TV7OXTkkKz.jpg", "https://pic1.imgdd.cc/i/035BaudkmsA6fnz9Zq0PMT.jpg", "https://pic1.imgdd.cc/i/035BauexeCyR1YOjBBPGSj.jpg", "https://pic1.imgdd.cc/i/035Baugb1ymMIjDvfpLdj8.jpg", "https://pic1.imgdd.cc/i/035BauiZGmO0msYr4au2Ix.jpg", "https://pic1.imgdd.cc/i/035Bauk8YTg3VvETGueF0t.jpg", "https://pic1.imgdd.cc/i/035BaulIaiZkBuLs2vfaFa.jpg", "https://pic1.imgdd.cc/i/035Baum7lk15WcPBlMm1F0.jpg", "https://pic1.imgdd.cc/i/035Baumzm8vjwjMPHZLleY.jpg"]
 slug: mavi-ve-turuncu-amigurumi-dinozor-bebek-orgu-desen
-draft: true
+draft: false
 ---
