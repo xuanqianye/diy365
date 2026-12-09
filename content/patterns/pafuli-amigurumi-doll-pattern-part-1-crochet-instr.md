@@ -1,10 +1,10 @@
 ---
 title: "pafuli amigurumi doll pattern part 1 crochet instructions for arms and legs"
-date: 2026-12-09T17:45:13+08:00
+date: 2026-12-09T17:52:29+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Turkish"]
 cover: https://pic1.imgdd.cc/i/035BcenvB7lyf1w3PLwFKq.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035BcenvB7lyf1w3PLwFKq.jpg", "https://pic1.imgdd.cc/i/035Bcep2mI4dy2OJ6Hp4cc.jpg", "https://pic1.imgdd.cc/i/035BcepymMozjoPqb5rYaB.jpg", "https://pic1.imgdd.cc/i/035BceqtPajnW5KaNQh1hI.jpg", "https://pic1.imgdd.cc/i/035Bcerlu7ugcme31aGQ45.jpg", "https://pic1.imgdd.cc/i/035BcetlVmoocG5Bmi1ZBZ.jpg", "https://pic1.imgdd.cc/i/035BcevSn0aUyInEOHX52q.jpg", "https://pic1.imgdd.cc/i/035BcewKzHdRefYKVzmB1s.jpg", "https://pic1.imgdd.cc/i/035Bcex9BjbAxLTsJZA5CW.jpg", "https://pic1.imgdd.cc/i/035Bcey1gRRJ7ZQikMSwjK.jpg", "https://pic1.imgdd.cc/i/035BceyyMfYlfnlVqWK3N4.jpg", "https://pic1.imgdd.cc/i/035Bcf0dInBq15jn5ROmIA.jpg", "https://pic1.imgdd.cc/i/035Bcf1aNMEtXpebHXAnNh.jpg", "https://pic1.imgdd.cc/i/035Bcf2SBTjNip6uQJI5V0.jpg", "https://pic1.imgdd.cc/i/035Bcf3LMRtaLRvJATPKFU.jpg", "https://pic1.imgdd.cc/i/035Bcf4akzXN1cAul69g1m.jpg", "https://pic1.imgdd.cc/i/035Bcf5dyH5PMXwJO92QzY.jpg", "https://pic1.imgdd.cc/i/035Bcf7CTaiB84rrzDnOsD.jpg", "https://pic1.imgdd.cc/i/035Bcf94ZvjskuLrV8H5T2.jpg", "https://pic1.imgdd.cc/i/035BcfAgmpPKrpvH0onUyO.jpg", "https://pic1.imgdd.cc/i/035BcfBZ57pba6x3XCj2EV.jpg", "https://pic1.imgdd.cc/i/035BcfCWk4rGBRh0cH7dEO.jpg", "https://pic1.imgdd.cc/i/035BcfFEVIzjDcZ1yqPz1i.jpg", "https://pic1.imgdd.cc/i/035BcfGcrwkMC6lZQvnb0Z.jpg", "https://pic1.imgdd.cc/i/035BcfHS9FCWNPkODdqfml.jpg", "https://pic1.imgdd.cc/i/035BcfIOdQ9APPMGzoxt1k.jpg", "https://pic1.imgdd.cc/i/035BcfJGRetBNFt9n2i7y3.jpg", "https://pic1.imgdd.cc/i/035BcfK8pytqzul6Az056A.jpg", "https://pic1.imgdd.cc/i/035BcfMIHrWjyBREzqijVI.jpg", "https://pic1.imgdd.cc/i/035BcfNFAFDK3OGG8a0kDS.jpg", "https://pic1.imgdd.cc/i/035BcfOD0wl0YYKU2qFTYm.jpg", "https://pic1.imgdd.cc/i/035BcfP82mYnHWC0thcLcW.jpg", "https://pic1.imgdd.cc/i/035BcfQ3eiF8gelUfWx8la.jpg"]
 slug: pafuli-amigurumi-doll-pattern-part-1-crochet-instr
-draft: true
+draft: false
 ---
