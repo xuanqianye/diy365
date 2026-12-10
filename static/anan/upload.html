@@ -71,8 +71,8 @@
 </script>
 <div class="wrap">
   <h1>批量发布图解</h1>
-  <p style="background:#e7f7ee;border:1px solid #9ad6b4;color:#16653a;border-radius:8px;padding:8px 12px;font-size:.85rem;margin:0 0 12px"><strong>✅ 新版页面 v20261116i</strong>（修复了「拖文件夹被误判成散图、标题只剩 001」的问题）。如果你在别处看到的旧页面还有这个毛病，请用本页这个新地址 <code>/anan/upload.html</code>。</p>
-  <p class="sub">两种来源：<strong>PDF 文件</strong>（逐页裁剪上传）或 <strong>图片文件夹</strong>（webp 等原图直传、不切片）。每个 PDF / 每个文件夹生成一篇<strong>草稿</strong>。提交后请到 <a href="drafts.html?v=20261116i">草稿管理页 <code>/anan/drafts.html</code></a> 点「发布」或「全部发布」即可上线（<strong>推荐</strong>，直接改文件更可靠）。也可在 Decap 后台取消「草稿（不发布）」勾选，但后台的「已发布」状态可能显示不准。</p>
+  <p style="background:#e7f7ee;border:1px solid #9ad6b4;color:#16653a;border-radius:8px;padding:8px 12px;font-size:.85rem;margin:0 0 12px"><strong>✅ 新版页面 v20261210j</strong>（修复了「拖文件夹被误判成散图、标题只剩 001」；提交改为一次 Tree 请求，不再逐篇打 GitHub API，避免 403 限流）。如果你在别处看到的旧页面还有这个毛病，请用本页这个新地址 <code>/anan/upload.html</code>。</p>
+  <p class="sub">两种来源：<strong>PDF 文件</strong>（逐页裁剪上传）或 <strong>图片文件夹</strong>（webp 等原图直传、不切片）。每个 PDF / 每个文件夹生成一篇<strong>草稿</strong>。提交后请到 <a href="drafts.html?v=20261210j">草稿管理页 <code>/anan/drafts.html</code></a> 点「发布」或「全部发布」即可上线（<strong>推荐</strong>，直接改文件更可靠）。也可在 Decap 后台取消「草稿（不发布）」勾选，但后台的「已发布」状态可能显示不准。</p>
 
   <label for="token">GitHub Token（自动读取 Decap 登录态，失败再手动粘贴）</label>
   <input type="password" id="token" placeholder="ghp_xxx 或 github_pat_xxx（留空则尝试复用 Decap 登录态）" autocomplete="off" />
@@ -1078,16 +1078,38 @@
   }
 
   // ---- GitHub Git Tree API 一次性提交所有草稿 ----
-  function gh(path, opts) {
+  // v20261210j：GitHub 对短时间大量写请求会返回 403 "You have exceeded a secondary
+  // rate limit"，原来逐篇 POST /git/blobs 很容易撞上。这里统一加限流重试：
+  // 403 限流 / 429 / 5xx 自动退避重试，401/404/422 等业务错误不重试，直接报错。
+  function sleepMs(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
+  function gh(path, opts, attempt) {
     opts = opts || {};
-    var headers = { "Authorization": "token " + TOKEN, "Accept": "application/vnd.github+json" };
+    attempt = attempt || 0;
+    var headers = { "Authorization": "token " + TOKEN, "Accept": "application/vnd.github+json",
+                    "X-GitHub-Api-Version": "2022-11-28" };
     if (opts.body) headers["Content-Type"] = "application/json";
     return fetch(API + path, { method: opts.method || "GET", headers: headers, body: opts.body })
       .then(function (r) {
         return r.text().then(function (txt) {
-          if (!r.ok) throw new Error(path + " → " + r.status + " " + txt.slice(0, 200));
-          try { return JSON.parse(txt); } catch (e) { return txt; }
+          if (r.ok) { try { return JSON.parse(txt); } catch (e) { return txt; } }
+          var err = new Error(path + " → " + r.status + " " + txt.slice(0, 200));
+          err.status = r.status;
+          err.body = txt;
+          throw err;
         });
+      })
+      .catch(function (err) {
+        var msg = (err.body || err.message || "") + "";
+        var limited = err.status === 429 ||
+          (err.status === 403 && /secondary rate limit|rate limit|abuse detection/i.test(msg));
+        var serverErr = err.status >= 500;
+        if ((limited || serverErr) && attempt < 5) {
+          var wait = Math.min(60000, (limited ? 8000 : 2000) * Math.pow(2, attempt));
+          log("⏳ GitHub " + (limited ? "限流" : "服务错误") + "，等待 " + Math.round(wait / 1000) +
+              " 秒重试（第 " + (attempt + 1) + "/5 次）… 已处理完的图片不用重传。", "warn");
+          return sleepMs(wait).then(function () { return gh(path, opts, attempt + 1); });
+        }
+        throw err;
       });
   }
 
@@ -1116,23 +1138,19 @@
         });
       })
       .then(function (ctx) {
-        log("正在上传 " + ready.length + " 个文件内容…");
-        return Promise.all(ready.map(function (a) {
-          return gh("/repos/" + REPO + "/git/blobs", {
-            method: "POST",
-            body: JSON.stringify({ content: b64(a.md), encoding: "base64" })
-          }).then(function (b) { return { path: "content/patterns/" + a.filename + ".md", sha: b.sha }; });
-        })).then(function (blobs) { return { ctx: ctx, blobs: blobs }; });
-      })
-      .then(function (data) {
-        log("正在创建新树（tree）…");
+        // v20261210j：原来这里逐篇 POST /git/blobs（250 篇 = 250 次写请求），
+        // 触发 GitHub secondary rate limit 403。Tree API 允许在 tree 条目里直接带
+        // content + encoding，GitHub 服务端一次请求就把全部 blob 写好，之后再建
+        // commit / 更新 ref，总共只有 5 次 API 调用，彻底绕开限流。
+        log("正在打包 " + ready.length + " 篇内容为一次 Tree 提交（不再逐篇上传）…");
+        var entries = ready.map(function (a) {
+          return { path: "content/patterns/" + a.filename + ".md", mode: "100644", type: "blob",
+                   content: b64(a.md), encoding: "base64" };
+        });
         return gh("/repos/" + REPO + "/git/trees", {
           method: "POST",
-          body: JSON.stringify({
-            base_tree: data.ctx.baseTree,
-            tree: data.blobs.map(function (b) { return { path: b.path, mode: "100644", type: "blob", sha: b.sha }; })
-          })
-        }).then(function (tree) { return { ctx: data.ctx, treeSha: tree.sha }; });
+          body: JSON.stringify({ base_tree: ctx.baseTree, tree: entries })
+        }).then(function (tree) { return { ctx: ctx, treeSha: tree.sha }; });
       })
       .then(function (data) {
         log("正在创建提交（一次提交包含全部草稿）…");
@@ -1164,6 +1182,9 @@
       })
       .catch(function (err) {
         log("❌ 提交失败：" + err.message, "err");
+        if (err.status === 403 || err.status === 429) {
+          log("提示：GitHub 限流尚未解除，等 5–10 分钟后再点一次「生成草稿并提交」即可；本页已处理的图片不用重传。", "err");
+        }
         log("提示：若 401，说明读不到有效 token，请在本页手动粘贴 GitHub Token（需 repo 权限）。", "err");
       })
       .then(function () { $("commitBtn").disabled = false; });
