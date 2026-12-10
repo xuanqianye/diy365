@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGhvbmcgbWluaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdmMkZIYXZhM0NwVVRtZEdELmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdmMkZIYXZhM0NwVVRtZEdELmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdnNzFTMUYxYmo0SWN3RG5JLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdoNEk4THVTTU80dEpsajhxLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1ob25nLW1pbmkKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hoa hong mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGf2FHava3CpUTmdGD.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGf2FHava3CpUTmdGD.jpg", "https://pic1.imgdd.cc/i/035CLGg71S1F1bj4IcwDnI.jpg", "https://pic1.imgdd.cc/i/035CLGh4I8LuSMO4tJlj8q.jpg"]
+slug: bieu-do-moc-hoa-hong-mini
+draft: true
+---

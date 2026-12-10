@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IHBvb2ggbWF1IHZhbmcgYW8gZG8iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDenFsTndGYzRpeEdNNEU4bS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDenFsTndGYzRpeEdNNEU4bS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xEMlIxNXdnZlhsN25SM1lXYS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xENDlIMTdlbkJpaWpJSVBSWi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xENThDSXM5M0Z1YVdpaG1ZeC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1nYXUtcG9vaC1tYXUtdmFuZy1hby1kbwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc gau pooh mau vang ao do"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCzqlNwFc4ixGM4E8m.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCzqlNwFc4ixGM4E8m.jpg", "https://pic1.imgdd.cc/i/035CLD2R15wgfXl7nR3YWa.jpg", "https://pic1.imgdd.cc/i/035CLD49H17enBiijIIPRZ.jpg", "https://pic1.imgdd.cc/i/035CLD58CIs93FuaWihmYx.jpg"]
+slug: bieu-do-moc-gau-pooh-mau-vang-ao-do
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGdlc2FuZyB2YSBob2EgZGFuaCBkYW5oIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR0p1ek5GRzFTVVVGZDk1Z0ouanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR0p1ek5GRzFTVVVGZDk1Z0ouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR0xhN2dqemJtWnBpbGpJSVAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR084OHRkb2dZQmU1UWJWSHEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1B0UHBGd3hWVndxT2FWRzUuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLWdlc2FuZy12YS1ob2EtZGFuaC1kYW5oCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa gesang va hoa danh danh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGJuzNFG1SUUFd95gJ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGJuzNFG1SUUFd95gJ.jpg", "https://pic1.imgdd.cc/i/035CLGLa7gjzbmZpiljIIP.jpg", "https://pic1.imgdd.cc/i/035CLGO88tdogYBe5QbVHq.jpg", "https://pic1.imgdd.cc/i/035CLGPtPpFwxVVwqOaVG5.jpg"]
+slug: bieu-do-moc-hoa-gesang-va-hoa-danh-danh
+draft: true
+---

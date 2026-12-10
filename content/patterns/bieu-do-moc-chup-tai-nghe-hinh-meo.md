@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1cCB0YWkgbmdoZSBoaW5oIG1lbyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFFWGlsaHgwbEZFTnlUN0tQLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFFWGlsaHgwbEZFTnlUN0tQLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFJUU9iN0lzTnV5VHNUR0FlLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNodXAtdGFpLW5naGUtaGluaC1tZW8KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chup tai nghe hinh meo"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAEXilhx0lFENyT7KP.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAEXilhx0lFENyT7KP.jpg", "https://pic1.imgdd.cc/i/035CLAIQOb7IsNuyTsTGAe.jpg"]
+slug: bieu-do-moc-chup-tai-nghe-hinh-meo
+draft: true
+---

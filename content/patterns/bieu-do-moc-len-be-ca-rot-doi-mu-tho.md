@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGNhIHJvdCBkb2kgbXUgdGhvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVFRyZW1sYU9iRjN2MFNaV2suanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVFRyZW1sYU9iRjN2MFNaV2suanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVFZYVE5xcW53TlJSUTFXNkUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVFg3RkxQTEZGZG1SZnpRajAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVGRDQ21vZnROUVA2aG1DcEsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVGVrSm5uaWlnWkJwWVg1YVAuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLWNhLXJvdC1kb2ktbXUtdGhvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be ca rot doi mu tho"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLTTremlaObF3v0SZWk.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLTTremlaObF3v0SZWk.jpg", "https://pic1.imgdd.cc/i/035CLTVXTNqqnwNRRQ1W6E.jpg", "https://pic1.imgdd.cc/i/035CLTX7FLPLFFdmRfzQj0.jpg", "https://pic1.imgdd.cc/i/035CLTdCCmoftNQP6hmCpK.jpg", "https://pic1.imgdd.cc/i/035CLTekJnniigZBpYX5aP.jpg"]
+slug: bieu-do-moc-len-be-ca-rot-doi-mu-tho
+draft: true
+---

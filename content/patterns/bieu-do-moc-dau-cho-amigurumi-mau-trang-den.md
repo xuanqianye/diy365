@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZGF1IGNobyBhbWlndXJ1bWkgbWF1IHRyYW5nIGRlbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFqQTJvajBadDZreGltTzNtLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFqQTJvajBadDZreGltTzNtLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFrQ0JzSW9RV2FvZ1RHYktrLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWRhdS1jaG8tYW1pZ3VydW1pLW1hdS10cmFuZy1kZW4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc dau cho amigurumi mau trang den"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAjA2oj0Zt6kximO3m.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAjA2oj0Zt6kximO3m.jpg", "https://pic1.imgdd.cc/i/035CLAkCBsIoQWaogTGbKk.jpg"]
+slug: bieu-do-moc-dau-cho-amigurumi-mau-trang-den
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGhvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVThDYnMyb2RDUFR2clBzc2YuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVThDYnMyb2RDUFR2clBzc2YuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUFOMXhPT0ZPRVFFU0pDNU4uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUJaUE9QTUJoV2pTdzBlV28uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUNpZloyS214eTNKam9rd3ouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUR3bld1NjBoZ0hKd3E5ckkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUZIWWV5MXlpMGt2YWE4U0UuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUdjSzg1eU92WWR2aTB4cGkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUhxTUUzVGttWXdSVDIzSFAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUl3c3BlcTJUSjhlWUJWcWMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVUs4NWFpYWdLNUpFeERHdUEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVU1pTGlTRmhhNjhSRHZEME8uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVU91S2lwZnpSVnN6YloyUDQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVVFqRFV3bVdBem42SnJjN2IuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLWhvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be ho"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLU8Cbs2odCPTvrPssf.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLU8Cbs2odCPTvrPssf.jpg", "https://pic1.imgdd.cc/i/035CLUAN1xOOFOEQESJC5N.jpg", "https://pic1.imgdd.cc/i/035CLUBZPOPMBhWjSw0eWo.jpg", "https://pic1.imgdd.cc/i/035CLUCifZ2Kmxy3Jjokwz.jpg", "https://pic1.imgdd.cc/i/035CLUDwnWu60hgHJwq9rI.jpg", "https://pic1.imgdd.cc/i/035CLUFHYey1yi0kvaa8SE.jpg", "https://pic1.imgdd.cc/i/035CLUGcK85yOvYdvi0xpi.jpg", "https://pic1.imgdd.cc/i/035CLUHqME3TkmYwRT23HP.jpg", "https://pic1.imgdd.cc/i/035CLUIwspeq2TJ8eYBVqc.jpg", "https://pic1.imgdd.cc/i/035CLUK85aiagK5JExDGuA.jpg", "https://pic1.imgdd.cc/i/035CLUMiLiSFha68RDvD0O.jpg", "https://pic1.imgdd.cc/i/035CLUOuKipfzRVszbZ2P4.jpg", "https://pic1.imgdd.cc/i/035CLUQjDUwmWAzn6Jrc7b.jpg"]
+slug: bieu-do-moc-len-be-ho
+draft: true
+---

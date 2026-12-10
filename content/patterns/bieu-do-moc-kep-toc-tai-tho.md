@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VwIHRvYyB0YWkgdGhvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTFE4c05rNHZiWU1pVWNJWHouanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTFE4c05rNHZiWU1pVWNJWHouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTFF1RlVtdlZVdkJ6V2FldE8uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTFQxd2IwTk5ScE50am5qM2QuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTFUwNVJqS0o2OG9hRldvSlcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2VwLXRvYy10YWktdGhvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc kep toc tai tho"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLLQ8sNk4vbYMiUcIXz.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLLQ8sNk4vbYMiUcIXz.jpg", "https://pic1.imgdd.cc/i/035CLLQuFUmvVUvBzWaetO.jpg", "https://pic1.imgdd.cc/i/035CLLT1wb0NNRpNtjnj3d.jpg", "https://pic1.imgdd.cc/i/035CLLU05RjKJ68oaFWoJW.jpg"]
+slug: bieu-do-moc-kep-toc-tai-tho
+draft: true
+---

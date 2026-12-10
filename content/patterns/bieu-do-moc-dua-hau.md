@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZHVhIGhhdSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJNdDRnMVlqcnNZTXk5REVXLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJNdDRnMVlqcnNZTXk5REVXLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJPZmNRakllZjBDRFJhV1o0LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWR1YS1oYXUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc dua hau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBMt4g1YjrsYMy9DEW.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBMt4g1YjrsYMy9DEW.jpg", "https://pic1.imgdd.cc/i/035CLBOfcQjIef0CDRaWZ4.jpg"]
+slug: bieu-do-moc-dua-hau
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIG1hIHRyZW8gZ2lvIGhhbGxvd2VlbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFV5VURKOGZpNmZCckR6YmVJLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFV5VURKOGZpNmZCckR6YmVJLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFV6TVBRMlFoc2R0cXdlUTJTLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFYwSHA5c2FFYVo3VW1IYWJkLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS1tYS10cmVvLWdpby1oYWxsb3dlZW4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be ma treo gio halloween"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLUyUDJ8fi6fBrDzbeI.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLUyUDJ8fi6fBrDzbeI.jpg", "https://pic1.imgdd.cc/i/035CLUzMPQ2QhsdtqweQ2S.jpg", "https://pic1.imgdd.cc/i/035CLV0Hp9saEaZ7UmHabd.jpg"]
+slug: bieu-do-moc-len-be-ma-treo-gio-halloween
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VtIHRodSBtaW5pIG5oaWV1IG1hdSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElsNkhvWHhwVnY2WWRVb0dZLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElsNkhvWHhwVnY2WWRVb0dZLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEltOEtvTzhjem12QmU3TjZFLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElvSG1pNWJWZ2lOeGtHcTZqLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtlbS10aHUtbWluaS1uaGlldS1tYXUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc kem thu mini nhieu mau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIl6HoXxpVv6YdUoGY.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIl6HoXxpVv6YdUoGY.jpg", "https://pic1.imgdd.cc/i/035CLIm8KoO8czmvBe7N6E.jpg", "https://pic1.imgdd.cc/i/035CLIoHmi5bVgiNxkGq6j.jpg"]
+slug: bieu-do-moc-kem-thu-mini-nhieu-mau
+draft: true
+---

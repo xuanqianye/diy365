@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW5oIG5nbyBuZ3VhIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUJ4SkgzaUxSQ1p5S3JQTTAuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUJ4SkgzaUxSQ1p5S3JQTTAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUR5cllubFVZa2FTSlhWTHkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUZiZXI4MDE1b0NPV1VyZUkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUdxZld6T3FJNmZSZlF2VVguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUpJdmJVNlFZcTM2d0h5dk0uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNUtoT2tlclRvNVF0VE5EUEUuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYW5oLW5nby1uZ3VhCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc anh ngo ngua"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL5BxJH3iLRCZyKrPM0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL5BxJH3iLRCZyKrPM0.jpg", "https://pic1.imgdd.cc/i/035CL5DyrYnlUYkaSJXVLy.jpg", "https://pic1.imgdd.cc/i/035CL5Fber8015oCOWUreI.jpg", "https://pic1.imgdd.cc/i/035CL5GqfWzOqI6fRfQvUX.jpg", "https://pic1.imgdd.cc/i/035CL5JIvbU6QYq36wHyvM.jpg", "https://pic1.imgdd.cc/i/035CL5KhOkerTo5QtTNDPE.jpg"]
+slug: bieu-do-moc-anh-ngo-ngua
+draft: true
+---

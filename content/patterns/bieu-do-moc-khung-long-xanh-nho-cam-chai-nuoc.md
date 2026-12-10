@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2h1bmcgbG9uZyB4YW5oIG5obyBjYW0gY2hhaSBudW9jIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2RpdTVlRTRSSWRDU2o1NDUuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2RpdTVlRTRSSWRDU2o1NDUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2cwcFNjcXdNZDRkOHluZjguanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2h1bmctbG9uZy14YW5oLW5oby1jYW0tY2hhaS1udW9jCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khung long xanh nho cam chai nuoc"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOdiu5eE4RIdCSj545.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOdiu5eE4RIdCSj545.jpg", "https://pic1.imgdd.cc/i/035CLOg0pScqwMd4d8ynf8.jpg"]
+slug: bieu-do-moc-khung-long-xanh-nho-cam-chai-nuoc
+draft: true
+---

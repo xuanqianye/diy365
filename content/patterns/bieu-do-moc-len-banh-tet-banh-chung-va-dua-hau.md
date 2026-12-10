@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmggdGV0IGJhbmggY2h1bmcgdmEgZHVhIGhhdSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFQ4QTJhaE54WVhHYmtOa3daLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFQ4QTJhaE54WVhHYmtOa3daLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFREOGZKWEliU0VFT0pTT0RxLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iYW5oLXRldC1iYW5oLWNodW5nLXZhLWR1YS1oYXUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len banh tet banh chung va dua hau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLT8A2ahNxYXGbkNkwZ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLT8A2ahNxYXGbkNkwZ.jpg", "https://pic1.imgdd.cc/i/035CLTD8fJXIbSEEOJSODq.jpg"]
+slug: bieu-do-moc-len-banh-tet-banh-chung-va-dua-hau
+draft: true
+---

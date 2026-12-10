@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYnVwIGJlIGNvIHRoZSA5Y20iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3NEN0RlpUNGRHY2JYc3B4RS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3NEN0RlpUNGRHY2JYc3B4RS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3NUxmQ3FMbWUxSDZvQmh2Ty5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3NmJZN2NNcnplZVk3RHJPRi5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1idXAtYmUtY28tdGhlLTljbQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc bup be co the 9cm"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL74CtFZT4dGcbXspxE.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL74CtFZT4dGcbXspxE.jpg", "https://pic1.imgdd.cc/i/035CL75LfCqLme1H6oBhvO.jpg", "https://pic1.imgdd.cc/i/035CL76bY7cMrzeeY7DrOF.jpg"]
+slug: bieu-do-moc-bup-be-co-the-9cm
+draft: true
+---

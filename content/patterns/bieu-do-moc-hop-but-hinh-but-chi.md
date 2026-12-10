@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9wIGJ1dCBoaW5oIGJ1dCBjaGkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJVWhyZ21mWGpwMjcwMTJUcS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJVWhyZ21mWGpwMjcwMTJUcS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJVmlSc0tQRmVid01ycFhEci5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJV2t5aXk0RnVzQk1Bd2dmQy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJWkhFeWpQMmMxY21CSTY2aS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJYUlWTlBVTXJQa2RlSGFLTy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1ob3AtYnV0LWhpbmgtYnV0LWNoaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc hop but hinh but chi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIUhrgmfXjp27012Tq.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIUhrgmfXjp27012Tq.jpg", "https://pic1.imgdd.cc/i/035CLIViRsKPFebwMrpXDr.jpg", "https://pic1.imgdd.cc/i/035CLIWkyiy4FusBMAwgfC.jpg", "https://pic1.imgdd.cc/i/035CLIZHEyjP2c1cmBI66i.jpg", "https://pic1.imgdd.cc/i/035CLIaIVNPUMrPkdeHaKO.jpg"]
+slug: bieu-do-moc-hop-but-hinh-but-chi
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBkYW4gbmFtIGNobyBtdSBwaHUgdGh1eSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNlVWJ1QkNmRDB3OHBoSXo1LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNlVWJ1QkNmRDB3OHBoSXo1LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNnUk8zS2Njc0dXVm9aU0FILmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNpT1lRaW92ZDVla0tWQXBkLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNrSkJodjlqYk5kSjJ3dTJsLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNuODRNWG03STEyUjRaMW5GLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNwWG5iR09sUEt4anlXZ3EzLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDNyRG9Lc0dNZW5ZRjFKbHA5LmpwZyJdCnNsdWc6IGJpZXUtZG8tZGFuLW5hbS1jaG8tbXUtcGh1LXRodXkKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do dan nam cho mu phu thuy"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL3eUbuBCfD0w8phIz5.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL3eUbuBCfD0w8phIz5.jpg", "https://pic1.imgdd.cc/i/035CL3gRO3KccsGWVoZSAH.jpg", "https://pic1.imgdd.cc/i/035CL3iOYQiovd5ekKVApd.jpg", "https://pic1.imgdd.cc/i/035CL3kJBhv9jbNdJ2wu2l.jpg", "https://pic1.imgdd.cc/i/035CL3n84MXm7I12R4Z1nF.jpg", "https://pic1.imgdd.cc/i/035CL3pXnbGOlPKxjyWgq3.jpg", "https://pic1.imgdd.cc/i/035CL3rDoKsGMenYF1Jlp9.jpg"]
+slug: bieu-do-dan-nam-cho-mu-phu-thuy
+draft: true
+---

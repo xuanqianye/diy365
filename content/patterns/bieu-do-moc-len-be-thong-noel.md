@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIHRob25nIG5vZWwiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvN0thUDRldmZ4MVp2a1k1dC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvN0thUDRldmZ4MVp2a1k1dC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvOUU5Q29WalBpNEF0QmE1Ny5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvQlJ0MnFHRmNrY1hQRHh4Ti5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYmUtdGhvbmctbm9lbApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len be thong noel"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKo7KaP4evfx1ZvkY5t.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKo7KaP4evfx1ZvkY5t.jpg", "https://pic1.imgdd.cc/i/035CKo9E9CoVjPi4AtBa57.jpg", "https://pic1.imgdd.cc/i/035CKoBRt2qGFckcXPDxxN.jpg"]
+slug: bieu-do-moc-len-be-thong-noel
+draft: true
+---

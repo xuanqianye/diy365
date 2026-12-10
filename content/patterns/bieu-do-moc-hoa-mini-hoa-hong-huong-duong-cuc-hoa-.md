@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIG1pbmkgaG9hIGhvbmcgaHVvbmcgZHVvbmcgY3VjIGhvYSBtaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElLYW0zbWRnOUlWZmZSVXpQLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElLYW0zbWRnOUlWZmZSVXpQLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElOMXhxMHdFaTdpY1JSQUlPLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElPZHoyUjhGODlzMnBTUjd1LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1taW5pLWhvYS1ob25nLWh1b25nLWR1b25nLWN1Yy1ob2EtCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa mini hoa hong huong duong cuc hoa mi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIKam3mdg9IVffRUzP.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIKam3mdg9IVffRUzP.jpg", "https://pic1.imgdd.cc/i/035CLIN1xq0wEi7icRRAIO.jpg", "https://pic1.imgdd.cc/i/035CLIOdz2R8F89s2pSR7u.jpg"]
+slug: bieu-do-moc-hoa-mini-hoa-hong-huong-duong-cuc-hoa-
+draft: true
+---

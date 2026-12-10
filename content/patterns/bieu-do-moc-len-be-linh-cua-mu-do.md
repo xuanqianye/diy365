@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGxpbmggY3VhIG11IGRvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVW9OaTJqU3VMcDZjWmxGancuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVW9OaTJqU3VMcDZjWmxGancuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVXEyRnlTMzhtcGR0SHBqdTYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVXJjUTNHQUlvNWRDdUN3dTguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVXVVaThpaWpteUZNYU1CcmUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVXdlNDFZcENmQUVUMWNKS1EuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLWxpbmgtY3VhLW11LWRvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be linh cua mu do"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLUoNi2jSuLp6cZlFjw.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLUoNi2jSuLp6cZlFjw.jpg", "https://pic1.imgdd.cc/i/035CLUq2FyS38mpdtHpju6.jpg", "https://pic1.imgdd.cc/i/035CLUrcQ3GAIo5dCuCwu8.jpg", "https://pic1.imgdd.cc/i/035CLUuUi8iijmyFMaMBre.jpg", "https://pic1.imgdd.cc/i/035CLUwe41YpCfAET1cJKQ.jpg"]
+slug: bieu-do-moc-len-be-linh-cua-mu-do
+draft: true
+---

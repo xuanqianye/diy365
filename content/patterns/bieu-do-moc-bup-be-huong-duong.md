@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYnVwIGJlIGh1b25nIGR1b25nIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNzhENGpxR2NJTjJWRk9ibjMuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNzhENGpxR2NJTjJWRk9ibjMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMN0FLNWVZTmdCaDJTVGhnbmEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMN0JwQkhSbWhJR3RaZVk1VWcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYnVwLWJlLWh1b25nLWR1b25nCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc bup be huong duong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL78D4jqGcIN2VFObn3.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL78D4jqGcIN2VFObn3.jpg", "https://pic1.imgdd.cc/i/035CL7AK5eYNgBh2SThgna.jpg", "https://pic1.imgdd.cc/i/035CL7BpBHRmhIGtZeY5Ug.jpg"]
+slug: bieu-do-moc-bup-be-huong-duong
+draft: true
+---

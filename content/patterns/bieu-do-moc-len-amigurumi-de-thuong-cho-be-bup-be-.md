@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGFtaWd1cnVtaSBkZSB0aHVvbmcgY2hvIGJlIGJ1cCBiZSBraXR0eSB2YSBiYW5oIGtlbSBzaW5oIG5oYXQga2VtIG5lbiBodW9uZyBkYW4gY2hpIHRpZXQgY2FjIHBoYW4gdGhhbiBiYW5oIG11IG5obyB2YSBob2EgdmEiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xROHZRSm8xc2hHaTV2OHk1OS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xROHZRSm8xc2hHaTV2OHk1OS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xRQzllOTFFVWxIS1JLOHhzai5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYW1pZ3VydW1pLWRlLXRodW9uZy1jaG8tYmUtYnVwLWJlLQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len amigurumi de thuong cho be bup be kitty va banh kem sinh nhat kem nen huong dan chi tiet cac phan than banh mu nho va hoa va"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLQ8vQJo1shGi5v8y59.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLQ8vQJo1shGi5v8y59.jpg", "https://pic1.imgdd.cc/i/035CLQC9e91EUlHKRK8xsj.jpg"]
+slug: bieu-do-moc-len-amigurumi-de-thuong-cho-be-bup-be-
+draft: true
+---

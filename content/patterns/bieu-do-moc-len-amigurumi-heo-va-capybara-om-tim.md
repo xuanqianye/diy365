@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGFtaWd1cnVtaSBoZW8gdmEgY2FweWJhcmEgb20gdGltIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUUx6YUV0cm0zWG1hZTBGTEYuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUUx6YUV0cm0zWG1hZTBGTEYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUVFLS2xHZ2gzQzZRTFY3M1guanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWFtaWd1cnVtaS1oZW8tdmEtY2FweWJhcmEtb20tdGltCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len amigurumi heo va capybara om tim"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLQLzaEtrm3Xmae0FLF.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLQLzaEtrm3Xmae0FLF.jpg", "https://pic1.imgdd.cc/i/035CLQQKKlGgh3C6QLV73X.jpg"]
+slug: bieu-do-moc-len-amigurumi-heo-va-capybara-om-tim
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmFuaCB0cmFpIGRhbyBtaW5pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNWRWd0ZyWHo5R1JDNXVxaTkuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNWRWd0ZyWHo5R1JDNXVxaTkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNWZxblZ2a1Vna1ViUURWb24uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNWtUbUxJSTJ3YWQyVnEzUlguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNW1FTXVLVEFpQzljZU9ZT1QuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNXFiWXRTNEo5UDM1SFJ0NjQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNXNSMXNYUEIyZkhGOGljU0QuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNXU0Ykh5V2ZGUGZpdXd6NEMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNXdrdTVEdmJHa2x1Uk1XVTMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNXpGaFJsRnJQc3NqWlJ4NUkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNjBZRGRDalNBOUZ5eGVXY1UuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNjRudTkyNENSMXVGQm93ZDAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNjZuUE9hNWVlb1ZrMXRqTWkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNjhWZkJoOU51eGtaZjQxUEQuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYmFuaC10cmFpLWRhby1taW5pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc banh trai dao mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL5dVwFrXz9GRC5uqi9.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL5dVwFrXz9GRC5uqi9.jpg", "https://pic1.imgdd.cc/i/035CL5fqnVvkUgkUbQDVon.jpg", "https://pic1.imgdd.cc/i/035CL5kTmLII2wad2Vq3RX.jpg", "https://pic1.imgdd.cc/i/035CL5mEMuKTAiC9ceOYOT.jpg", "https://pic1.imgdd.cc/i/035CL5qbYtS4J9P35HRt64.jpg", "https://pic1.imgdd.cc/i/035CL5sR1sXPB2fHF8icSD.jpg", "https://pic1.imgdd.cc/i/035CL5u4bHyWfFPfiuwz4C.jpg", "https://pic1.imgdd.cc/i/035CL5wku5DvbGkluRMWU3.jpg", "https://pic1.imgdd.cc/i/035CL5zFhRlFrPssjZRx5I.jpg", "https://pic1.imgdd.cc/i/035CL60YDdCjSA9FyxeWcU.jpg", "https://pic1.imgdd.cc/i/035CL64nu924CR1uFBowd0.jpg", "https://pic1.imgdd.cc/i/035CL66nPOa5eeoVk1tjMi.jpg", "https://pic1.imgdd.cc/i/035CL68VfBh9NuxkZf41PD.jpg"]
+slug: bieu-do-moc-banh-trai-dao-mini
+draft: true
+---

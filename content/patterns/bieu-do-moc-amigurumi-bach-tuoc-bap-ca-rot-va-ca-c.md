@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW1pZ3VydW1pIGJhY2ggdHVvYyBiYXAgY2Egcm90IHZhIGNhIGNodWEgYmkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0Qk1FYllvTU9vSnUyRVJ5TC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0Qk1FYllvTU9vSnUyRVJ5TC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0RGpXcHNaVXo4d1V6SE9VYS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0RXdhUHhEMTBrWlUxQ1h5Ny5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0SDRaYU0yb29vMXNpSDVVdi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0SjQ1TTQ4cDJsQkxaQlo3ay5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1hbWlndXJ1bWktYmFjaC10dW9jLWJhcC1jYS1yb3QtdmEtY2EtYwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc amigurumi bach tuoc bap ca rot va ca chua bi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL4BMEbYoMOoJu2ERyL.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL4BMEbYoMOoJu2ERyL.jpg", "https://pic1.imgdd.cc/i/035CL4DjWpsZUz8wUzHOUa.jpg", "https://pic1.imgdd.cc/i/035CL4EwaPxD10kZU1CXy7.jpg", "https://pic1.imgdd.cc/i/035CL4H4ZaM2ooo1siH5Uv.jpg", "https://pic1.imgdd.cc/i/035CL4J45M48p2lBLZBZ7k.jpg"]
+slug: bieu-do-moc-amigurumi-bach-tuoc-bap-ca-rot-va-ca-c
+draft: true
+---

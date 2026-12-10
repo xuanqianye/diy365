@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSB0aW5oIGJhbiBibyBuaGEgdmUgc2luaCBnaWF5IHZlIHNpbmgiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPRXVOSk83RXNTY3NmODhvUy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPRXVOSk83RXNTY3NmODhvUy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPRnVZelNaeVkxdXI5WU5VeS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPR3E0enU1NzNJa1h1MmVnQS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1raG9hLXRpbmgtYmFuLWJvLW5oYS12ZS1zaW5oLWdpYXktdmUtcwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc khoa tinh ban bo nha ve sinh giay ve sinh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOEuNJO7EsScsf88oS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOEuNJO7EsScsf88oS.jpg", "https://pic1.imgdd.cc/i/035CLOFuYzSZyY1ur9YNUy.jpg", "https://pic1.imgdd.cc/i/035CLOGq4zu573IkXu2egA.jpg"]
+slug: bieu-do-moc-khoa-tinh-ban-bo-nha-ve-sinh-giay-ve-s
+draft: true
+---

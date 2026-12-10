@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmF1IHRyb2kiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2THRQZkFQdEtzaUNIRm03ZS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2THRQZkFQdEtzaUNIRm03ZS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2TWZUQU5QcDZjZDhQMjR0Ti5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2T2VnY0UxNXJCNmxHZUVTbS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1iYXUtdHJvaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc bau troi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6LtPfAPtKsiCHFm7e.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6LtPfAPtKsiCHFm7e.jpg", "https://pic1.imgdd.cc/i/035CL6MfTANPp6cd8P24tN.jpg", "https://pic1.imgdd.cc/i/035CL6OegcE15rB6lGeESm.jpg"]
+slug: bieu-do-moc-bau-troi
+draft: true
+---

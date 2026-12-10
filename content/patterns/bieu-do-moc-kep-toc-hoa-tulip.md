@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VwIHRvYyBob2EgdHVsaXAiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xLVkJZclEzQ3FiUHNOMndQOC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xLVkJZclEzQ3FiUHNOMndQOC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xLWWNlU2puMjY0dVVvV01ady5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xLYUZMV1dRR3VFSHNKc2hKSy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1rZXAtdG9jLWhvYS10dWxpcApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc kep toc hoa tulip"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLKVBYrQ3CqbPsN2wP8.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLKVBYrQ3CqbPsN2wP8.jpg", "https://pic1.imgdd.cc/i/035CLKYceSjn264uUoWMZw.jpg", "https://pic1.imgdd.cc/i/035CLKaFLWWQGuEHsJshJK.jpg"]
+slug: bieu-do-moc-kep-toc-hoa-tulip
+draft: true
+---

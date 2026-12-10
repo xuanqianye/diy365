@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSB0cmFpIGRhdSBhbWlndXJ1bWkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPSUNPc0hxWG1Cd2N0NXZpUy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPSUNPc0hxWG1Cd2N0NXZpUy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPS2NjNXJ1d1FOR0pHZmVaNS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPTVU4M3VmVkh6Q204dHlmay5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPTlVLN1E5VGhpQWttbzBFYy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPUDRIekZhMjdDODVYV1cyTy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPUWtPZ1NqR2xGRUpzOUJmTy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPUzJXYjZCVExVb0NuTmpETS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPVUhqRmZlOWkwV1pya1UybC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPV1h1QjFEdTl5emFHbHd6Wi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xPWHAzaGIyNUd6TDVqQmpyVy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1raG9hLXRyYWktZGF1LWFtaWd1cnVtaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc khoa trai dau amigurumi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOICOsHqXmBwct5viS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOICOsHqXmBwct5viS.jpg", "https://pic1.imgdd.cc/i/035CLOKcc5ruwQNGJGfeZ5.jpg", "https://pic1.imgdd.cc/i/035CLOMU83ufVHzCm8tyfk.jpg", "https://pic1.imgdd.cc/i/035CLONUK7Q9ThiAkmo0Ec.jpg", "https://pic1.imgdd.cc/i/035CLOP4HzFa27C85XWW2O.jpg", "https://pic1.imgdd.cc/i/035CLOQkOgSjGlFEJs9BfO.jpg", "https://pic1.imgdd.cc/i/035CLOS2Wb6BTLUoCnNjDM.jpg", "https://pic1.imgdd.cc/i/035CLOUHjFfe9i0WZrkU2l.jpg", "https://pic1.imgdd.cc/i/035CLOWXuB1Du9yzaGlwzZ.jpg", "https://pic1.imgdd.cc/i/035CLOXp3hb25GzL5jBjrW.jpg"]
+slug: bieu-do-moc-khoa-trai-dau-amigurumi
+draft: true
+---

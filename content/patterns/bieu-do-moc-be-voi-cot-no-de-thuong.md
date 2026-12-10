@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmUgdm9pIGNvdCBubyBkZSB0aHVvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2a1pBTTlvdFFqdzE1QXozci5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2a1pBTTlvdFFqdzE1QXozci5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2bW81M0IzREVIcWRacTNTSC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2cElDNWVzWnRWejI0M2NHbC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2ck1UYzV0RzUzbExlYmtuNC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1iZS12b2ktY290LW5vLWRlLXRodW9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc be voi cot no de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6kZAM9otQjw15Az3r.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6kZAM9otQjw15Az3r.jpg", "https://pic1.imgdd.cc/i/035CL6mo53B3DEHqdZq3SH.jpg", "https://pic1.imgdd.cc/i/035CL6pIC5esZtVz243cGl.jpg", "https://pic1.imgdd.cc/i/035CL6rMTc5tG53lLebkn4.jpg"]
+slug: bieu-do-moc-be-voi-cot-no-de-thuong
+draft: true
+---

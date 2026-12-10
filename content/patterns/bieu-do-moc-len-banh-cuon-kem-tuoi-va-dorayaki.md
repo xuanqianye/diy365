@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmggY3VvbiBrZW0gdHVvaSB2YSBkb3JheWFraSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFJoM2VXUUdGQms0OVJyUlI0LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFJoM2VXUUdGQms0OVJyUlI0LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFJqZ3BaSVl4SkttTkdsQnpFLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iYW5oLWN1b24ta2VtLXR1b2ktdmEtZG9yYXlha2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len banh cuon kem tuoi va dorayaki"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLRh3eWQGFBk49RrRR4.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLRh3eWQGFBk49RrRR4.jpg", "https://pic1.imgdd.cc/i/035CLRjgpZIYxJKmNGlBzE.jpg"]
+slug: bieu-do-moc-len-banh-cuon-kem-tuoi-va-dorayaki
+draft: true
+---

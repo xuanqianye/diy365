@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1IGggaGluaCBuaGFuIHZhdCBkZSB0aHVvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w5WTVldUlrbEM1dGRhOFZ3cC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w5WTVldUlrbEM1dGRhOFZ3cC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w5Wkw5a1FSUmZkUEcxRUhBcy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w5YllESERnTm5ueUdjcTFWRS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w5ZGFGem1kS284d0pkdURnZy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jaHUtaC1oaW5oLW5oYW4tdmF0LWRlLXRodW9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc chu h hinh nhan vat de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL9Y5euIklC5tda8Vwp.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL9Y5euIklC5tda8Vwp.jpg", "https://pic1.imgdd.cc/i/035CL9ZL9kQRRfdPG1EHAs.jpg", "https://pic1.imgdd.cc/i/035CL9bYDHDgNnnyGcq1VE.jpg", "https://pic1.imgdd.cc/i/035CL9daFzmdKo8wJduDgg.jpg"]
+slug: bieu-do-moc-chu-h-hinh-nhan-vat-de-thuong
+draft: true
+---

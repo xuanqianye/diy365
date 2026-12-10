@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IHRydWMgdSBudSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTERrOXdVV3RxTTk2QTNjV294LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTERrOXdVV3RxTTk2QTNjV294LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTERtM3pQZGZHVWJyc2t1OUlXLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWdhdS10cnVjLXUtbnUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc gau truc u nu"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLDk9wUWtqM96A3cWox.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLDk9wUWtqM96A3cWox.jpg", "https://pic1.imgdd.cc/i/035CLDm3zPdfGUbrsku9IW.jpg"]
+slug: bieu-do-moc-gau-truc-u-nu
+draft: true
+---

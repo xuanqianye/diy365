@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hhaSBudW9jIG5nb3QgbWF1IGhvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4RHc4NHNwdXVKUURmMUt4NC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4RHc4NHNwdXVKUURmMUt4NC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4RlVYQ1JyWkg0V3NuVE4zNy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4R1IxU1BrMjRVYW02S25QVS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4SE1qS1JSS0x4VkRuNjR4ci5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jaGFpLW51b2MtbmdvdC1tYXUtaG9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc chai nuoc ngot mau hong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8Dw84spuuJQDf1Kx4.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8Dw84spuuJQDf1Kx4.jpg", "https://pic1.imgdd.cc/i/035CL8FUXCRrZH4WsnTN37.jpg", "https://pic1.imgdd.cc/i/035CL8GR1SPk24Uam6KnPU.jpg", "https://pic1.imgdd.cc/i/035CL8HMjKRRKLxVDn64xr.jpg"]
+slug: bieu-do-moc-chai-nuoc-ngot-mau-hong
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBjbyB0byBxdW9jIHZpZXQgbmFtIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTWZ6YkdJd2NzeEVtbXNEekkuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTWZ6YkdJd2NzeEVtbXNEekkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTWdyRFBjcThJajdjckFqTXcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2hvYS1jby10by1xdW9jLXZpZXQtbmFtCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa co to quoc viet nam"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLMfzbGIwcsxEmmsDzI.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLMfzbGIwcsxEmmsDzI.jpg", "https://pic1.imgdd.cc/i/035CLMgrDPcq8Ij7crAjMw.jpg"]
+slug: bieu-do-moc-khoa-co-to-quoc-viet-nam
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ3JhZHVhdGlvbiBjaGlja2VuIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRTE3ZWladVBtUE83MUZKS3MuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRTE3ZWladVBtUE83MUZKS3MuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRTJuNUFXWlZESFNEeHg5ZzcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ3JhZHVhdGlvbi1jaGlja2VuCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc graduation chicken"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLE17eiZuPmPO71FJKs.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLE17eiZuPmPO71FJKs.jpg", "https://pic1.imgdd.cc/i/035CLE2n5AWZVDHSDxx9g7.jpg"]
+slug: bieu-do-moc-graduation-chicken
+draft: true
+---

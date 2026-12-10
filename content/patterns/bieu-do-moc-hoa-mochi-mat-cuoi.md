@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIG1vY2hpIG1hdCBjdW9pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSVBhbDR6SVFhQUkyWHBMaFEuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSVBhbDR6SVFhQUkyWHBMaFEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSVFaSVlDUjRMazRvMmI3eFcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLW1vY2hpLW1hdC1jdW9pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa mochi mat cuoi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIPal4zIQaAI2XpLhQ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIPal4zIQaAI2XpLhQ.jpg", "https://pic1.imgdd.cc/i/035CLIQZIYCR4Lk4o2b7xW.jpg"]
+slug: bieu-do-moc-hoa-mochi-mat-cuoi
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZGllbiB0aG9haSBoaW5oIHh1b25nIHJvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBdUZCSzNlZjdkYmszc0xKUy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBdUZCSzNlZjdkYmszc0xKUy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBdldkOW9Md2dxSW5NTDFlUS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBd2dCTlVBNFZycE1xekV2Ni5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBeHNNU1dwRjRKczRFYnl2ay5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBejg5Y3h4eklBbTNMSmRXUS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCMG16YWVSa0NrS0QydThkUC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCNGtkdjRVejc3TFE3RmRscy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1kaWVuLXRob2FpLWhpbmgteHVvbmctcm9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc dien thoai hinh xuong rong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAuFBK3ef7dbk3sLJS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAuFBK3ef7dbk3sLJS.jpg", "https://pic1.imgdd.cc/i/035CLAvWd9oLwgqInML1eQ.jpg", "https://pic1.imgdd.cc/i/035CLAwgBNUA4VrpMqzEv6.jpg", "https://pic1.imgdd.cc/i/035CLAxsMSWpF4Js4Ebyvk.jpg", "https://pic1.imgdd.cc/i/035CLAz89cxxzIAm3LJdWQ.jpg", "https://pic1.imgdd.cc/i/035CLB0mzaeRkCkKD2u8dP.jpg", "https://pic1.imgdd.cc/i/035CLB4kdv4Uz77LQ7Fdls.jpg"]
+slug: bieu-do-moc-dien-thoai-hinh-xuong-rong
+draft: true
+---

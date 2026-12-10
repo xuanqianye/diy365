@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGhvbmcgdGkgbXVvaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdwaDN2UDh5bHJ0UlB6Q3ZRLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdwaDN2UDh5bHJ0UlB6Q3ZRLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdzMThiVktlalhUMEF1czFILmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1ob25nLXRpLW11b2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hoa hong ti muoi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGph3vP8ylrtRPzCvQ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGph3vP8ylrtRPzCvQ.jpg", "https://pic1.imgdd.cc/i/035CLGs18bVKejXT0Aus1H.jpg"]
+slug: bieu-do-moc-hoa-hong-ti-muoi
+draft: true
+---

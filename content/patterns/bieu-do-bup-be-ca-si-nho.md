@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBidXAgYmUgY2Egc2kgbmhvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMmRZbHZiam9FSWVsY2puYkguanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMmRZbHZiam9FSWVsY2puYkguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMmZpUHhERXB0SnNPNzVFNzYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMmhvWUgzc3ZsU1U2ZnJWdmwuanBnIl0Kc2x1ZzogYmlldS1kby1idXAtYmUtY2Etc2ktbmhvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do bup be ca si nho"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL2dYlvbjoEIelcjnbH.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL2dYlvbjoEIelcjnbH.jpg", "https://pic1.imgdd.cc/i/035CL2fiPxDEptJsO75E76.jpg", "https://pic1.imgdd.cc/i/035CL2hoYH3svlSU6frVvl.jpg"]
+slug: bieu-do-bup-be-ca-si-nho
+draft: true
+---

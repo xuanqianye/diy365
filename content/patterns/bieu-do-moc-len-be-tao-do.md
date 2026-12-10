@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIHRhbyBkbyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25odHFZSEp5YkRsS285cW9PLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25odHFZSEp5YkRsS285cW9PLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25qdk94TmE4aDVoSWVEZjdTLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25tM08yNGlHbnRKWEtTZGNULmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25vVDdHWE42cGNaM2k0bzVoLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25xTWdCOEllc25SZW96SDJ1LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25za2twNTdYaWZpb1lWWW1pLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS251dUlZT0xBdG80V1haeXR1LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS10YW8tZG8KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be tao do"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKnhtqYHJybDlKo9qoO.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKnhtqYHJybDlKo9qoO.jpg", "https://pic1.imgdd.cc/i/035CKnjvOxNa8h5hIeDf7S.jpg", "https://pic1.imgdd.cc/i/035CKnm3O24iGntJXKSdcT.jpg", "https://pic1.imgdd.cc/i/035CKnoT7GXN6pcZ3i4o5h.jpg", "https://pic1.imgdd.cc/i/035CKnqMgB8IesnReozH2u.jpg", "https://pic1.imgdd.cc/i/035CKnskkp57XifioYVYmi.jpg", "https://pic1.imgdd.cc/i/035CKnuuIYOLAto4WXZytu.jpg"]
+slug: bieu-do-moc-len-be-tao-do
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmUgY2hvbiBkb2kgbGEgc2VuIGRlIHRodW9uZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZYakZIbVg0SThIM29zV1hlLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZYakZIbVg0SThIM29zV1hlLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZaQTh1Y0oydnlqUU1ZQ2tmLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWJlLWNob24tZG9pLWxhLXNlbi1kZS10aHVvbmcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc be chon doi la sen de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6XjFHmX4I8H3osWXe.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6XjFHmX4I8H3osWXe.jpg", "https://pic1.imgdd.cc/i/035CL6ZA8ucJ2vyjQMYCkf.jpg"]
+slug: bieu-do-moc-be-chon-doi-la-sen-de-thuong
+draft: true
+---

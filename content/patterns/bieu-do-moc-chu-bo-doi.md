@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1IGJvIGRvaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlKcDFwVm1MVHFjQ1QyNUVtLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlKcDFwVm1MVHFjQ1QyNUVtLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlNQVNzamhpaDMzZ0swNmlrLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNodS1iby1kb2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chu bo doi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL9Jp1pVmLTqcCT25Em.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL9Jp1pVmLTqcCT25Em.jpg", "https://pic1.imgdd.cc/i/035CL9MASsjhih33gK06ik.jpg"]
+slug: bieu-do-moc-chu-bo-doi
+draft: true
+---

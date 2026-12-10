@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGhvbmcgb2MgcXVlIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2lVaGdNQndSNnFJcVpLSmUuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2lVaGdNQndSNnFJcVpLSmUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2pWTmRzcVJWaEtDR3N6ZmQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2tXWTJaZkYwNk9PYW8xaUUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2xVNmpJcE05b3ZjeVlOVTAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR21TUzhyMWozcWFEeUpxdEQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR25TOWRhQkFvM2tvQjA4OEwuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLWhvbmctb2MtcXVlCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa hong oc que"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGiUhgMBwR6qIqZKJe.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGiUhgMBwR6qIqZKJe.jpg", "https://pic1.imgdd.cc/i/035CLGjVNdsqRVhKCGszfd.jpg", "https://pic1.imgdd.cc/i/035CLGkWY2ZfF06OOao1iE.jpg", "https://pic1.imgdd.cc/i/035CLGlU6jIpM9ovcyYNU0.jpg", "https://pic1.imgdd.cc/i/035CLGmSS8r1j3qaDyJqtD.jpg", "https://pic1.imgdd.cc/i/035CLGnS9daBAo3koB088L.jpg"]
+slug: bieu-do-moc-hoa-hong-oc-que
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmUgdGhvIG11IG1lbyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZiSUtRYjZabG1QMVdIY1JWLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZiSUtRYjZabG1QMVdIY1JWLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDZjY2JUNTNDaGNQdkxPZnlLLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWJlLXRoby1tdS1tZW8KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc be tho mu meo"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6bIKQb6ZlmP1WHcRV.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6bIKQb6ZlmP1WHcRV.jpg", "https://pic1.imgdd.cc/i/035CL6ccbT53ChcPvLOfyK.jpg"]
+slug: bieu-do-moc-be-tho-mu-meo
+draft: true
+---

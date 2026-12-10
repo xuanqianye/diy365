@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJvIHJ1YSBtb2NoaSBjb20iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvVlNFN095bjFNd3VKbmR5YS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvVlNFN095bjFNd3VKbmR5YS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvWUpGVDJrMGh5VkhvTWNGVy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvYjNGdlBYdWp4RzkxbDR3eS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvZkhscUVhYVpucXNEaTF2SS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYm8tcnVhLW1vY2hpLWNvbQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len bo rua mochi com"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKoVSE7Oyn1MwuJndya.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKoVSE7Oyn1MwuJndya.jpg", "https://pic1.imgdd.cc/i/035CKoYJFT2k0hyVHoMcFW.jpg", "https://pic1.imgdd.cc/i/035CKob3FvPXujxG91l4wy.jpg", "https://pic1.imgdd.cc/i/035CKofHlqEaaZnqsDi1vI.jpg"]
+slug: bieu-do-moc-len-bo-rua-mochi-com
+draft: true
+---

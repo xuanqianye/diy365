@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBtZW8gZ2FyZmllbGQiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xOd002Z3M1NkpmcG9jQnd1YS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xOd002Z3M1NkpmcG9jQnd1YS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xOeFVJQmpIU3NudDJ2RDhLRS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xOeWg5Z04zVG90d2c2cEF3NC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xOem9BZVFXTXFrdmVLdHdLRC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1raG9hLW1lby1nYXJmaWVsZApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc khoa meo garfield"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLNwM6gs56JfpocBwua.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLNwM6gs56JfpocBwua.jpg", "https://pic1.imgdd.cc/i/035CLNxUIBjHSsnt2vD8KE.jpg", "https://pic1.imgdd.cc/i/035CLNyh9gN3Totwg6pAw4.jpg", "https://pic1.imgdd.cc/i/035CLNzoAeQWMqkveKtwKD.jpg"]
+slug: bieu-do-moc-khoa-meo-garfield
+draft: true
+---

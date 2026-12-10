@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1b25nIGdpbyBuZ3VvaSB0dXlldCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlqSDhIMnJXaWp2V0Uzdm1TLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlqSDhIMnJXaWp2V0Uzdm1TLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlrdlVGbmVVZ25GUDFPU3pQLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDltNEEyUzA1NU1OVXhUM25PLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDluTEpSUzRTTGVRY3R3NGRKLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlxc1kxckhVNGJpVjVRNVZILmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNodW9uZy1naW8tbmd1b2ktdHV5ZXQKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chuong gio nguoi tuyet"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL9jH8H2rWijvWE3vmS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL9jH8H2rWijvWE3vmS.jpg", "https://pic1.imgdd.cc/i/035CL9kvUFneUgnFP1OSzP.jpg", "https://pic1.imgdd.cc/i/035CL9m4A2S055MNUxT3nO.jpg", "https://pic1.imgdd.cc/i/035CL9nLJRS4SLeQctw4dJ.jpg", "https://pic1.imgdd.cc/i/035CL9qsY1rHU4biV5Q5VH.jpg"]
+slug: bieu-do-moc-chuong-gio-nguoi-tuyet
+draft: true
+---

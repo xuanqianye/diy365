@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW1pZ3VydW1pIGNobyBkb2Mgc2FjaCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDRxTlVkV0xPQ2dHT3VITWdPLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDRxTlVkV0xPQ2dHT3VITWdPLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDR0MHJ0OWQzV25lVkhaV005LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWFtaWd1cnVtaS1jaG8tZG9jLXNhY2gKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc amigurumi cho doc sach"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL4qNUdWLOCgGOuHMgO.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL4qNUdWLOCgGOuHMgO.jpg", "https://pic1.imgdd.cc/i/035CL4t0rt9d3WneVHZWM9.jpg"]
+slug: bieu-do-moc-amigurumi-cho-doc-sach
+draft: true
+---

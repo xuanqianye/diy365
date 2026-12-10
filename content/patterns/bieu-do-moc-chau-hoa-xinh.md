@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hhdSBob2EgeGluaCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDhlS2Nra1Y3eVpqVldDUlpsLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDhlS2Nra1Y3eVpqVldDUlpsLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDhnRWxlakh4S2FueWI2WDFULmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNoYXUtaG9hLXhpbmgKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chau hoa xinh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8eKckkV7yZjVWCRZl.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8eKckkV7yZjVWCRZl.jpg", "https://pic1.imgdd.cc/i/035CL8gElejHxKanyb6X1T.jpg"]
+slug: bieu-do-moc-chau-hoa-xinh
+draft: true
+---

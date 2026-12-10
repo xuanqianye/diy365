@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbiBuaG8gZGFuZyB5ZXUgdm9pIGJlIHRyYWkgdG9jIGRlbiB2YSBiZSBnYWkgdG9jIGRvIG1hYyB2YXkgbWF1IHNhYyBydWMgcm8iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xSZDRMRThERE9ESUM2VFJuNi53ZWJwCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUmQ0TEU4RERPRElDNlRSbjYud2VicCJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iYW4tbmhvLWRhbmcteWV1LXZvaS1iZS10cmFpLXRvYy1kCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len ban nho dang yeu voi be trai toc den va be gai toc do mac vay mau sac ruc ro"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLRd4LE8DDODIC6TRn6.webp
+pinImage: ["https://pic1.imgdd.cc/i/035CLRd4LE8DDODIC6TRn6.webp"]
+slug: bieu-do-moc-len-ban-nho-dang-yeu-voi-be-trai-toc-d
+draft: true
+---

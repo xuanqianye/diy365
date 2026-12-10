@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIDEyIGN1bmcgaG9hbmcgZGFvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT282R2tkR2s0R3RZTExUbmguanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT282R2tkR2s0R3RZTExUbmguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT3BWb0JsR2xCWFlFUHlFQTMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT3JsbXY3MTlLOG9WREd2UjIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT3dJS2w2NmNWdEZKTExSZ2YuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT3lBMmx6VnI1c1dmWmJDTk0uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDJHck1UZnNVTldtRkcyU0QuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDNqN3F0dHF6cGc1T3BKbVguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDUzVWZ0U0dMcm52RzFmUXYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDZBVm9LeGY5OUpXQkp1MU8uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDdFYlJlZElXOVZhVndQREYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDhGbGxDVWowQUJLbndBdnEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUDlJVXg1WDF2MEo5SVhlN28uanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLTEyLWN1bmctaG9hbmctZGFvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len 12 cung hoang dao"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOo6GkdGk4GtYLLTnh.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOo6GkdGk4GtYLLTnh.jpg", "https://pic1.imgdd.cc/i/035CLOpVoBlGlBXYEPyEA3.jpg", "https://pic1.imgdd.cc/i/035CLOrlmv719K8oVDGvR2.jpg", "https://pic1.imgdd.cc/i/035CLOwIKl66cVtFJLLRgf.jpg", "https://pic1.imgdd.cc/i/035CLOyA2lzVr5sWfZbCNM.jpg", "https://pic1.imgdd.cc/i/035CLP2GrMTfsUNWmFG2SD.jpg", "https://pic1.imgdd.cc/i/035CLP3j7qttqzpg5OpJmX.jpg", "https://pic1.imgdd.cc/i/035CLP53UftSGLrnvG1fQv.jpg", "https://pic1.imgdd.cc/i/035CLP6AVoKxf99JWBJu1O.jpg", "https://pic1.imgdd.cc/i/035CLP7EbRedIW9VaVwPDF.jpg", "https://pic1.imgdd.cc/i/035CLP8FllCUj0ABKnwAvq.jpg", "https://pic1.imgdd.cc/i/035CLP9IUx5X1v0J9IXe7o.jpg"]
+slug: bieu-do-moc-len-12-cung-hoang-dao
+draft: true
+---

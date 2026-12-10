@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIG5hbSBub2VsIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNLblRBU1Jjc0lKZWV1YUxaRnouanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNLblRBU1Jjc0lKZWV1YUxaRnouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNLbldaVk03TllmQkt3Nm1uUWwuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLW5hbS1ub2VsCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be nam noel"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKnTASRcsIJeeuaLZFz.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKnTASRcsIJeeuaLZFz.jpg", "https://pic1.imgdd.cc/i/035CKnWZVM7NYfBKw6mnQl.jpg"]
+slug: bieu-do-moc-len-be-nam-noel
+draft: true
+---

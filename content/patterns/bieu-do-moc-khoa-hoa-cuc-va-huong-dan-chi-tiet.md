@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBob2EgY3VjIHZhIGh1b25nIGRhbiBjaGkgdGlldCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5TejU1S1BqUFJqdEU2V3lPLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5TejU1S1BqUFJqdEU2V3lPLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5VSUJhS1ZGSnUycER2QzUwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5XYkJpQms2MXMxRW9GZkw2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5kYjRMWVdzSVdyY2dpd0RBLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5lU2FpSWJlZDlKTEVkbHRwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5nVXZNUlNMNzNKRHRSZjc2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5oVUt6Q2d4VnV4ekI5VmJNLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtob2EtaG9hLWN1Yy12YS1odW9uZy1kYW4tY2hpLXRpZXQKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc khoa hoa cuc va huong dan chi tiet"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLNSz55KPjPRjtE6WyO.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLNSz55KPjPRjtE6WyO.jpg", "https://pic1.imgdd.cc/i/035CLNUIBaKVFJu2pDvC50.jpg", "https://pic1.imgdd.cc/i/035CLNWbBiBk61s1EoFfL6.jpg", "https://pic1.imgdd.cc/i/035CLNdb4LYWsIWrcgiwDA.jpg", "https://pic1.imgdd.cc/i/035CLNeSaiIbed9JLEdltp.jpg", "https://pic1.imgdd.cc/i/035CLNgUvMRSL73JDtRf76.jpg", "https://pic1.imgdd.cc/i/035CLNhUKzCgxVuxzB9VbM.jpg"]
+slug: bieu-do-moc-khoa-hoa-cuc-va-huong-dan-chi-tiet
+draft: true
+---

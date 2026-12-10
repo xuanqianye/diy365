@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJvYyBjaGlhIGtob2EgaGluaCBxdWFpIHZhdCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29nYUh1TXdlMG8xT2xDYTBxLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29nYUh1TXdlMG8xT2xDYTBxLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29pTTlIRVJ3RVdLaGpGWTdkLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1ib2MtY2hpYS1raG9hLWhpbmgtcXVhaS12YXQKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len boc chia khoa hinh quai vat"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKogaHuMwe0o1OlCa0q.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKogaHuMwe0o1OlCa0q.jpg", "https://pic1.imgdd.cc/i/035CKoiM9HERwEWKhjFY7d.jpg"]
+slug: bieu-do-moc-len-boc-chia-khoa-hinh-quai-vat
+draft: true
+---

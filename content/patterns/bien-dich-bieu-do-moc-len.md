@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmllbiBkaWNoIGJpZXUgZG8gbW9jIGxlbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDF4RkNCcXF3amwzS3lFZkI2LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDF4RkNCcXF3amwzS3lFZkI2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDIwb0JGU2hzbWdPVHpaRjdnLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDIzU0t1bWI4dElOQnNkN2tuLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDI1Wmp0dHNLQWxOdWhOMzBsLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDI3Y2Y3SWladFByUFlRbG5tLmpwZyJdCnNsdWc6IGJpZW4tZGljaC1iaWV1LWRvLW1vYy1sZW4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bien dich bieu do moc len"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL1xFCBqqwjl3KyEfB6.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL1xFCBqqwjl3KyEfB6.jpg", "https://pic1.imgdd.cc/i/035CL20oBFShsmgOTzZF7g.jpg", "https://pic1.imgdd.cc/i/035CL23SKumb8tINBsd7kn.jpg", "https://pic1.imgdd.cc/i/035CL25ZjttsKAlNuhN30l.jpg", "https://pic1.imgdd.cc/i/035CL27cf7IiZtPrPYQlnm.jpg"]
+slug: bien-dich-bieu-do-moc-len
+draft: true
+---

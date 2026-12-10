@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmFuaCBjYSBtYXUgcGFzdGVsIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNVBwQkR2bGo1SXdrSWl3UVYuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNVBwQkR2bGo1SXdrSWl3UVYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNVI3RE1XbEJBclhiNTFqN24uanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYmFuaC1jYS1tYXUtcGFzdGVsCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc banh ca mau pastel"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL5PpBDvlj5IwkIiwQV.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL5PpBDvlj5IwkIiwQV.jpg", "https://pic1.imgdd.cc/i/035CL5R7DMWlBArXb51j7n.jpg"]
+slug: bieu-do-moc-banh-ca-mau-pastel
+draft: true
+---

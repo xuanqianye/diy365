@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGh1b25nIGR1b25nIGNoaSB0aWV0IgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSERKVlFlVFdTMjRlTzZ5VnUuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSERKVlFlVFdTMjRlTzZ5VnUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSEVLc0RYelNlYzhPNG1iU0QuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLWh1b25nLWR1b25nLWNoaS10aWV0CmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa huong duong chi tiet"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLHDJVQeTWS24eO6yVu.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLHDJVQeTWS24eO6yVu.jpg", "https://pic1.imgdd.cc/i/035CLHEKsDXzSec8O4mbSD.jpg"]
+slug: bieu-do-moc-hoa-huong-duong-chi-tiet
+draft: true
+---

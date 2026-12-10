@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGEgbWEgbmdvYyBuZ2hlY2ggbWFjIHZheSB0aW0geGluaCB4YW4ga2VtIGh1b25nIGRhbiBjaGkgdGlldCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEUzajVEYTNyeHVUWTJ3UjRKLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEUzajVEYTNyeHVUWTJ3UjRKLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEU1NHVpV25HT1RWZU5ETG50LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEU2NDI0TnZwUTdTR0FnVEI2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEU3TEhxanl3N0FJWm9NTXZELmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhhLW1hLW5nb2MtbmdoZWNoLW1hYy12YXktdGltLXhpbmgteGFuCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc ha ma ngoc nghech mac vay tim xinh xan kem huong dan chi tiet"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLE3j5Da3rxuTY2wR4J.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLE3j5Da3rxuTY2wR4J.jpg", "https://pic1.imgdd.cc/i/035CLE54uiWnGOTVeNDLnt.jpg", "https://pic1.imgdd.cc/i/035CLE6424NvpQ7SGAgTB6.jpg", "https://pic1.imgdd.cc/i/035CLE7LHqjyw7AIZoMMvD.jpg"]
+slug: bieu-do-moc-ha-ma-ngoc-nghech-mac-vay-tim-xinh-xan
+draft: true
+---

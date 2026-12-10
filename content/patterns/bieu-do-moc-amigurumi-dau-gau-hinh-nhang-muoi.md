@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW1pZ3VydW1pIGRhdSBnYXUgaGluaCBuaGFuZyBtdW9pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNHVITDd0TnlwTkNscEhSZHQuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNHVITDd0TnlwTkNscEhSZHQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNHZWVFBVdVhoS20zemczQXkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNHdvNUtjOTlEdUJGUkl0eUIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNHlFMHF1Nk0zN2pkYkRYYmEuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYW1pZ3VydW1pLWRhdS1nYXUtaGluaC1uaGFuZy1tdW9pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc amigurumi dau gau hinh nhang muoi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL4uHL7tNypNClpHRdt.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL4uHL7tNypNClpHRdt.jpg", "https://pic1.imgdd.cc/i/035CL4vVTPUuXhKm3zg3Ay.jpg", "https://pic1.imgdd.cc/i/035CL4wo5Kc99DuBFRItyB.jpg", "https://pic1.imgdd.cc/i/035CL4yE0qu6M37jdbDXba.jpg"]
+slug: bieu-do-moc-amigurumi-dau-gau-hinh-nhang-muoi
+draft: true
+---

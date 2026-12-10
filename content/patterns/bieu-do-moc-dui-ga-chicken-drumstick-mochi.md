@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZHVpIGdhIGNoaWNrZW4gZHJ1bXN0aWNrIG1vY2hpIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQlBnc3dVWXMyTUlsUG1nckEuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQlBnc3dVWXMyTUlsUG1nckEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQlFkZk95S0kyVGpEWjFmUGsuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZHVpLWdhLWNoaWNrZW4tZHJ1bXN0aWNrLW1vY2hpCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc dui ga chicken drumstick mochi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBPgswUYs2MIlPmgrA.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBPgswUYs2MIlPmgrA.jpg", "https://pic1.imgdd.cc/i/035CLBQdfOyKI2TjDZ1fPk.jpg"]
+slug: bieu-do-moc-dui-ga-chicken-drumstick-mochi
+draft: true
+---

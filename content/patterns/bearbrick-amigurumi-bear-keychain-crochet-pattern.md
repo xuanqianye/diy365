@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmVhcmJyaWNrIGFtaWd1cnVtaSBiZWFyIGtleWNoYWluIGNyb2NoZXQgcGF0dGVybiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFqc253N3dueVMxTUtmY2t2LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFqc253N3dueVMxTUtmY2t2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFtREIzaE1KaTRCSVVvZjlCLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFvakV1Rkt4S2paZHN2UU1OLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFyc1VWcUQ4QXRmZEVBSUdFLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDF1ZEJGZzJibVFmSGoxQ0M1LmpwZyJdCnNsdWc6IGJlYXJicmljay1hbWlndXJ1bWktYmVhci1rZXljaGFpbi1jcm9jaGV0LXBhdHRlcm4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bearbrick amigurumi bear keychain crochet pattern"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL1jsnw7wnyS1MKfckv.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL1jsnw7wnyS1MKfckv.jpg", "https://pic1.imgdd.cc/i/035CL1mDB3hMJi4BIUof9B.jpg", "https://pic1.imgdd.cc/i/035CL1ojEuFKxKjZdsvQMN.jpg", "https://pic1.imgdd.cc/i/035CL1rsUVqD8AtfdEAIGE.jpg", "https://pic1.imgdd.cc/i/035CL1udBFg2bmQfHj1CC5.jpg"]
+slug: bearbrick-amigurumi-bear-keychain-crochet-pattern
+draft: true
+---

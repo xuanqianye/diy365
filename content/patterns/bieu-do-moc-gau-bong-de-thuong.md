@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IGJvbmcgZGUgdGh1b25nIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQnJpTjVadDh4cWh6V0lMY1IuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQnJpTjVadDh4cWh6V0lMY1IuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQnZYOTY2Y29LM2cyUGk4VFAuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LWJvbmctZGUtdGh1b25nCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau bong de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBriN5Zt8xqhzWILcR.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBriN5Zt8xqhzWILcR.jpg", "https://pic1.imgdd.cc/i/035CLBvX966coK3g2Pi8TP.jpg"]
+slug: bieu-do-moc-gau-bong-de-thuong
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hpYSBraG9hIGJ1cCBiZSBiYWMgc2kgbWF1IHRyYW5nIHhhbmggbmF1IHNpemUgbmhvIDE0Y20gdm9pIGh1b25nIGRhbiBjaGkgdGlldCBiYW5nIHZhbiBiYW4iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4aERDbUcwSEs3SWM2VnJJZy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4aERDbUcwSEs3SWM2VnJJZy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4aXJZcXJvUVdiNkRMTDhycC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4anQ3RzBsd1dRdGQ1YnBEby5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jaGlhLWtob2EtYnVwLWJlLWJhYy1zaS1tYXUtdHJhbmcteGFuaApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc chia khoa bup be bac si mau trang xanh nau size nho 14cm voi huong dan chi tiet bang van ban"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8hDCmG0HK7Ic6VrIg.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8hDCmG0HK7Ic6VrIg.jpg", "https://pic1.imgdd.cc/i/035CL8irYqroQWb6DLL8rp.jpg", "https://pic1.imgdd.cc/i/035CL8jt7G0lwWQtd5bpDo.jpg"]
+slug: bieu-do-moc-chia-khoa-bup-be-bac-si-mau-trang-xanh
+draft: true
+---

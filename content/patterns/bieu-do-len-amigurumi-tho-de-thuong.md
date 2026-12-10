@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBsZW4gYW1pZ3VydW1pIHRobyBkZSB0aHVvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzc1A3MlFVNTRrZk5PclBvMi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzc1A3MlFVNTRrZk5PclBvMi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzdWpCd3M0c0RMWUZMWHFpRy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzd0tLOXBKdjNSRklMeGJ0Ti5qcGciXQpzbHVnOiBiaWV1LWRvLWxlbi1hbWlndXJ1bWktdGhvLWRlLXRodW9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do len amigurumi tho de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL3sP72QU54kfNOrPo2.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL3sP72QU54kfNOrPo2.jpg", "https://pic1.imgdd.cc/i/035CL3ujBws4sDLYFLXqiG.jpg", "https://pic1.imgdd.cc/i/035CL3wKK9pJv3RFILxbtN.jpg"]
+slug: bieu-do-len-amigurumi-tho-de-thuong
+draft: true
+---

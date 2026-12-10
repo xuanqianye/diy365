@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2FwIGRvaSB2aXQgbGUgb20gbmhhdSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdxc2dFQ0w5Vm5vc2NPa0gxLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdxc2dFQ0w5Vm5vc2NPa0gxLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdzaTM0aG1GMUJDVjVjd2JNLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDd2M21lUkMwQ1NxSE1JVDNJLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDd3VVVCd3NlMkt2Nk1mMFg4LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDd4c3F6R1lKZVJkMTQ3WVVULmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDd6S3ZhbkxtOVN4UGVqUXh1LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDgxRHUzYnNOckMwWVB0dVo4LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNhcC1kb2ktdml0LWxlLW9tLW5oYXUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc cap doi vit le om nhau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL7qsgECL9VnoscOkH1.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL7qsgECL9VnoscOkH1.jpg", "https://pic1.imgdd.cc/i/035CL7si34hmF1BCV5cwbM.jpg", "https://pic1.imgdd.cc/i/035CL7v3meRC0CSqHMIT3I.jpg", "https://pic1.imgdd.cc/i/035CL7wUUBwse2Kv6Mf0X8.jpg", "https://pic1.imgdd.cc/i/035CL7xsqzGYJeRd147YUT.jpg", "https://pic1.imgdd.cc/i/035CL7zKvanLm9SxPejQxu.jpg", "https://pic1.imgdd.cc/i/035CL81Du3bsNrC0YPtuZ8.jpg"]
+slug: bieu-do-moc-cap-doi-vit-le-om-nhau
+draft: true
+---

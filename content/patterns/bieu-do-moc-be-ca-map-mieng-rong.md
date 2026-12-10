@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmUgY2EgbWFwIG1pZW5nIHJvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2UUdiTzRkVWRicVRlaVJvUy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2UUdiTzRkVWRicVRlaVJvUy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2U0ZjaVZsWGtLUnFvcjVEQS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2VHM3eTEwRHZXZkNWd2E5Yy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2VmNvWFdYYXJBSmM1bzh4Vi5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1iZS1jYS1tYXAtbWllbmctcm9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc be ca map mieng rong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6QGbO4dUdbqTeiRoS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6QGbO4dUdbqTeiRoS.jpg", "https://pic1.imgdd.cc/i/035CL6SFciVlXkKRqor5DA.jpg", "https://pic1.imgdd.cc/i/035CL6Ts7y10DvWfCVwa9c.jpg", "https://pic1.imgdd.cc/i/035CL6VcoXWXarAJc5o8xV.jpg"]
+slug: bieu-do-moc-be-ca-map-mieng-rong
+draft: true
+---

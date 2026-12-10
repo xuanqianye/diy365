@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGFsbG93ZWVuIHR1aSBrZW8gbWEga2l0dHkgdmEgbWVvIG1hYyBza2luIG1hIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRTlaSnNYSlFlanFHdUczMGMuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRTlaSnNYSlFlanFHdUczMGMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRUJUQVJ4aTBKNGpiRGVCaFEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRURTVHdCSXNuTkV5bFFBU3AuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaGFsbG93ZWVuLXR1aS1rZW8tbWEta2l0dHktdmEtbWVvLW1hYy0KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc halloween tui keo ma kitty va meo mac skin ma"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLE9ZJsXJQejqGuG30c.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLE9ZJsXJQejqGuG30c.jpg", "https://pic1.imgdd.cc/i/035CLEBTARxi0J4jbDeBhQ.jpg", "https://pic1.imgdd.cc/i/035CLEDSTwBIsnNEylQASp.jpg"]
+slug: bieu-do-moc-halloween-tui-keo-ma-kitty-va-meo-mac-
+draft: true
+---

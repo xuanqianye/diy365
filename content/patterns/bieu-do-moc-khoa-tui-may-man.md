@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSB0dWkgbWF5IG1hbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9ZcTFyYU5FcVVYZ1JVaXZPLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9ZcTFyYU5FcVVYZ1JVaXZPLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9hV0VnRml2dXd2OHVja3JXLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtob2EtdHVpLW1heS1tYW4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc khoa tui may man"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOYq1raNEqUXgRUivO.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOYq1raNEqUXgRUivO.jpg", "https://pic1.imgdd.cc/i/035CLOaWEgFivuwv8uckrW.jpg"]
+slug: bieu-do-moc-khoa-tui-may-man
+draft: true
+---

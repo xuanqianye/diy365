@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJha3Vnb3Uga2F0c3VraSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFI1V1BMdUF0V2NvbHNjTG5ILmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFI1V1BMdUF0V2NvbHNjTG5ILmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFJDZW02ZkZPVWRhc0pDM1R3LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFJhZlVVS25QYlBnYzBEVEZqLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iYWt1Z291LWthdHN1a2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len bakugou katsuki"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLR5WPLuAtWcolscLnH.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLR5WPLuAtWcolscLnH.jpg", "https://pic1.imgdd.cc/i/035CLRCem6fFOUdasJC3Tw.jpg", "https://pic1.imgdd.cc/i/035CLRafUUKnPbPgc0DTFj.jpg"]
+slug: bieu-do-moc-len-bakugou-katsuki
+draft: true
+---

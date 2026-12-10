@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGFpIGh1b3UgY29uIHN1IHR1IGNvbiBtb3RoIGNhbSB2YSBraGkgYW1pZ3VydW1pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEJodmtnYWRjN1RyaFpQWjAuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEJodmtnYWRjN1RyaFpQWjAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEQzNVJLZGgzcTNaeTMwT0cuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEVSOW1zdzhEemE5eDhGeDkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEZkdmV1aDlCRmxPb2xQazcuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEdvd0poNk9jWElxcGY0bmEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEkyTzlmZjZOYm5oYWpmRzcuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEpKOVFkQ1RmWUN0YjRRM08uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUEtUeTZzMVlWNTJHaFVyTkEuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWFpLWh1b3UtY29uLXN1LXR1LWNvbi1tb3RoLWNhbS12YS0KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len ai huou con su tu con moth cam va khi amigurumi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLPBhvkgadc7TrhZPZ0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLPBhvkgadc7TrhZPZ0.jpg", "https://pic1.imgdd.cc/i/035CLPD35RKdh3q3Zy30OG.jpg", "https://pic1.imgdd.cc/i/035CLPER9msw8Dza9x8Fx9.jpg", "https://pic1.imgdd.cc/i/035CLPFdveuh9BFlOolPk7.jpg", "https://pic1.imgdd.cc/i/035CLPGowJh6OcXIqpf4na.jpg", "https://pic1.imgdd.cc/i/035CLPI2O9ff6NbnhajfG7.jpg", "https://pic1.imgdd.cc/i/035CLPJJ9QdCTfYCtb4Q3O.jpg", "https://pic1.imgdd.cc/i/035CLPKTy6s1YV52GhUrNA.jpg"]
+slug: bieu-do-moc-len-ai-huou-con-su-tu-con-moth-cam-va-
+draft: true
+---

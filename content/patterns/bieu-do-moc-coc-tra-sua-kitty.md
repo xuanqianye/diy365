@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY29jIHRyYSBzdWEga2l0dHkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBWUxtOE93SFVWeU9wRkZFWC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBWUxtOE93SFVWeU9wRkZFWC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBYVNta1ZGbElPSzZ0ajlGcy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jb2MtdHJhLXN1YS1raXR0eQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc coc tra sua kitty"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAYLm8OwHUVyOpFFEX.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAYLm8OwHUVyOpFFEX.jpg", "https://pic1.imgdd.cc/i/035CLAaSmkVFlIOK6tj9Fs.jpg"]
+slug: bieu-do-moc-coc-tra-sua-kitty
+draft: true
+---

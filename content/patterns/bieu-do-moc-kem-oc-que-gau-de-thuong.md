@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VtIG9jIHF1ZSBnYXUgZGUgdGh1b25nIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSWhhaU1mOGozZXZ3akd3eUguanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSWhhaU1mOGozZXZ3akd3eUguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSWlySGVKVnlKQnE5V3M1UWIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSWs1UGFEUWZEcHMyUlVtQkIuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2VtLW9jLXF1ZS1nYXUtZGUtdGh1b25nCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc kem oc que gau de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIhaiMf8j3evwjGwyH.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIhaiMf8j3evwjGwyH.jpg", "https://pic1.imgdd.cc/i/035CLIirHeJVyJBq9Ws5Qb.jpg", "https://pic1.imgdd.cc/i/035CLIk5PaDQfDps2RUmBB.jpg"]
+slug: bieu-do-moc-kem-oc-que-gau-de-thuong
+draft: true
+---

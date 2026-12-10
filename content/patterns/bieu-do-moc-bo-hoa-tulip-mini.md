@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYm8gaG9hIHR1bGlwIG1pbmkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2djNTT0ExdnVPcXBUV3FBSC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2djNTT0ExdnVPcXBUV3FBSC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2eDlhd0Jva0J0UEdNQnlLNS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1iby1ob2EtdHVsaXAtbWluaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc bo hoa tulip mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6v3SOA1vuOqpTWqAH.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6v3SOA1vuOqpTWqAH.jpg", "https://pic1.imgdd.cc/i/035CL6x9awBokBtPGMByK5.jpg"]
+slug: bieu-do-moc-bo-hoa-tulip-mini
+draft: true
+---

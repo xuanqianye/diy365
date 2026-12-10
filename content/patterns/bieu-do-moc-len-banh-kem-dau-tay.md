@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmgga2VtIGRhdSB0YXkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTUTlyek1KWU93N25oR0h0Qi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTUTlyek1KWU93N25oR0h0Qi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTUmtvUFlBYXZkQ1NnT2NCOC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYmFuaC1rZW0tZGF1LXRheQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len banh kem dau tay"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLSQ9rzMJYOw7nhGHtB.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLSQ9rzMJYOw7nhGHtB.jpg", "https://pic1.imgdd.cc/i/035CLSRkoPYAavdCSgOcB8.jpg"]
+slug: bieu-do-moc-len-banh-kem-dau-tay
+draft: true
+---

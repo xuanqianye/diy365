@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhY2ggdHVvYyBtaW5pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUjI2Z1VNQ3pWaGZtWEZ1M2MuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUjI2Z1VNQ3pWaGZtWEZ1M2MuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUjRCQUUxR1o4NzhNUXNTcWguanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJhY2gtdHVvYy1taW5pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len bach tuoc mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLR26gUMCzVhfmXFu3c.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLR26gUMCzVhfmXFu3c.jpg", "https://pic1.imgdd.cc/i/035CLR4BAE1GZ878MQsSqh.jpg"]
+slug: bieu-do-moc-len-bach-tuoc-mini
+draft: true
+---

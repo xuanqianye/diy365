@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGN1YyBob2EgbWkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGb2FoZEJHdkZzcmgxb0hKSy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGb2FoZEJHdkZzcmgxb0hKSy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGcHprWjE4NFdzNGJjMVBVNS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1ob2EtY3VjLWhvYS1taQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc hoa cuc hoa mi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLFoahdBGvFsrh1oHJK.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLFoahdBGvFsrh1oHJK.jpg", "https://pic1.imgdd.cc/i/035CLFpzkZ184Ws4bc1PU5.jpg"]
+slug: bieu-do-moc-hoa-cuc-hoa-mi
+draft: true
+---

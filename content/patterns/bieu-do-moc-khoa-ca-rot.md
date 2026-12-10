@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBjYSByb3QiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xNTllBMlNiZ1NiR21mVkR5cy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xNTllBMlNiZ1NiR21mVkR5cy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xNT1Z1dm9zSzd5YjQ1UmpuNC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1raG9hLWNhLXJvdApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc khoa ca rot"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLMNYA2SbgSbGmfVDys.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLMNYA2SbgSbGmfVDys.jpg", "https://pic1.imgdd.cc/i/035CLMOVuvosK7yb45Rjn4.jpg"]
+slug: bieu-do-moc-khoa-ca-rot
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VwIGhpbmggaGVvIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSXpYcHdGa0JGMGhHY2Q5bTIuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSXpYcHdGa0JGMGhHY2Q5bTIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSjFkMDZGY29CU2RIZE1LeDIuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2VwLWhpbmgtaGVvCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc kep hinh heo"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIzXpwFkBF0hGcd9m2.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIzXpwFkBF0hGcd9m2.jpg", "https://pic1.imgdd.cc/i/035CLJ1d06FcoBSdHdMKx2.jpg"]
+slug: bieu-do-moc-kep-hinh-heo
+draft: true
+---

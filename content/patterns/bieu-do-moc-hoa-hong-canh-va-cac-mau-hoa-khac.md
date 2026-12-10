@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGhvbmcgY2FuaCB2YSBjYWMgbWF1IGhvYSBraGFjIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1I1MHIwQlo4SlRsZWJWNkIuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1I1MHIwQlo4SlRsZWJWNkIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1NPblpkZzc5bDNzbk1RM20uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1RXejU0a0RKZGpVbUNFd3IuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1VrUjVldExodXNrSkpUZFUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1czOUpDc1h5djZCVlU3TzQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1hFd1RYeVNvYjdnZEJlaFQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR1lid2lnandXNUVHQjNEMjYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2IxZmdJTXlGREhiV3NUcWYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2NpcjRodHhyb3BHVkVDU2YuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMR2UzUUJ5N3ZzN1JWTEJRNnouanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLWhvbmctY2FuaC12YS1jYWMtbWF1LWhvYS1raGFjCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa hong canh va cac mau hoa khac"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGR50r0BZ8JTlebV6B.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGR50r0BZ8JTlebV6B.jpg", "https://pic1.imgdd.cc/i/035CLGSOnZdg79l3snMQ3m.jpg", "https://pic1.imgdd.cc/i/035CLGTWz54kDJdjUmCEwr.jpg", "https://pic1.imgdd.cc/i/035CLGUkR5etLhuskJJTdU.jpg", "https://pic1.imgdd.cc/i/035CLGW39JCsXyv6BVU7O4.jpg", "https://pic1.imgdd.cc/i/035CLGXEwTXySob7gdBehT.jpg", "https://pic1.imgdd.cc/i/035CLGYbwigjwW5EGB3D26.jpg", "https://pic1.imgdd.cc/i/035CLGb1fgIMyFDHbWsTqf.jpg", "https://pic1.imgdd.cc/i/035CLGcir4htxropGVECSf.jpg", "https://pic1.imgdd.cc/i/035CLGe3QBy7vs7RVLBQ6z.jpg"]
+slug: bieu-do-moc-hoa-hong-canh-va-cac-mau-hoa-khac
+draft: true
+---

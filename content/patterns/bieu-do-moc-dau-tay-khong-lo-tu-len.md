@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZGF1IHRheSBraG9uZyBsbyB0dSBsZW4iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBdERjbmlQOElLQ215NnlkbS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xBdERjbmlQOElLQ215NnlkbS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1kYXUtdGF5LWtob25nLWxvLXR1LWxlbgpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc dau tay khong lo tu len"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAtDcniP8IKCmy6ydm.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAtDcniP8IKCmy6ydm.jpg"]
+slug: bieu-do-moc-dau-tay-khong-lo-tu-len
+draft: true
+---

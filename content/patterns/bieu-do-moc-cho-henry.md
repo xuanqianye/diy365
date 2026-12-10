@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hvIGhlbnJ5IgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHFPZ21PSjRHZW54WUlTT2cuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHFPZ21PSjRHZW54WUlTT2cuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHM4elBZWUpDNkhSaFZneTYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHQzV2NoRnNLRmJGUlFZZjEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHR3YlZBVllhc0lsSW1oNXMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHZEcXc3SmZxclBHUXJVb3QuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHd0bGdQdkJDRXlIekdEa1guanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtY2hvLWhlbnJ5CmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc cho henry"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8qOgmOJ4GenxYISOg.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8qOgmOJ4GenxYISOg.jpg", "https://pic1.imgdd.cc/i/035CL8s8zPYYJC6HRhVgy6.jpg", "https://pic1.imgdd.cc/i/035CL8t3WchFsKFbFRQYf1.jpg", "https://pic1.imgdd.cc/i/035CL8twbVAVYasIlImh5s.jpg", "https://pic1.imgdd.cc/i/035CL8vDqw7JfqrPGQrUot.jpg", "https://pic1.imgdd.cc/i/035CL8wtlgPvBCEyHzGDkX.jpg"]
+slug: bieu-do-moc-cho-henry
+draft: true
+---

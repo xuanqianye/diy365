@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGxlbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEhMUzQxbU5IY2JxZUFzSzdTLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEhMUzQxbU5IY2JxZUFzSzdTLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEhQemFQa3o3Nnp6amZHZTA3LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1sZW4KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hoa len"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLHLS41mNHcbqeAsK7S.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLHLS41mNHcbqeAsK7S.jpg", "https://pic1.imgdd.cc/i/035CLHPzaPkz76zzjfGe07.jpg"]
+slug: bieu-do-moc-hoa-len
+draft: true
+---

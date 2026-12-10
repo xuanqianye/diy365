@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IHRlZGR5IgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMREJBOEFsU0J3blpvbXduMGguanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMREJBOEFsU0J3blpvbXduMGguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRENEM0xZcnpOWWdXTGY3anAuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LXRlZGR5CmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau teddy"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLDBA8AlSBwnZomwn0h.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLDBA8AlSBwnZomwn0h.jpg", "https://pic1.imgdd.cc/i/035CLDCD3LYrzNYgWLf7jp.jpg"]
+slug: bieu-do-moc-gau-teddy
+draft: true
+---

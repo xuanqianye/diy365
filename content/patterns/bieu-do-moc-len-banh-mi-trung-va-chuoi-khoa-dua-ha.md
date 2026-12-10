@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmggbWkgdHJ1bmcgdmEgY2h1b2kga2hvYSBkdWEgaGF1IgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2JzbUdKQmhLbjNkSVY4V0UuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2JzbUdKQmhLbjNkSVY4V0UuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2UyRTlHRXVuSEM4aXJJa20uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2hMUTU1U0ZpMmdUVU5rR1ouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2l2VVJWRzl1RjhoRTVUa28uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU2xUSXpFR09IbDVZbEJOV0guanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU25kM0dYaDhoSGc5d0Y3dEUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU29vZTNaczkwM005U0NzMWsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU3F2eDU3Q2ZjV3hMTVNZeHMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU3RBVEt3NURXMm1wTk1NeEUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU3Y5T2N4M2x0Wk41TUUzdHkuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJhbmgtbWktdHJ1bmctdmEtY2h1b2kta2hvYS1kdWEtaGEKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len banh mi trung va chuoi khoa dua hau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLSbsmGJBhKn3dIV8WE.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLSbsmGJBhKn3dIV8WE.jpg", "https://pic1.imgdd.cc/i/035CLSe2E9GEunHC8irIkm.jpg", "https://pic1.imgdd.cc/i/035CLShLQ55SFi2gTUNkGZ.jpg", "https://pic1.imgdd.cc/i/035CLSivURVG9uF8hE5Tko.jpg", "https://pic1.imgdd.cc/i/035CLSlTIzEGOHl5YlBNWH.jpg", "https://pic1.imgdd.cc/i/035CLSnd3GXh8hHg9wF7tE.jpg", "https://pic1.imgdd.cc/i/035CLSooe3Zs903M9SCs1k.jpg", "https://pic1.imgdd.cc/i/035CLSqvx57CfcWxLMSYxs.jpg", "https://pic1.imgdd.cc/i/035CLStATKw5DW2mpNMMxE.jpg", "https://pic1.imgdd.cc/i/035CLSv9Ocx3ltZN5ME3ty.jpg"]
+slug: bieu-do-moc-len-banh-mi-trung-va-chuoi-khoa-dua-ha
+draft: true
+---

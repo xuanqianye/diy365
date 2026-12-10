@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmllbiBkaWNoIG5oaWV1IG1hdSB2aXQgY3JvY2hldCB2aXQgbXUgZGF1IHZpdCBuZ3Ugdml0IGNoYW4gbmFuIHZpdCBkaSBiaWVuIHZpdCBob2EiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyUWQ2MDI1T0k3SUk1UHF2RS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyUWQ2MDI1T0k3SUk1UHF2RS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyUzlxZ2wxZFNHZEs1RHc2Ui5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyVGxCMG9MVGRIYlVWSXRuTi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyVm1YTkR2RDRJWGQ0WnVGTS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyWHp0MTFIVXdHc2RIM0tPNS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wyWmhHYkdrRHdNWTBBOFlkaC5qcGciXQpzbHVnOiBiaWVuLWRpY2gtbmhpZXUtbWF1LXZpdC1jcm9jaGV0LXZpdC1tdS1kYXUtdml0LW5ndQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bien dich nhieu mau vit crochet vit mu dau vit ngu vit chan nan vit di bien vit hoa"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL2Qd6025OI7II5PqvE.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL2Qd6025OI7II5PqvE.jpg", "https://pic1.imgdd.cc/i/035CL2S9qgl1dSGdK5Dw6R.jpg", "https://pic1.imgdd.cc/i/035CL2TlB0oLTdHbUVItnN.jpg", "https://pic1.imgdd.cc/i/035CL2VmXNDvD4IXd4ZuFM.jpg", "https://pic1.imgdd.cc/i/035CL2Xzt11HUwGsdH3KO5.jpg", "https://pic1.imgdd.cc/i/035CL2ZhGbGkDwMY0A8Ydh.jpg"]
+slug: bien-dich-nhieu-mau-vit-crochet-vit-mu-dau-vit-ngu
+draft: true
+---

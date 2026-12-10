@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBjYSBjaHVhIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTUlENzlJNU9obzMwbVhYNkQuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTUlENzlJNU9obzMwbVhYNkQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTUtLUU5uN2hoZWJYRHFQVkcuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2hvYS1jYS1jaHVhCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa ca chua"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLMID79I5Oho30mXX6D.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLMID79I5Oho30mXX6D.jpg", "https://pic1.imgdd.cc/i/035CLMKKQNn7hhebXDqPVG.jpg"]
+slug: bieu-do-moc-khoa-ca-chua
+draft: true
+---

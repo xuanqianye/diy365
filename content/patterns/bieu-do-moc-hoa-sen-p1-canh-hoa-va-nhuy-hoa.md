@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIHNlbiBwMSBjYW5oIGhvYSB2YSBuaHV5IGhvYSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElSYXFtaEwxcFIyY2k0NFB6LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTElSYXFtaEwxcFIyY2k0NFB6LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1zZW4tcDEtY2FuaC1ob2EtdmEtbmh1eS1ob2EKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hoa sen p1 canh hoa va nhuy hoa"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIRaqmhL1pR2ci44Pz.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIRaqmhL1pR2ci44Pz.jpg"]
+slug: bieu-do-moc-hoa-sen-p1-canh-hoa-va-nhuy-hoa
+draft: true
+---

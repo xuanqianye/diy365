@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2Egc3VwIGxvIGFtaWd1cnVtaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJqMUoyeFJweVoxSnhMM3QwLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJqMUoyeFJweVoxSnhMM3QwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJrRlhCZVlkcUZtekhnS1c0LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWdhLXN1cC1sby1hbWlndXJ1bWkKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc ga sup lo amigurumi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBj1J2xRpyZ1JxL3t0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBj1J2xRpyZ1JxL3t0.jpg", "https://pic1.imgdd.cc/i/035CLBkFXBeYdqFmzHgKW4.jpg"]
+slug: bieu-do-moc-ga-sup-lo-amigurumi
+draft: true
+---

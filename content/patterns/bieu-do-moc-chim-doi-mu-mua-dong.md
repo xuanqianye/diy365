@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hpbSBkb2kgbXUgbXVhIGRvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4bTZINzJsWXBDRnNmb0h2WC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4bTZINzJsWXBDRnNmb0h2WC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4bloxdHF6Q0NxbkllR3hsci5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jaGltLWRvaS1tdS1tdWEtZG9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc chim doi mu mua dong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8m6H72lYpCFsfoHvX.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8m6H72lYpCFsfoHvX.jpg", "https://pic1.imgdd.cc/i/035CL8nZ1tqzCCqnIeGxlr.jpg"]
+slug: bieu-do-moc-chim-doi-mu-mua-dong
+draft: true
+---

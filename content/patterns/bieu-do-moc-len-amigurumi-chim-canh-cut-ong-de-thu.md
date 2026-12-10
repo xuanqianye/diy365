@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGFtaWd1cnVtaSBjaGltIGNhbmggY3V0IG9uZyBkZSB0aHVvbmcgdm9pIG11IHZhbmcgdmEgZG9pIGNhbmggeGFuaCBjaG8gYnVwIGJlIHRodSBuaG9pIGJvbmcgZGFuZyB5ZXUiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xQc0lsUzhKeG5md1lOTW4wOC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xQc0lsUzhKeG5md1lOTW4wOC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xQdHVhVzhKbHpYNnlBN1ZoMC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xQeHJrUWZHdnA0M2tsdU9QYi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xRMEhCakFjYkdhVnlUZEZEby5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xRMnhJTTRkWnBrNTNLNEk4OS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xRNjZ3MFJFUWN3eFRXUzJ1Ni5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYW1pZ3VydW1pLWNoaW0tY2FuaC1jdXQtb25nLWRlLXRodQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len amigurumi chim canh cut ong de thuong voi mu vang va doi canh xanh cho bup be thu nhoi bong dang yeu"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLPsIlS8JxnfwYNMn08.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLPsIlS8JxnfwYNMn08.jpg", "https://pic1.imgdd.cc/i/035CLPtuaW8JlzX6yA7Vh0.jpg", "https://pic1.imgdd.cc/i/035CLPxrkQfGvp43kluOPb.jpg", "https://pic1.imgdd.cc/i/035CLQ0HBjAcbGaVyTdFDo.jpg", "https://pic1.imgdd.cc/i/035CLQ2xIM4dZpk53K4I89.jpg", "https://pic1.imgdd.cc/i/035CLQ66w0REQcwxTWS2u6.jpg"]
+slug: bieu-do-moc-len-amigurumi-chim-canh-cut-ong-de-thu
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIG9uZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25ZQXZnUlZoN2hCNTZ3UXB2LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25ZQXZnUlZoN2hCNTZ3UXB2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25iTHE3SEpJbkFaa0RNWkhTLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS25mckprSUtaTjJmTTRlN0czLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS1vbmcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be ong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKnYAvgRVh7hB56wQpv.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKnYAvgRVh7hB56wQpv.jpg", "https://pic1.imgdd.cc/i/035CKnbLq7HJInAZkDMZHS.jpg", "https://pic1.imgdd.cc/i/035CKnfrJkIKZN2fM4e7G3.jpg"]
+slug: bieu-do-moc-len-be-ong
+draft: true
+---

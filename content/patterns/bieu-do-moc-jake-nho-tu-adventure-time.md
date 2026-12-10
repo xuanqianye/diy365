@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgamFrZSBuaG8gdHUgYWR2ZW50dXJlIHRpbWUiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJYlV5WHV2Mk5TUXBiSDdRai5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJYlV5WHV2Mk5TUXBiSDdRai5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJZEVhd0J2eVIxTmxEVDF3Ny5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1qYWtlLW5oby10dS1hZHZlbnR1cmUtdGltZQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc jake nho tu adventure time"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIbUyXuv2NSQpbH7Qj.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIbUyXuv2NSQpbH7Qj.jpg", "https://pic1.imgdd.cc/i/035CLIdEawBvyR1NlDT1w7.jpg"]
+slug: bieu-do-moc-jake-nho-tu-adventure-time
+draft: true
+---

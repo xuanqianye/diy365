@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgamFrZSB0b2lsZXQgYWR2ZW50dXJlIHRpbWUiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJZWdUSTA5bmJiSVJnRGQ3VS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJZWdUSTA5bmJiSVJnRGQ3VS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xJZ01tQVRQUnRwb0tIZHRKNy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1qYWtlLXRvaWxldC1hZHZlbnR1cmUtdGltZQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc jake toilet adventure time"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIegTI09nbbIRgDd7U.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIegTI09nbbIRgDd7U.jpg", "https://pic1.imgdd.cc/i/035CLIgMmATPRtpoKHdtJ7.jpg"]
+slug: bieu-do-moc-jake-toilet-adventure-time
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hvIHB1ZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDk2SnkwaDdJekNxdnVyNHZCLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDk2SnkwaDdJekNxdnVyNHZCLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlERW1RTjZ3SUlzdGVCblY0LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNoby1wdWcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc cho pug"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL96Jy0h7IzCqvur4vB.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL96Jy0h7IzCqvur4vB.jpg", "https://pic1.imgdd.cc/i/035CL9DEmQN6wIIsteBnV4.jpg"]
+slug: bieu-do-moc-cho-pug
+draft: true
+---

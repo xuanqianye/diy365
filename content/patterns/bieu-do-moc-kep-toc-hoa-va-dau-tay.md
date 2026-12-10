@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VwIHRvYyBob2EgdmEgZGF1IHRheSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtibDFoWFoyNFByaXNFcWtsLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtibDFoWFoyNFByaXNFcWtsLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtkS0RPdU1PaVdyYm1PYnA4LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtmbDc4N1Z1bDhtcE9kVjhBLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtoSlE5VGRySTdndURVcXduLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtqRWR1dDRCTld5TVZ0SVhiLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtrZTVGQmFBTDlWRU4zYXpvLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEttMENrSXlyRUpQeGNoeWRrLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEtxMlhOTlNPcFVrOWszVHBHLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtlcC10b2MtaG9hLXZhLWRhdS10YXkKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc kep toc hoa va dau tay"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLKbl1hXZ24PrisEqkl.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLKbl1hXZ24PrisEqkl.jpg", "https://pic1.imgdd.cc/i/035CLKdKDOuMOiWrbmObp8.jpg", "https://pic1.imgdd.cc/i/035CLKfl787Vul8mpOdV8A.jpg", "https://pic1.imgdd.cc/i/035CLKhJQ9TdrI7guDUqwn.jpg", "https://pic1.imgdd.cc/i/035CLKjEdut4BNWyMVtIXb.jpg", "https://pic1.imgdd.cc/i/035CLKke5FBaAL9VEN3azo.jpg", "https://pic1.imgdd.cc/i/035CLKm0CkIyrEJPxchydk.jpg", "https://pic1.imgdd.cc/i/035CLKq2XNNSOpUk9k3TpG.jpg"]
+slug: bieu-do-moc-kep-toc-hoa-va-dau-tay
+draft: true
+---

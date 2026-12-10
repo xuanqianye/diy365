@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmUgdGhvIGRlbyB0dWkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvbFF1elJEcjJPbk5LUTRYVy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvbFF1elJEcjJPbk5LUTRYVy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvcFIwSHJhUTZQUGRuUnFvcy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvc3ZuTkhQc1V2eDZOOUhJai5qcGciXQpzbHVnOiBiZS10aG8tZGVvLXR1aQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "be tho deo tui"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKolQuzRDr2OnNKQ4XW.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKolQuzRDr2OnNKQ4XW.jpg", "https://pic1.imgdd.cc/i/035CKopR0HraQ6PPdnRqos.jpg", "https://pic1.imgdd.cc/i/035CKosvnNHPsUvx6N9HIj.jpg"]
+slug: be-tho-deo-tui
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGUgbW8gdml0IgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2x5VFRZTTBtY1M4Q2FvRGEuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2x5VFRZTTBtY1M4Q2FvRGEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT24xVXNSVEo4ZVJiN3ZMN1MuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGUtbW8tdml0CmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc le mo vit"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOlyTTYM0mcS8CaoDa.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOlyTTYM0mcS8CaoDa.jpg", "https://pic1.imgdd.cc/i/035CLOn1UsRTJ8eRb7vL7S.jpg"]
+slug: bieu-do-moc-le-mo-vit
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmUgdGhvIGRlbyB0dWkgeGFjaCBjYSByb3QiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvdHRBQ1VSSWd6YlhUUGtrTy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvdHRBQ1VSSWd6YlhUUGtrTy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tvdzFYbWZyczhjR3NIWGQzYi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tveExvZWZrYThlN2czMWpPWS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0tveWVRam16MnlJbVNUeUZOZS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twMDNadnJBUnVCdUFtTGxHUC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twMVlIWFNLMXdzblA3QW9YTi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twM1BQRWtjY0ZRT2NLWG1ycS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twNHZOR3ZiYzVZUUNPbTNuRC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twQzlVZWw5bVNUTjkxVHdhYi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twRVZvR1Z1QUgzczFqSnZlRS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twRmtpbEx3VUtQWFpuVHI0WC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0twSEkzZnNCWDhMTHVrZzJuVS5qcGciXQpzbHVnOiBiZS10aG8tZGVvLXR1aS14YWNoLWNhLXJvdApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "be tho deo tui xach ca rot"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKottACURIgzbXTPkkO.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKottACURIgzbXTPkkO.jpg", "https://pic1.imgdd.cc/i/035CKow1Xmfrs8cGsHXd3b.jpg", "https://pic1.imgdd.cc/i/035CKoxLoefka8e7g31jOY.jpg", "https://pic1.imgdd.cc/i/035CKoyeQjmz2yImSTyFNe.jpg", "https://pic1.imgdd.cc/i/035CKp03ZvrARuBuAmLlGP.jpg", "https://pic1.imgdd.cc/i/035CKp1YHXSK1wsnP7AoXN.jpg", "https://pic1.imgdd.cc/i/035CKp3PPEkccFQOcKXmrq.jpg", "https://pic1.imgdd.cc/i/035CKp4vNGvbc5YQCOm3nD.jpg", "https://pic1.imgdd.cc/i/035CKpC9Uel9mSTN91Twab.jpg", "https://pic1.imgdd.cc/i/035CKpEVoGVuAH3s1jJveE.jpg", "https://pic1.imgdd.cc/i/035CKpFkilLwUKPXZnTr4X.jpg", "https://pic1.imgdd.cc/i/035CKpHI3fsBX8LLukg2nU.jpg"]
+slug: be-tho-deo-tui-xach-ca-rot
+draft: true
+---

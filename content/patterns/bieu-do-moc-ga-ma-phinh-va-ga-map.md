@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2EgbWEgcGhpbmggdmEgZ2EgbWFwIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmFxVlM0VVZPaFpQVUtidjUuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmFxVlM0VVZPaFpQVUtidjUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmQyNkk2ODI5VWhDbExiM3cuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmU5MTkzUE5HTGlxY0pXcmMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmZNWXh5WjJHQ2dZenFRY3AuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmgxN0VUNTZFT1ZrckN6eWsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQmkxek01OXVza1M5QzF1WW0uanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2EtbWEtcGhpbmgtdmEtZ2EtbWFwCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc ga ma phinh va ga map"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBaqVS4UVOhZPUKbv5.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBaqVS4UVOhZPUKbv5.jpg", "https://pic1.imgdd.cc/i/035CLBd26I6829UhClLb3w.jpg", "https://pic1.imgdd.cc/i/035CLBe9193PNGLiqcJWrc.jpg", "https://pic1.imgdd.cc/i/035CLBfMYxyZ2GCgYzqQcp.jpg", "https://pic1.imgdd.cc/i/035CLBh17ET56EOVkrCzyk.jpg", "https://pic1.imgdd.cc/i/035CLBi1zM59uskS9C1uYm.jpg"]
+slug: bieu-do-moc-ga-ma-phinh-va-ga-map
+draft: true
+---

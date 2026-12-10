@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2VwIGNhIHRpbSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEl2OGhRZHdPUFFXUzRvWWhpLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEl2OGhRZHdPUFFXUzRvWWhpLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEl3YVR2M3JwY0VPeVhjb1ZSLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtlcC1jYS10aW0KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc kep ca tim"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIv8hQdwOPQWS4oYhi.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIv8hQdwOPQWS4oYhi.jpg", "https://pic1.imgdd.cc/i/035CLIwaTv3rpcEOyXcoVR.jpg"]
+slug: bieu-do-moc-kep-ca-tim
+draft: true
+---

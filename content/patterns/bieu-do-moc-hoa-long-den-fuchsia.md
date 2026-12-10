@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGxvbmcgZGVuIGZ1Y2hzaWEiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIUlFhTjlqN1prb1REZ09Ucy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIUlFhTjlqN1prb1REZ09Ucy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIU25PWHgweEoybmhIQkNsUy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIVXNNSGNtU2tkZVZXTnNxYy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIV1pMZ0Eya0RIOVJJbVM4Yi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xIWFZwc1ozcFp6WUliejlGWS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1ob2EtbG9uZy1kZW4tZnVjaHNpYQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc hoa long den fuchsia"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLHRQaN9j7ZkoTDgOTs.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLHRQaN9j7ZkoTDgOTs.jpg", "https://pic1.imgdd.cc/i/035CLHSnOXx0xJ2nhHBClS.jpg", "https://pic1.imgdd.cc/i/035CLHUsMHcmSkdeVWNsqc.jpg", "https://pic1.imgdd.cc/i/035CLHWZLgA2kDH9RImS8b.jpg", "https://pic1.imgdd.cc/i/035CLHXVpsZ3pZzYIbz9FY.jpg"]
+slug: bieu-do-moc-hoa-long-den-fuchsia
+draft: true
+---

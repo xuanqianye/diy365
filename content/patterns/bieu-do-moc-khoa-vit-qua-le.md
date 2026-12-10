@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSB2aXQgcXVhIGxlIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2JmSVUxZXhCUEZWZ0JPeEEuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2JmSVUxZXhCUEZWZ0JPeEEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMT2NnbEJmY3NsOXpSdkNsRVouanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2hvYS12aXQtcXVhLWxlCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa vit qua le"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLObfIU1exBPFVgBOxA.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLObfIU1exBPFVgBOxA.jpg", "https://pic1.imgdd.cc/i/035CLOcglBfcsl9zRvClEZ.jpg"]
+slug: bieu-do-moc-khoa-vit-qua-le
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBoaW5oIGJhbmggZG9udXQgaGVvIGRlIHRodW9uZyB2b2kga2VtIG1hdSB2YW5nIHZhIGxvcCBwaHUgaG9uZyBjbyByYWMgbmhpZXUgbWF1IHNhYyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5ORzlqbE5paTlyMVRPQlZuLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5ORzlqbE5paTlyMVRPQlZuLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5QSkFyMU5lWkNIWlVuYnM2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5RYXVjcFFmZ1psZVFpTTYwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE5Sd0Z4OURNQUJ0alpsWm1KLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtob2EtaGluaC1iYW5oLWRvbnV0LWhlby1kZS10aHVvbmctdm9pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa hinh banh donut heo de thuong voi kem mau vang va lop phu hong co rac nhieu mau sac"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLNNG9jlNii9r1TOBVn.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLNNG9jlNii9r1TOBVn.jpg", "https://pic1.imgdd.cc/i/035CLNPJAr1NeZCHZUnbs6.jpg", "https://pic1.imgdd.cc/i/035CLNQaucpQfgZleQiM60.jpg", "https://pic1.imgdd.cc/i/035CLNRwFx9DMABtjZlZmJ.jpg"]
+slug: bieu-do-moc-khoa-hinh-banh-donut-heo-de-thuong-voi
+draft: true
+---

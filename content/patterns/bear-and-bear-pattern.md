@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmVhciBhbmQgYmVhciBwYXR0ZXJuIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMWNwN2p3c0hGMVRzT3ptZ2UuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMWNwN2p3c0hGMVRzT3ptZ2UuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMWUwS2FtSENyNE9mVDhDWUsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMWZMczY2WDd1WUc0NXdaZFMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMMWgxT0hwZXlzaFpTam5TUXUuanBnIl0Kc2x1ZzogYmVhci1hbmQtYmVhci1wYXR0ZXJuCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bear and bear pattern"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL1cp7jwsHF1TsOzmge.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL1cp7jwsHF1TsOzmge.jpg", "https://pic1.imgdd.cc/i/035CL1e0KamHCr4OfT8CYK.jpg", "https://pic1.imgdd.cc/i/035CL1fLs66X7uYG45wZdS.jpg", "https://pic1.imgdd.cc/i/035CL1h1OHpeyshZSjnSQu.jpg"]
+slug: bear-and-bear-pattern
+draft: true
+---

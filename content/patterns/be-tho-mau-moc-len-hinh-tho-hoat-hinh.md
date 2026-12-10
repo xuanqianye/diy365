@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmUgdGhvIG1hdSBtb2MgbGVuIGhpbmggdGhvIGhvYXQgaGluaCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFJY0pFTWYzVW5tTUZmUjk2LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFJY0pFTWYzVW5tTUZmUjk2LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFLcGVpVWREYlZZZmVOWXNyLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDFOZm5tMk1JR2tjUE1Ja1dJLmpwZyJdCnNsdWc6IGJlLXRoby1tYXUtbW9jLWxlbi1oaW5oLXRoby1ob2F0LWhpbmgKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "be tho mau moc len hinh tho hoat hinh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL1IcJEMf3UnmMFfR96.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL1IcJEMf3UnmMFfR96.jpg", "https://pic1.imgdd.cc/i/035CL1KpeiUdDbVYfeNYsr.jpg", "https://pic1.imgdd.cc/i/035CL1Nfnm2MIGkcPMIkWI.jpg"]
+slug: be-tho-mau-moc-len-hinh-tho-hoat-hinh
+draft: true
+---

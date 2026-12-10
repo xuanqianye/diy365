@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGluaCBjdSBjYWkgeWV1IGRvaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZPVkpJVTVUU0xvRUp4dlNDLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZPVkpJVTVUU0xvRUp4dlNDLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZRWmg4ZU1QTU1FZVRwbWtHLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhpbmgtY3UtY2FpLXlldS1kb2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hinh cu cai yeu doi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLFOVJIU5TSLoEJxvSC.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLFOVJIU5TSLoEJxvSC.jpg", "https://pic1.imgdd.cc/i/035CLFQZh8eMPMMEeTpmkG.jpg"]
+slug: bieu-do-moc-hinh-cu-cai-yeu-doi
+draft: true
+---

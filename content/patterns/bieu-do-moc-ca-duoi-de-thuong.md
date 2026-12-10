@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2EgZHVvaSBkZSB0aHVvbmciCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3UXZCV0VCMHdaMXJ1THJYTC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3UXZCV0VCMHdaMXJ1THJYTC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3U2JtWHJzN1JVMVNLY3ZRei5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3VHdkbGVyenJ6N3poZVQ1MS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3VXF6OHEyQ2V4VzVXczVVTy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3V1doaVh5MENpYU83aWtYMC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3WFd0V1V0akx2ZndTMXBrcC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jYS1kdW9pLWRlLXRodW9uZwpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc ca duoi de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL7QvBWEB0wZ1ruLrXL.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL7QvBWEB0wZ1ruLrXL.jpg", "https://pic1.imgdd.cc/i/035CL7SbmXrs7RU1SKcvQz.jpg", "https://pic1.imgdd.cc/i/035CL7Twdlerzrz7zheT51.jpg", "https://pic1.imgdd.cc/i/035CL7Uqz8q2CexW5Ws5UO.jpg", "https://pic1.imgdd.cc/i/035CL7WWhiXy0CiaO7ikX0.jpg", "https://pic1.imgdd.cc/i/035CL7XWtWUtjLvfwS1pkp.jpg"]
+slug: bieu-do-moc-ca-duoi-de-thuong
+draft: true
+---

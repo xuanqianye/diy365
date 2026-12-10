@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBjcm9jaGV0IGJ1cCBiZSB0b3QgbmdoaWVwIG1pbmkgZGUgdGh1b25nIGNobyBiZSB0cmFpIHZhIGJlIGdhaSB2b2kgYW8gY2h1bmcgZGVuIG11IHJhIHRydW9uZyBkbyB2YSBiYW5nIGNhcCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDJqTE94MWRLSWN0V2VRemJ6LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDJqTE94MWRLSWN0V2VRemJ6LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDJrWEh6NWV4eWdYamFGSUVqLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDJsdkdocGJscjR5d2dneFZiLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDJuTTRiTzFTR2p4MmE3OGE5LmpwZyJdCnNsdWc6IGJpZXUtZG8tY3JvY2hldC1idXAtYmUtdG90LW5naGllcC1taW5pLWRlLXRodW9uZy1jCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do crochet bup be tot nghiep mini de thuong cho be trai va be gai voi ao chung den mu ra truong do va bang cap"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL2jLOx1dKIctWeQzbz.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL2jLOx1dKIctWeQzbz.jpg", "https://pic1.imgdd.cc/i/035CL2kXHz5exygXjaFIEj.jpg", "https://pic1.imgdd.cc/i/035CL2lvGhpblr4ywggxVb.jpg", "https://pic1.imgdd.cc/i/035CL2nM4bO1SGjx2a78a9.jpg"]
+slug: bieu-do-crochet-bup-be-tot-nghiep-mini-de-thuong-c
+draft: true
+---

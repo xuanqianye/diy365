@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW1pZ3VydW1pIGJlIHRvdCBuZ2hpZXAiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0S1NMeFp2Q2kwMXg1YXRWMC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0S1NMeFp2Q2kwMXg1YXRWMC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0THVXSXlTWDJheVllTHdvQi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0Tlh0b2JxdHJQMmZtMW5Hay5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0UDhTOFNwdTBXWmVBR3h2di5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1hbWlndXJ1bWktYmUtdG90LW5naGllcApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc amigurumi be tot nghiep"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL4KSLxZvCi01x5atV0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL4KSLxZvCi01x5atV0.jpg", "https://pic1.imgdd.cc/i/035CL4LuWIySX2ayYeLwoB.jpg", "https://pic1.imgdd.cc/i/035CL4NXtobqtrP2fm1nGk.jpg", "https://pic1.imgdd.cc/i/035CL4P8S8Spu0WZeAGxvv.jpg"]
+slug: bieu-do-moc-amigurumi-be-tot-nghiep
+draft: true
+---

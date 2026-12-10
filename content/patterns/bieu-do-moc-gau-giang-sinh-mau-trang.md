@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IGdpYW5nIHNpbmggbWF1IHRyYW5nIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0U0WEFCcVV5cmVYeTNZbDIuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0U0WEFCcVV5cmVYeTNZbDIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0V6QWJrUlFQdjkxSjg3bnouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0dnOXIzczNEMUlqRzlzUjguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0lpSWRibVJEdlk0cGs5TFkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ0txeTgzRnRjVjB1NE5SYW8uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ000N2traHkzcGYzYlhrSHguanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LWdpYW5nLXNpbmgtbWF1LXRyYW5nCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau giang sinh mau trang"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCE4XABqUyreXy3Yl2.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCE4XABqUyreXy3Yl2.jpg", "https://pic1.imgdd.cc/i/035CLCEzAbkRQPv91J87nz.jpg", "https://pic1.imgdd.cc/i/035CLCGg9r3s3D1IjG9sR8.jpg", "https://pic1.imgdd.cc/i/035CLCIiIdbmRDvY4pk9LY.jpg", "https://pic1.imgdd.cc/i/035CLCKqy83FtcV0u4NRao.jpg", "https://pic1.imgdd.cc/i/035CLCM47kkhy3pf3bXkHx.jpg"]
+slug: bieu-do-moc-gau-giang-sinh-mau-trang
+draft: true
+---

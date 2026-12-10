@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2F1IGJlIGJvbmcgZGEiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4NEtvZVp5MzFCRlV4aDdEai5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4NEtvZVp5MzFCRlV4aDdEai5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w4NjUxUU9JdXBjTjJGaURYRy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jYXUtYmUtYm9uZy1kYQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc cau be bong da"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL84KoeZy31BFUxh7Dj.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL84KoeZy31BFUxh7Dj.jpg", "https://pic1.imgdd.cc/i/035CL8651QOIupcN2FiDXG.jpg"]
+slug: bieu-do-moc-cau-be-bong-da
+draft: true
+---

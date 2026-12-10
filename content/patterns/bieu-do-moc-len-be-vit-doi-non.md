@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIHZpdCBkb2kgbm9uIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNLb081TDEyZTRVc1l6ekd5VlguanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNLb081TDEyZTRVc1l6ekd5VlguanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLXZpdC1kb2ktbm9uCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be vit doi non"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKoO5L12e4UsYzzGyVX.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKoO5L12e4UsYzzGyVX.jpg"]
+slug: bieu-do-moc-len-be-vit-doi-non
+draft: true
+---

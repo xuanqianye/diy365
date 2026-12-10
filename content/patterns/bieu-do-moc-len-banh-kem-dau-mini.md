@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmgga2VtIGRhdSBtaW5pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU0RIUFF4eGJNN2hTdnh3V0cuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU0RIUFF4eGJNN2hTdnh3V0cuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMU0w5bVQwQTJzY0R1UTZqM2wuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJhbmgta2VtLWRhdS1taW5pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len banh kem dau mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLSDHPQxxbM7hSvxwWG.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLSDHPQxxbM7hSvxwWG.jpg", "https://pic1.imgdd.cc/i/035CLSL9mT0A2scDuQ6j3l.jpg"]
+slug: bieu-do-moc-len-banh-kem-dau-mini
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IHRydWMgb20gaG9hIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFRzS3ZmUWE1Zk81Q3BjcVUuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFRzS3ZmUWE1Zk81Q3BjcVUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFVyQU9CSWRKbzI5Ukl0YVMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFZ2WTRXalRzNWZ5TnFsZU0uanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LXRydWMtb20taG9hCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau truc om hoa"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLDTsKvfQa5fO5CpcqU.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLDTsKvfQa5fO5CpcqU.jpg", "https://pic1.imgdd.cc/i/035CLDUrAOBIdJo29RItaS.jpg", "https://pic1.imgdd.cc/i/035CLDVvY4WjTs5fyNqleM.jpg"]
+slug: bieu-do-moc-gau-truc-om-hoa
+draft: true
+---

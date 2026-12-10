@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY28gdmEgbm9uIGxhIHZpZXQgbmFtIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQVRXMUhhdFZMdEl2emtyMnouanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQVRXMUhhdFZMdEl2emtyMnouanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQVVpMGNkaWRranBUTFJXU24uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQVdnRmIxSnVhb0lQUmwwd0cuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtY28tdmEtbm9uLWxhLXZpZXQtbmFtCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc co va non la viet nam"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLATW1HatVLtIvzkr2z.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLATW1HatVLtIvzkr2z.jpg", "https://pic1.imgdd.cc/i/035CLAUi0cdidkjpTLRWSn.jpg", "https://pic1.imgdd.cc/i/035CLAWgFb1JuaoIPRl0wG.jpg"]
+slug: bieu-do-moc-co-va-non-la-viet-nam
+draft: true
+---

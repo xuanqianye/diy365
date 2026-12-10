@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IG9tIHRyYWkgdGltIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ3NVd1NnOUQwT3RveTgyNkYuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ3NVd1NnOUQwT3RveTgyNkYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ3VuU1NuN2lSQVpDdVVYNDQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ3dET0dWWm80VUJHZmdGWkMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ3hnUjg5WllwNFh0RVpCT3IuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LW9tLXRyYWktdGltCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau om trai tim"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCsUwSg9D0Otoy826F.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCsUwSg9D0Otoy826F.jpg", "https://pic1.imgdd.cc/i/035CLCunSSn7iRAZCuUX44.jpg", "https://pic1.imgdd.cc/i/035CLCwDOGVZo4UBGfgFZC.jpg", "https://pic1.imgdd.cc/i/035CLCxgR89ZYp4XtEZBOr.jpg"]
+slug: bieu-do-moc-gau-om-trai-tim
+draft: true
+---

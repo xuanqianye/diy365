@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2EgY29uIGRvaSB0cnVuZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJYWDc2enpTRzNpbmo0TjBDLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJYWDc2enpTRzNpbmo0TjBDLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEJZazRxTlRLNzFYZFhkbzVrLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWdhLWNvbi1kb2ktdHJ1bmcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc ga con doi trung"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLBXX76zzSG3inj4N0C.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLBXX76zzSG3inj4N0C.jpg", "https://pic1.imgdd.cc/i/035CLBYk4qNTK71XdXdo5k.jpg"]
+slug: bieu-do-moc-ga-con-doi-trung
+draft: true
+---

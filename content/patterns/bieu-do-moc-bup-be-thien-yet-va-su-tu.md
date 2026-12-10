@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYnVwIGJlIHRoaWVuIHlldCB2YSBzdSB0dSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdLQ2tYclRkRnJZa2R3MmJxLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdLQ2tYclRkRnJZa2R3MmJxLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdMeFhPNEtYbkNiZTk4UmdrLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdPNko2Ym5HSndOMGNERWlwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdQMUVqd1lsSU5lVWM4aUV0LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDdQelRxNjlaWGFnMjNGbkZ6LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWJ1cC1iZS10aGllbi15ZXQtdmEtc3UtdHUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc bup be thien yet va su tu"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL7KCkXrTdFrYkdw2bq.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL7KCkXrTdFrYkdw2bq.jpg", "https://pic1.imgdd.cc/i/035CL7LxXO4KXnCbe98Rgk.jpg", "https://pic1.imgdd.cc/i/035CL7O6J6bnGJwN0cDEip.jpg", "https://pic1.imgdd.cc/i/035CL7P1EjwYlINeUc8iEt.jpg", "https://pic1.imgdd.cc/i/035CL7PzTq69ZXag23FnFz.jpg"]
+slug: bieu-do-moc-bup-be-thien-yet-va-su-tu
+draft: true
+---

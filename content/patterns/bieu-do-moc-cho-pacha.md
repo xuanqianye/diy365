@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2hvIHBhY2hhIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHloeHpEOEFHWWY5SGVwR0IuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOHloeHpEOEFHWWY5SGVwR0IuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOTAweVRJeUU0WkRyc0loWkguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOTFUS3RBU251cHdBNGFLVkYuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOTRObHoxSUIybXVVYnhlWHEuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtY2hvLXBhY2hhCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc cho pacha"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL8yhxzD8AGYf9HepGB.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL8yhxzD8AGYf9HepGB.jpg", "https://pic1.imgdd.cc/i/035CL900yTIyE4ZDrsIhZH.jpg", "https://pic1.imgdd.cc/i/035CL91TKtASnupwA4aKVF.jpg", "https://pic1.imgdd.cc/i/035CL94Nlz1IB2muUbxeXq.jpg"]
+slug: bieu-do-moc-cho-pacha
+draft: true
+---

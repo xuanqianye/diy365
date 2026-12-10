@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIG1pbmkgNSBjYW5oIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSUJNNTREWTRKb3h1VE5wRHIuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSUJNNTREWTRKb3h1VE5wRHIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSUNOOUI2ZmxHZWxuQUVyTkMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSUVUZm5WUHptN29jMmhMaEEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSUkzM0l3Z0tYTnpXY0NoeTkuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaG9hLW1pbmktNS1jYW5oCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa mini 5 canh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLIBM54DY4JoxuTNpDr.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLIBM54DY4JoxuTNpDr.jpg", "https://pic1.imgdd.cc/i/035CLICN9B6flGelnAErNC.jpg", "https://pic1.imgdd.cc/i/035CLIETfnVPzm7oc2hLhA.jpg", "https://pic1.imgdd.cc/i/035CLII33IwgKXNzWcChy9.jpg"]
+slug: bieu-do-moc-hoa-mini-5-canh
+draft: true
+---

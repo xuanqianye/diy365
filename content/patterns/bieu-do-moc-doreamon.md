@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZG9yZWFtb24iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCODlnZTdKRzRKQ1ZrUXVKSi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCODlnZTdKRzRKQ1ZrUXVKSi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCOUNQY3htTjlpejhiNnNTaS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCQUMxVFBsVHM5WFg0SFR4Ty5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xCQkdEQzlrdE1oaEtEVTlMbS5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1kb3JlYW1vbgpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc doreamon"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLB89ge7JG4JCVkQuJJ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLB89ge7JG4JCVkQuJJ.jpg", "https://pic1.imgdd.cc/i/035CLB9CPcxmN9iz8b6sSi.jpg", "https://pic1.imgdd.cc/i/035CLBAC1TPlTs9XX4HTxO.jpg", "https://pic1.imgdd.cc/i/035CLBBGDC9ktMhhKDU9Lm.jpg"]
+slug: bieu-do-moc-doreamon
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIHR3aW5rbGUgbm9lbCIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29EcFRGamdPWVFsOTNZNkd3LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29EcFRGamdPWVFsOTNZNkd3LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29HOVM2TmlsR0xYU2pyanBXLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS29JYWpvV2xZME5MSGIwUEVGLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS10d2lua2xlLW5vZWwKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be twinkle noel"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKoDpTFjgOYQl93Y6Gw.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKoDpTFjgOYQl93Y6Gw.jpg", "https://pic1.imgdd.cc/i/035CKoG9S6NilGLXSjrjpW.jpg", "https://pic1.imgdd.cc/i/035CKoIajoWlY0NLHb0PEF.jpg"]
+slug: bieu-do-moc-len-be-twinkle-noel
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBjYSB0cmEgYmFjaCB0dW9jIGRvaSB0aHUgY3VhIHRobyA3IG1hdSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE1TOGhYMkFtdm1US3R3UEJQLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE1TOGhYMkFtdm1US3R3UEJQLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE1UbWxmYklPR2UxbnRLYThCLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE1XWjZ1eDk4V29uR2t4ZDN6LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE1ZclFzcDN2U0pBcld1RWxsLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWtob2EtY2EtdHJhLWJhY2gtdHVvYy1kb2ktdGh1LWN1YS10aG8tCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa ca tra bach tuoc doi thu cua tho 7 mau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLMS8hX2AmvmTKtwPBP.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLMS8hX2AmvmTKtwPBP.jpg", "https://pic1.imgdd.cc/i/035CLMTmlfbIOGe1ntKa8B.jpg", "https://pic1.imgdd.cc/i/035CLMWZ6ux98WonGkxd3z.jpg", "https://pic1.imgdd.cc/i/035CLMYrQsp3vSJArWuEll.jpg"]
+slug: bieu-do-moc-khoa-ca-tra-bach-tuoc-doi-thu-cua-tho-
+draft: true
+---

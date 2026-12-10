@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGluaCBjYW8gbmhvIG1hdSB4YW5oIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRkx4Q1JjTXlqdUxjQm9WeHMuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRkx4Q1JjTXlqdUxjQm9WeHMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRk5Gb2QxVlBDSW13ZktjRHQuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtaGluaC1jYW8tbmhvLW1hdS14YW5oCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hinh cao nho mau xanh"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLFLxCRcMyjuLcBoVxs.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLFLxCRcMyjuLcBoVxs.jpg", "https://pic1.imgdd.cc/i/035CLFNFod1VPCImwfKcDt.jpg"]
+slug: bieu-do-moc-hinh-cao-nho-mau-xanh
+draft: true
+---

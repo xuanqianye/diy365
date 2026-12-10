@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY28gNCBsYSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFLMEdWaW1INTdpNDdBcU1QLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFLMEdWaW1INTdpNDdBcU1QLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFOaGpjZ3YyNGd3NXhnclQyLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFSRUJaT3hhZ3JxREwwcFVsLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFTV254djJTOTc1OFRrdGJlLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNvLTQtbGEKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc co 4 la"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAK0GVimH57i47AqMP.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAK0GVimH57i47AqMP.jpg", "https://pic1.imgdd.cc/i/035CLANhjcgv24gw5xgrT2.jpg", "https://pic1.imgdd.cc/i/035CLAREBZOxagrqDL0pUl.jpg", "https://pic1.imgdd.cc/i/035CLASWnxv2S9758Tktbe.jpg"]
+slug: bieu-do-moc-co-4-la
+draft: true
+---

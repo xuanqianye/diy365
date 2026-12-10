@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGtvYWxhIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVVdqeWg1R0p0QTRQNnRRSGQuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVVdqeWg1R0p0QTRQNnRRSGQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVVpFYUh3Q1VJcWhxemV6ZUsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVWJVU3N2NURCd1lzbzIycDMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVWZPaHBrcndVZjRWSnk4QnguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVWdwRE5UYjNhZUpMQWM4QXguanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVWpKMllpcndJOGx2SjduOUkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMVW1zSnVueXVnZlBuejRNaGUuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJlLWtvYWxhCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len be koala"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLUWjyh5GJtA4P6tQHd.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLUWjyh5GJtA4P6tQHd.jpg", "https://pic1.imgdd.cc/i/035CLUZEaHwCUIqhqzezeK.jpg", "https://pic1.imgdd.cc/i/035CLUbUSsv5DBwYso22p3.jpg", "https://pic1.imgdd.cc/i/035CLUfOhpkrwUf4VJy8Bx.jpg", "https://pic1.imgdd.cc/i/035CLUgpDNTb3aeJLAc8Ax.jpg", "https://pic1.imgdd.cc/i/035CLUjJ2YirwI8lvJ7n9I.jpg", "https://pic1.imgdd.cc/i/035CLUmsJunyugfPnz4Mhe.jpg"]
+slug: bieu-do-moc-len-be-koala
+draft: true
+---

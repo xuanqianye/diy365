@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGVvIG1hYyBhbyBtdWEiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGN0hQczZHVnJmUm05ZVVaTS5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGN0hQczZHVnJmUm05ZVVaTS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGOFJNNVhjZlMybEgyODNEYy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xGQVZ3NHRkYmxZbU5ZSEt0OC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1oZW8tbWFjLWFvLW11YQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc heo mac ao mua"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLF7HPs6GVrfRm9eUZM.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLF7HPs6GVrfRm9eUZM.jpg", "https://pic1.imgdd.cc/i/035CLF8RM5XcfS2lH283Dc.jpg", "https://pic1.imgdd.cc/i/035CLFAVw4tdblYmNYHKt8.jpg"]
+slug: bieu-do-moc-heo-mac-ao-mua
+draft: true
+---

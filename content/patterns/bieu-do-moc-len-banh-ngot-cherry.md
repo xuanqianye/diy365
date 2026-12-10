@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmggbmdvdCBjaGVycnkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTdzlnTDZKbG4xQWRLM0N5Ry5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTdzlnTDZKbG4xQWRLM0N5Ry5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTeEhmbFBlTFE3NGxiaWhZTy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xTek9JVWRERHUxcmVWc2Q2MS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xUMTFmeUdBQ29vMXhONHRCdS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xUMlFwQ2gzUmVnVWRFUTlyMi5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYmFuaC1uZ290LWNoZXJyeQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len banh ngot cherry"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLSw9gL6Jln1AdK3CyG.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLSw9gL6Jln1AdK3CyG.jpg", "https://pic1.imgdd.cc/i/035CLSxHflPeLQ74lbihYO.jpg", "https://pic1.imgdd.cc/i/035CLSzOIUdDDu1reVsd61.jpg", "https://pic1.imgdd.cc/i/035CLT11fyGACoo1xN4tBu.jpg", "https://pic1.imgdd.cc/i/035CLT2QpCh3RegUdEQ9r2.jpg"]
+slug: bieu-do-moc-len-banh-ngot-cherry
+draft: true
+---

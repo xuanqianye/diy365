@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IG5obyBkb2kgbXUgdGllYyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTENvZWJsOVQ3THJySU9EZ0pXLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTENvZWJsOVQ3THJySU9EZ0pXLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTENxdzNKOHJoc3FXR1pKSEpYLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWdhdS1uaG8tZG9pLW11LXRpZWMKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc gau nho doi mu tiec"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCoebl9T7LrrIODgJW.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCoebl9T7LrrIODgJW.jpg", "https://pic1.imgdd.cc/i/035CLCqw3J8rhsqWGZJHJX.jpg"]
+slug: bieu-do-moc-gau-nho-doi-mu-tiec
+draft: true
+---

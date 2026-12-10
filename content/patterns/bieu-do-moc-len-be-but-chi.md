@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGJ1dCBjaGkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xUUHQ4SDA1M09TQ1pqYWI3ai5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xUUHQ4SDA1M09TQ1pqYWI3ai5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xUUnY0c1NDNjN4TVBEWnpKNy5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1sZW4tYmUtYnV0LWNoaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc len be but chi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLTPt8H053OSCZjab7j.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLTPt8H053OSCZjab7j.jpg", "https://pic1.imgdd.cc/i/035CLTRv4sSC63xMPDZzJ7.jpg"]
+slug: bieu-do-moc-len-be-but-chi
+draft: true
+---

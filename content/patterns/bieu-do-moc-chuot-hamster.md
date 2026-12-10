@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1b3QgaGFtc3RlciIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEE4dFRRRVpTeXlyYjN4YVN0LmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEE4dFRRRVpTeXlyYjN4YVN0LmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFBbFpUNWdWZjBOTFhFanlQLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNodW90LWhhbXN0ZXIKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chuot hamster"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLA8tTQEZSyyrb3xaSt.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLA8tTQEZSyyrb3xaSt.jpg", "https://pic1.imgdd.cc/i/035CLAAlZT5gVf0NLXEjyP.jpg"]
+slug: bieu-do-moc-chuot-hamster
+draft: true
+---

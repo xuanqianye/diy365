@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1b25nIGdpbyB0aHUgZGUgdGh1b25nIGhlbGxvIGtpdHR5IHBvbXBvbXB1cmluIGNpbm5hbW9yb2xsIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOXRxbVd0MVVkZmFDMzlMT20uanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOXRxbVd0MVVkZmFDMzlMT20uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOXZ2ZWUxazVaZ0hlT05HSlMuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOXh4MGZBR2VuMlRlbE1uR04uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMOXpZRjk1QlB4bVBKZW00cHQuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQTBxWkhpdGFublNubEd2RlQuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtY2h1b25nLWdpby10aHUtZGUtdGh1b25nLWhlbGxvLWtpdHR5LXAKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chuong gio thu de thuong hello kitty pompompurin cinnamoroll"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL9tqmWt1UdfaC39LOm.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL9tqmWt1UdfaC39LOm.jpg", "https://pic1.imgdd.cc/i/035CL9vvee1k5ZgHeONGJS.jpg", "https://pic1.imgdd.cc/i/035CL9xx0fAGen2TelMnGN.jpg", "https://pic1.imgdd.cc/i/035CL9zYF95BPxmPJem4pt.jpg", "https://pic1.imgdd.cc/i/035CLA0qZHitannSnlGvFT.jpg"]
+slug: bieu-do-moc-chuong-gio-thu-de-thuong-hello-kitty-p
+draft: true
+---

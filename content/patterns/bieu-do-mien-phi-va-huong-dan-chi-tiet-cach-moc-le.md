@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtaWVuIHBoaSB2YSBodW9uZyBkYW4gY2hpIHRpZXQgY2FjaCBtb2MgbGVuIG5oYW4gdmF0IGJhbmggc3VuZyBibyBkYW5nIHlldSB2b2kga2h1b24gbWF0IGN1b2kgdnVpIG5ob24iCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0M0d6VjFEb3I0OGNpUVJsVi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0M0d6VjFEb3I0OGNpUVJsVi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0Nk5vNjNpUkJ3bklEMkNQUC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0OHR5REdyQTBDaU9vMjJuTi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w0QTF4ZjlpSWhRa0F5MjNySS5qcGciXQpzbHVnOiBiaWV1LWRvLW1pZW4tcGhpLXZhLWh1b25nLWRhbi1jaGktdGlldC1jYWNoLW1vYy1sZQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do mien phi va huong dan chi tiet cach moc len nhan vat banh sung bo dang yeu voi khuon mat cuoi vui nhon"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL43GzV1Dor48ciQRlV.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL43GzV1Dor48ciQRlV.jpg", "https://pic1.imgdd.cc/i/035CL46No63iRBwnID2CPP.jpg", "https://pic1.imgdd.cc/i/035CL48tyDGrA0CiOo22nN.jpg", "https://pic1.imgdd.cc/i/035CL4A1xf9iIhQkAy23rI.jpg"]
+slug: bieu-do-mien-phi-va-huong-dan-chi-tiet-cach-moc-le
+draft: true
+---

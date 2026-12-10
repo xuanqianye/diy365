@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGVvIG1vbmcgZGFvIGRlIHRodW9uZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZDUGdmZng2eTZjeVk3dGQwLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZDUGdmZng2eTZjeVk3dGQwLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZFMDJrNUlnYXpyakY2QmFYLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZGbXNmOEtHRWZNbHhwbVVhLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEZKUm9mY3ZJM2wyRWF4TGk4LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhlby1tb25nLWRhby1kZS10aHVvbmcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc heo mong dao de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLFCPgffx6y6cyY7td0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLFCPgffx6y6cyY7td0.jpg", "https://pic1.imgdd.cc/i/035CLFE02k5IgazrjF6BaX.jpg", "https://pic1.imgdd.cc/i/035CLFFmsf8KGEfMlxpmUa.jpg", "https://pic1.imgdd.cc/i/035CLFJRofcvI3l2EaxLi8.jpg"]
+slug: bieu-do-moc-heo-mong-dao-de-thuong
+draft: true
+---

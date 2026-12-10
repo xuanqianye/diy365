@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2lvIGhvYSB0aG8gY29uIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRG5HbDI2WVRLMEJEeHh4dk4uanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRG5HbDI2WVRLMEJEeHh4dk4uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRG9NaFhOZUVUOVg5ZVluRDUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRHBqaFQ4SHBkZlQwWXZYWU0uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRHFrVG5LM3RxNU5Xbjh3Q0QuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2lvLWhvYS10aG8tY29uCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gio hoa tho con"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLDnGl26YTK0BDxxxvN.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLDnGl26YTK0BDxxxvN.jpg", "https://pic1.imgdd.cc/i/035CLDoMhXNeET9X9eYnD5.jpg", "https://pic1.imgdd.cc/i/035CLDpjhT8HpdfT0YvXYM.jpg", "https://pic1.imgdd.cc/i/035CLDqkTnK3tq5NWn8wCD.jpg"]
+slug: bieu-do-moc-gio-hoa-tho-con
+draft: true
+---

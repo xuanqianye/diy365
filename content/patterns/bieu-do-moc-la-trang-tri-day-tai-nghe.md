@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGEgdHJhbmcgdHJpIGRheSB0YWkgbmdoZSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9qdGhncXA3NTR4VENRWm1GLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9qdGhncXA3NTR4VENRWm1GLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTE9sNTZuTHRVbzhjT3NZUHhqLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxhLXRyYW5nLXRyaS1kYXktdGFpLW5naGUKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc la trang tri day tai nghe"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLOjthgqp754xTCQZmF.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLOjthgqp754xTCQZmF.jpg", "https://pic1.imgdd.cc/i/035CLOl56nLtUo8cOsYPxj.jpg"]
+slug: bieu-do-moc-la-trang-tri-day-tai-nghe
+draft: true
+---

@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJhbmggZmxhbiBtaW5pIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUnpObVNoblNkNVpRaWdUSE4uanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUnpObVNoblNkNVpRaWdUSE4uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUzFFVnpnVE94V3JpQUpkQ1UuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWJhbmgtZmxhbi1taW5pCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len banh flan mini"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLRzNmShnSd5ZQigTHN.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLRzNmShnSd5ZQigTHN.jpg", "https://pic1.imgdd.cc/i/035CLS1EVzgTOxWriAJdCU.jpg"]
+slug: bieu-do-moc-len-banh-flan-mini
+draft: true
+---

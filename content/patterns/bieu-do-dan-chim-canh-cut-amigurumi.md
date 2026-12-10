@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBkYW4gY2hpbSBjYW5oIGN1dCBhbWlndXJ1bWkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzOEx2SjdTY3BId2NWSHpmSi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzOEx2SjdTY3BId2NWSHpmSi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzQjVkVjM4anc0RjNGc2xsUS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzQ2RTSzBwZUpWRzBWakxTVS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzRjNUWFJFbnJQbmdPY2FJMC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzR2ptZXI3QnI0ajVNOUtyNy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0wzSVdXRkxxTHdxVko4NEkyRy5qcGciXQpzbHVnOiBiaWV1LWRvLWRhbi1jaGltLWNhbmgtY3V0LWFtaWd1cnVtaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do dan chim canh cut amigurumi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL38LvJ7ScpHwcVHzfJ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL38LvJ7ScpHwcVHzfJ.jpg", "https://pic1.imgdd.cc/i/035CL3B5dV38jw4F3FsllQ.jpg", "https://pic1.imgdd.cc/i/035CL3CdSK0peJVG0VjLSU.jpg", "https://pic1.imgdd.cc/i/035CL3F3TXREnrPngOcaI0.jpg", "https://pic1.imgdd.cc/i/035CL3Gjmer7Br4j5M9Kr7.jpg", "https://pic1.imgdd.cc/i/035CL3IWWFLqLwqVJ84I2G.jpg"]
+slug: bieu-do-dan-chim-canh-cut-amigurumi
+draft: true
+---

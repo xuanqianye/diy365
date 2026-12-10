@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IHRydWMgb20gdHJlIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFhORU5NVjdDb2xRSEpKb3YuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFhORU5NVjdDb2xRSEpKb3YuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRFlSUUhlWmR6cHZldGk4YW8uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRGFlcnduNHJSSWFiMmw2bGIuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRGNqTGFzdEJpNmJTcEpObW4uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMRGYycHJvUWpxd1lDYjI0QWEuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LXRydWMtb20tdHJlCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau truc om tre"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLDXNENMV7ColQHJJov.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLDXNENMV7ColQHJJov.jpg", "https://pic1.imgdd.cc/i/035CLDYRQHeZdzpveti8ao.jpg", "https://pic1.imgdd.cc/i/035CLDaerwn4rRIab2l6lb.jpg", "https://pic1.imgdd.cc/i/035CLDcjLastBi6bSpJNmn.jpg", "https://pic1.imgdd.cc/i/035CLDf2proQjqwYCb24Aa.jpg"]
+slug: bieu-do-moc-gau-truc-om-tre
+draft: true
+---

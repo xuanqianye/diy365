@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2Mga2hvYSBjYW8gZGUgdGh1b25nIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTVp0bGY5VERhbnZhSEVqUEsuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTVp0bGY5VERhbnZhSEVqUEsuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTWNyb0E0TlZMTW91SjBycE4uanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMTWRyN3p3aHFvUHRkT2ZNRTEuanBnIl0Kc2x1ZzogYmlldS1kby1tb2Mta2hvYS1jYW8tZGUtdGh1b25nCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc khoa cao de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLMZtlf9TDanvaHEjPK.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLMZtlf9TDanvaHEjPK.jpg", "https://pic1.imgdd.cc/i/035CLMcroA4NVLMouJ0rpN.jpg", "https://pic1.imgdd.cc/i/035CLMdr7zwhqoPtdOfME1.jpg"]
+slug: bieu-do-moc-khoa-cao-de-thuong
+draft: true
+---

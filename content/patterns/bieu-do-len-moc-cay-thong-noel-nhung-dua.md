@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBsZW4gbW9jIGNheSB0aG9uZyBub2VsIG5odW5nIGR1YSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDN5a1JyRkkxMUhGQjRqUkZZLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDN5a1JyRkkxMUhGQjRqUkZZLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDQxSkV2RzRncHFYOTNDTWNaLmpwZyJdCnNsdWc6IGJpZXUtZG8tbGVuLW1vYy1jYXktdGhvbmctbm9lbC1uaHVuZy1kdWEKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do len moc cay thong noel nhung dua"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL3ykRrFI11HFB4jRFY.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL3ykRrFI11HFB4jRFY.jpg", "https://pic1.imgdd.cc/i/035CL41JEvG4gpqX93CMcZ.jpg"]
+slug: bieu-do-len-moc-cay-thong-noel-nhung-dua
+draft: true
+---

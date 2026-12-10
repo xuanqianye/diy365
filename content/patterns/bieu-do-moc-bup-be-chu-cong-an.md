@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYnVwIGJlIGNodSBjb25nIGFuIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNzEwYzg2TmVnUWRxekVDVHkuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNzEwYzg2TmVnUWRxekVDVHkuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNzJia3dDU0hQQ3RuYW96ekQuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYnVwLWJlLWNodS1jb25nLWFuCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc bup be chu cong an"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL710c86NegQdqzECTy.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL710c86NegQdqzECTy.jpg", "https://pic1.imgdd.cc/i/035CL72bkwCSHPCtnaozzD.jpg"]
+slug: bieu-do-moc-bup-be-chu-cong-an
+draft: true
+---

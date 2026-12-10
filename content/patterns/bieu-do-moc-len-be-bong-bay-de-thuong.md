@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIGJvbmcgYmF5IGRlIHRodW9uZyIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFRObmcwS3g3ZFVMM3VGV3VYLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTFRObmcwS3g3ZFVMM3VGV3VYLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS1ib25nLWJheS1kZS10aHVvbmcKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be bong bay de thuong"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLTNng0Kx7dUL3uFWuX.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLTNng0Kx7dUL3uFWuX.jpg"]
+slug: bieu-do-moc-len-be-bong-bay-de-thuong
+draft: true
+---

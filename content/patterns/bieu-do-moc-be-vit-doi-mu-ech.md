@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYmUgdml0IGRvaSBtdSBlY2giCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2ZURYZXppeG1wazFYZ0VoTi5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2ZURYZXppeG1wazFYZ0VoTi5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2Zk10dGNNcTZhaDNkSXUxVS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2aEdlYWF0RHlXaDdieWhHRS5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w2alR1U2Q5RElMcHl5SXNxZi5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1iZS12aXQtZG9pLW11LWVjaApkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc be vit doi mu ech"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL6eDXezixmpk1XgEhN.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL6eDXezixmpk1XgEhN.jpg", "https://pic1.imgdd.cc/i/035CL6fMttcMq6ah3dIu1U.jpg", "https://pic1.imgdd.cc/i/035CL6hGeaatDyWh7byhGE.jpg", "https://pic1.imgdd.cc/i/035CL6jTuSd9DILpyyIsqf.jpg"]
+slug: bieu-do-moc-be-vit-doi-mu-ech
+draft: true
+---

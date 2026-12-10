@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGh1b25nIGR1b25nIG1hdSB2YW5nIGNhbSB2b2kgbmh1eSBuYXUgdmEgbGEgeGFuaCBrZW0gY2hpIGRhbiBjaGkgdGlldCBjaG8gdHVuZyBwaGFuIGN1YSBib25nIGhvYSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEhKVDJuMEcxcDJQNE00WFFnLndlYnAKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xISlQybjBHMXAyUDRNNFhRZy53ZWJwIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMSEtSc05yeGsxaExhcXhQaUUud2VicCJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1odW9uZy1kdW9uZy1tYXUtdmFuZy1jYW0tdm9pLW5odXktCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc hoa huong duong mau vang cam voi nhuy nau va la xanh kem chi dan chi tiet cho tung phan cua bong hoa"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLHJT2n0G1p2P4M4XQg.webp
+pinImage: ["https://pic1.imgdd.cc/i/035CLHJT2n0G1p2P4M4XQg.webp", "https://pic1.imgdd.cc/i/035CLHKRsNrxk1hLaqxPiE.webp"]
+slug: bieu-do-moc-hoa-huong-duong-mau-vang-cam-voi-nhuy-
+draft: true
+---

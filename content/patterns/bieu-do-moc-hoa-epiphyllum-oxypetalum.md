@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaG9hIGVwaXBoeWxsdW0gb3h5cGV0YWx1bSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdDMldQTkdMcTJZcXY0QVpyLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdDMldQTkdMcTJZcXY0QVpyLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdFYlZjRnMyYjJGWE9ack5FLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEdHMkROZzZNWGRwN09VYVo2LmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhvYS1lcGlwaHlsbHVtLW94eXBldGFsdW0KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc hoa epiphyllum oxypetalum"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLGC2WPNGLq2Yqv4AZr.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLGC2WPNGLq2Yqv4AZr.jpg", "https://pic1.imgdd.cc/i/035CLGEbVcFs2b2FXOZrNE.jpg", "https://pic1.imgdd.cc/i/035CLGG2DNg6MXdp7OUaZ6.jpg"]
+slug: bieu-do-moc-hoa-epiphyllum-oxypetalum
+draft: true
+---

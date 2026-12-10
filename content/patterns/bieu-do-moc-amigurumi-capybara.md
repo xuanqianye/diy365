@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgYW1pZ3VydW1pIGNhcHliYXJhIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNFI5Mkg0NUt5N21UbEVsNFAuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNFI5Mkg0NUt5N21UbEVsNFAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMNFNadzZEb0ppUVRkYWZyTm8uanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtYW1pZ3VydW1pLWNhcHliYXJhCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc amigurumi capybara"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL4R92H45Ky7mTlEl4P.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL4R92H45Ky7mTlEl4P.jpg", "https://pic1.imgdd.cc/i/035CL4SZw6DoJiQTdafrNo.jpg"]
+slug: bieu-do-moc-amigurumi-capybara
+draft: true
+---

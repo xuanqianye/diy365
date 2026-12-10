@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGFtaWd1cnVtaSB2aXQgdHJ1b3QgdmFuIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUVUwUkhNeEZ4VWFqRDBZNTAuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUVUwUkhNeEZ4VWFqRDBZNTAuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUVhBeFN6TnpEa1hOYllVV1AuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUWE5T05rUTVsNDRZQ3pCQjUuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUWM2NElGMHNNQ1hNMHJza1cuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUWVzSnRXT3I4S3kxclBEeFEuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMUWhYZHREbkxneGxRcHd6M3ouanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtbGVuLWFtaWd1cnVtaS12aXQtdHJ1b3QtdmFuCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc len amigurumi vit truot van"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLQU0RHMxFxUajD0Y50.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLQU0RHMxFxUajD0Y50.jpg", "https://pic1.imgdd.cc/i/035CLQXAxSzNzDkXNbYUWP.jpg", "https://pic1.imgdd.cc/i/035CLQa9ONkQ5l44YCzBB5.jpg", "https://pic1.imgdd.cc/i/035CLQc64IF0sMCXM0rskW.jpg", "https://pic1.imgdd.cc/i/035CLQesJtWOr8Ky1rPDxQ.jpg", "https://pic1.imgdd.cc/i/035CLQhXdtDnLgxlQpwz3z.jpg"]
+slug: bieu-do-moc-len-amigurumi-vit-truot-van
+draft: true
+---

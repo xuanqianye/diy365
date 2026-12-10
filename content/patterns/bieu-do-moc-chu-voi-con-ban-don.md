@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2h1IHZvaSBjb24gYmFuIGRvbiIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlmNDVFNGljZXVib3RORVFULmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlmNDVFNGljZXVib3RORVFULmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTDlnSmZ1ekRCNk9hdVNiSEJDLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWNodS12b2ktY29uLWJhbi1kb24KZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc chu voi con ban don"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL9f45E4iceubotNEQT.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL9f45E4iceubotNEQT.jpg", "https://pic1.imgdd.cc/i/035CL9gJfuzDB6OauSbHBC.jpg"]
+slug: bieu-do-moc-chu-voi-con-ban-don
+draft: true
+---

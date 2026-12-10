@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IG5hdSBhbWlndXJ1bWkiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDYUZzbnVZT0ZwOEFmQnFWUC5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDYUZzbnVZT0ZwOEFmQnFWUC5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDYml2b3lVSVRtVExkUFV6Ri5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0xDY2tJRzNDYjJxU3lTNVVaVC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1nYXUtbmF1LWFtaWd1cnVtaQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc gau nau amigurumi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCaFsnuYOFp8AfBqVP.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCaFsnuYOFp8AfBqVP.jpg", "https://pic1.imgdd.cc/i/035CLCbivoyUITmTLdPUzF.jpg", "https://pic1.imgdd.cc/i/035CLCckIG3Cb2qSyS5UZT.jpg"]
+slug: bieu-do-moc-gau-nau-amigurumi
+draft: true
+---

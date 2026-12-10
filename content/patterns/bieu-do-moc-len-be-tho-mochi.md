@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgbGVuIGJlIHRobyBtb2NoaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS253cU9abEU0MTB3VHVRa1hULmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS253cU9abEU0MTB3VHVRa1hULmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDS280VjdxaGZXc3VXWHp0WmxyLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWxlbi1iZS10aG8tbW9jaGkKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc len be tho mochi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CKnwqOZlE410wTuQkXT.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CKnwqOZlE410wTuQkXT.jpg", "https://pic1.imgdd.cc/i/035CKo4V7qhfWsuWXztZlr.jpg"]
+slug: bieu-do-moc-len-be-tho-mochi
+draft: true
+---

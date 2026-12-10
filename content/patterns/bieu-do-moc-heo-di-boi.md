@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgaGVvIGRpIGJvaSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEVvZE9oVXB3aXVmVVVKYTRRLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEVvZE9oVXB3aXVmVVVKYTRRLmpwZyIsICJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEVxSTJqdE1CTFVmZHpjaUlGLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWhlby1kaS1ib2kKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc heo di boi"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLEodOhUpwiufUUJa4Q.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLEodOhUpwiufUUJa4Q.jpg", "https://pic1.imgdd.cc/i/035CLEqI2jtMBLUfdzciIF.jpg"]
+slug: bieu-do-moc-heo-di-boi
+draft: true
+---

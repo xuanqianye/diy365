@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZ2F1IG11YSBkb25nIHdpbnRlciBiZWFyIgpkYXRlOiAyMDI2LTEyLTExVDAwOjAzOjUwKzA4OjAwCmNhdGVnb3JpZXM6IFsiQW1pZ3VydW1pIl0KdGFnczogWyJBbWlndXJ1bWkiLCAiQ3JvY2hldCIsICJESVkiLCAiUGF0dGVybiIsICJIYW5kbWFkZSIsICJWaWV0bmFtZXNlIl0KY292ZXI6IGh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ1dSeWhSR2tLQUluVDRKeWcuanBnCnBpbkltYWdlOiBbImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ1dSeWhSR2tLQUluVDRKeWcuanBnIiwgImh0dHBzOi8vcGljMS5pbWdkZC5jYy9pLzAzNUNMQ1lYTDVVdXRMSjdYaEczaXIuanBnIl0Kc2x1ZzogYmlldS1kby1tb2MtZ2F1LW11YS1kb25nLXdpbnRlci1iZWFyCmRyYWZ0OiB0cnVlCi0tLQo=
+---
+title: "bieu do moc gau mua dong winter bear"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLCWRyhRGkKAInT4Jyg.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLCWRyhRGkKAInT4Jyg.jpg", "https://pic1.imgdd.cc/i/035CLCYXL5UutLJ7XhG3ir.jpg"]
+slug: bieu-do-moc-gau-mua-dong-winter-bear
+draft: true
+---

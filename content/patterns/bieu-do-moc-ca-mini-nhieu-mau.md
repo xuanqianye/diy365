@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgY2EgbWluaSBuaGlldSBtYXUiCmRhdGU6IDIwMjYtMTItMTFUMDA6MDM6NTArMDg6MDAKY2F0ZWdvcmllczogWyJBbWlndXJ1bWkiXQp0YWdzOiBbIkFtaWd1cnVtaSIsICJDcm9jaGV0IiwgIkRJWSIsICJQYXR0ZXJuIiwgIkhhbmRtYWRlIiwgIlZpZXRuYW1lc2UiXQpjb3ZlcjogaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3aTlOQTJFMTc5NHdzSWpwNy5qcGcKcGluSW1hZ2U6IFsiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3aTlOQTJFMTc5NHdzSWpwNy5qcGciLCAiaHR0cHM6Ly9waWMxLmltZ2RkLmNjL2kvMDM1Q0w3alU4S0ZvT3IwZ1VCV1I0dC5qcGciXQpzbHVnOiBiaWV1LWRvLW1vYy1jYS1taW5pLW5oaWV1LW1hdQpkcmFmdDogdHJ1ZQotLS0K
+---
+title: "bieu do moc ca mini nhieu mau"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CL7i9NA2E1794wsIjp7.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CL7i9NA2E1794wsIjp7.jpg", "https://pic1.imgdd.cc/i/035CL7jU8KFoOr0gUBWR4t.jpg"]
+slug: bieu-do-moc-ca-mini-nhieu-mau
+draft: true
+---

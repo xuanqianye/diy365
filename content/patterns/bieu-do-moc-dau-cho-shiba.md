@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAiYmlldSBkbyBtb2MgZGF1IGNobyBzaGliYSIKZGF0ZTogMjAyNi0xMi0xMVQwMDowMzo1MCswODowMApjYXRlZ29yaWVzOiBbIkFtaWd1cnVtaSJdCnRhZ3M6IFsiQW1pZ3VydW1pIiwgIkNyb2NoZXQiLCAiRElZIiwgIlBhdHRlcm4iLCAiSGFuZG1hZGUiLCAiVmlldG5hbWVzZSJdCmNvdmVyOiBodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFsV1lxNDZzRzFCUk9uRWUwLmpwZwpwaW5JbWFnZTogWyJodHRwczovL3BpYzEuaW1nZGQuY2MvaS8wMzVDTEFsV1lxNDZzRzFCUk9uRWUwLmpwZyJdCnNsdWc6IGJpZXUtZG8tbW9jLWRhdS1jaG8tc2hpYmEKZHJhZnQ6IHRydWUKLS0tCg==
+---
+title: "bieu do moc dau cho shiba"
+date: 2026-12-11T00:03:50+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035CLAlWYq46sG1BROnEe0.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035CLAlWYq46sG1BROnEe0.jpg"]
+slug: bieu-do-moc-dau-cho-shiba
+draft: true
+---
