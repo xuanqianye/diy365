@@ -1,10 +1,10 @@
 ---
 title: "bieu do moc len nhan vat sanrio doraemon"
-date: 2026-12-11T11:25:50+08:00
+date: 2026-12-11T11:36:19+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035Cc1zKt5dVxU6HON7sxX.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035Cc1zKt5dVxU6HON7sxX.jpg", "https://pic1.imgdd.cc/i/035Cc21FQHTsJiBt0nZxDl.jpg", "https://pic1.imgdd.cc/i/035Cc22WlxeGvYCW7QYyTU.jpg", "https://pic1.imgdd.cc/i/035Cc24if11FgMlfl9JVcI.jpg", "https://pic1.imgdd.cc/i/035Cc26CIISDRsd3R4dhTr.jpg", "https://pic1.imgdd.cc/i/035Cc27jd0KjRRt0KFeg2R.jpg", "https://pic1.imgdd.cc/i/035Cc29Av98ZCioPcxvYal.jpg", "https://pic1.imgdd.cc/i/035Cc2AXF1fcQnoKF7vIWY.jpg", "https://pic1.imgdd.cc/i/035Cc2CL9FdSojBoOMrdua.jpg", "https://pic1.imgdd.cc/i/035Cc2Ds5oIJBp4uOQflh4.jpg", "https://pic1.imgdd.cc/i/035Cc2EtYK1pB4T9u9AXuC.jpg", "https://pic1.imgdd.cc/i/035Cc2FivYPWsWNt8VoR6F.jpg", "https://pic1.imgdd.cc/i/035Cc2GgBvCVesrbqB5rID.jpg", "https://pic1.imgdd.cc/i/035Cc2Hgg8izA83QyxO6TJ.jpg", "https://pic1.imgdd.cc/i/035Cc2IqiTjFPHJ6SOvAdK.jpg", "https://pic1.imgdd.cc/i/035Cc2JxjJW6E8eiIzxUei.jpg", "https://pic1.imgdd.cc/i/035Cc2KxX9ytknC4WMDExE.jpg", "https://pic1.imgdd.cc/i/035Cc2MDo8kpFCZnjscM8O.jpg", "https://pic1.imgdd.cc/i/035Cc2Nbaeeu1pqdRHr3iV.jpg", "https://pic1.imgdd.cc/i/035Cc2OtclW35AJJYob6s0.jpg", "https://pic1.imgdd.cc/i/035Cc2QGcwSgVUTgXb4Sxt.jpg", "https://pic1.imgdd.cc/i/035Cc2RYkzYOdSir9Ny4Gr.jpg", "https://pic1.imgdd.cc/i/035Cc2TJjjCfOfaP8hecJy.jpg", "https://pic1.imgdd.cc/i/035Cc2Udoj4uWUofYiMcZ0.jpg", "https://pic1.imgdd.cc/i/035Cc2Vufy5rrUCfx6YjJk.jpg", "https://pic1.imgdd.cc/i/035Cc2XNWegDV3G0lPgcnv.jpg", "https://pic1.imgdd.cc/i/035Cc2YlPT3SawVYOgtyUU.jpg", "https://pic1.imgdd.cc/i/035Cc2aEY862gD9zuTIzgT.jpg", "https://pic1.imgdd.cc/i/035Cc2bocFz6nmtDa0nFYe.jpg", "https://pic1.imgdd.cc/i/035Cc2d9ZSyghpjwE299UC.jpg", "https://pic1.imgdd.cc/i/035Cc2eNnfd2AwELRGgnQG.jpg", "https://pic1.imgdd.cc/i/035Cc2fXkEobtR8KVmIe6q.jpg"]
 slug: bieu-do-moc-len-nhan-vat-sanrio-doraemon
-draft: true
+draft: false
 ---

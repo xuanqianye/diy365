@@ -1,10 +1,10 @@
 ---
 title: "bieu do moc len nang tien ca"
-date: 2026-12-11T11:25:50+08:00
+date: 2026-12-11T11:36:19+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035CbzZzLnYG1PB2yzfRY0.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035CbzZzLnYG1PB2yzfRY0.jpg", "https://pic1.imgdd.cc/i/035Cbzaz3hASanjFEfmxOs.jpg", "https://pic1.imgdd.cc/i/035CbzcG0qLf6BVfaPaW6M.jpg", "https://pic1.imgdd.cc/i/035CbzdLfJOF183mk28HCn.jpg", "https://pic1.imgdd.cc/i/035CbzeJoKxGOPbUyVn5xu.jpg", "https://pic1.imgdd.cc/i/035CbzfVhaoi0S4KcaAEyQ.jpg", "https://pic1.imgdd.cc/i/035Cbzgl6AkBJMH4s7wfBZ.jpg", "https://pic1.imgdd.cc/i/035CbzhuMSSRLtfnFGRrEt.jpg", "https://pic1.imgdd.cc/i/035CbzixNLpDoJz7zq2E4P.jpg", "https://pic1.imgdd.cc/i/035Cbzk71m5oKvwHwYDlAr.jpg", "https://pic1.imgdd.cc/i/035CbzlIukNtSihEWvUuSw.jpg", "https://pic1.imgdd.cc/i/035CbzmtrHnU4HVG0kxtag.jpg", "https://pic1.imgdd.cc/i/035Cbzo7IydAUrkwa95BFO.jpg", "https://pic1.imgdd.cc/i/035CbzpT2d5wkcWYRqpBzz.jpg", "https://pic1.imgdd.cc/i/035Cbzqejl7KFEXfnU3Bq0.jpg", "https://pic1.imgdd.cc/i/035CbzsFUIOi2Je6649oma.jpg", "https://pic1.imgdd.cc/i/035CbztYgmeUt72fC8vn0P.jpg", "https://pic1.imgdd.cc/i/035CbzuryxOYZDJ91FSlap.jpg", "https://pic1.imgdd.cc/i/035CbzvuoL4pnDdhPf2tSS.jpg", "https://pic1.imgdd.cc/i/035CbzxeQhtYKcetIp0o7V.jpg", "https://pic1.imgdd.cc/i/035CbzzKdMWKAdABi6f9Ng.jpg", "https://pic1.imgdd.cc/i/035Cc00ZLrrtakwrSsjK3T.jpg", "https://pic1.imgdd.cc/i/035Cc01u6kZF6rtIAqTXlu.jpg", "https://pic1.imgdd.cc/i/035Cc02zT0CLfzLH3fFSvd.jpg", "https://pic1.imgdd.cc/i/035Cc04HzUVeCUhUPYmBWv.jpg", "https://pic1.imgdd.cc/i/035Cc05bU3v3if3b7EwLGz.jpg", "https://pic1.imgdd.cc/i/035Cc07ErV8mzmCtS7nI0u.jpg", "https://pic1.imgdd.cc/i/035Cc090iss8VaT6ZFRGLI.jpg", "https://pic1.imgdd.cc/i/035Cc0AY3MdKqyQF23oa7W.jpg", "https://pic1.imgdd.cc/i/035Cc0BpV9Lo2dhylrpoue.jpg", "https://pic1.imgdd.cc/i/035Cc0DS0GGCdlPnjjaklE.jpg", "https://pic1.imgdd.cc/i/035Cc0F8tbjgeH0blskABu.jpg"]
 slug: bieu-do-moc-len-nang-tien-ca
-draft: true
+draft: false
 ---
