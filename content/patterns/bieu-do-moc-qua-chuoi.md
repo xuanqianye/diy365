@@ -1,10 +1,10 @@
 ---
 title: "bieu do moc qua chuoi"
-date: 2026-12-11T20:40:16+08:00
+date: 2026-12-11T20:51:19+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035Cp5MhDPaYM71llT1tZF.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035Cp5MhDPaYM71llT1tZF.jpg", "https://pic1.imgdd.cc/i/035Cp5QTwnmzcSl3hOfe2f.jpg"]
 slug: bieu-do-moc-qua-chuoi
-draft: true
+draft: false
 ---
