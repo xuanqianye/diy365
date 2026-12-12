@@ -1,0 +1,10 @@
+---
+title: "huong dan chi tiet cach lam bo hoa cuc hoa mi xinh xan bang kem nhung voi 6 buoc don gian tu chuan bi nguyen lieu den hoan thien"
+date: 2026-12-12T22:15:20+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035DRNXhJpUD4WGCpxSeda.webp
+pinImage: ["https://pic1.imgdd.cc/i/035DRNXhJpUD4WGCpxSeda.webp"]
+slug: huong-dan-chi-tiet-cach-lam-bo-hoa-cuc-hoa-mi-xinh
+draft: true
+---
