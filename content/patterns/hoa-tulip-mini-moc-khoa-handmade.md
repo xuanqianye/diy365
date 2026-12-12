@@ -1,10 +1,10 @@
 ---
 title: "hoa tulip mini moc khoa handmade"
-date: 2026-12-12T22:15:20+08:00
+date: 2026-12-12T22:39:12+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035DRFwrLDv86J3vrKdxNu.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035DRFwrLDv86J3vrKdxNu.jpg", "https://pic1.imgdd.cc/i/035DRG05BDq8CGT9iMJJMt.jpg"]
 slug: hoa-tulip-mini-moc-khoa-handmade
-draft: true
+draft: false
 ---
