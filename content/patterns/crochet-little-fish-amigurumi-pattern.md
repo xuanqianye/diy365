@@ -1,0 +1,10 @@
+---
+title: "crochet little fish amigurumi pattern"
+date: 2026-12-12T18:41:27+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035DM87IpkEdYEoxVZKCdJ.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035DM87IpkEdYEoxVZKCdJ.jpg", "https://pic1.imgdd.cc/i/035DM89kbkeyCw1sLkFBhH.jpg", "https://pic1.imgdd.cc/i/035DM8BpBofXfjsfsQmC16.jpg", "https://pic1.imgdd.cc/i/035DM8DVIIQD1frY349cMa.jpg", "https://pic1.imgdd.cc/i/035DM8FRgZarEkzsnJCVub.jpg", "https://pic1.imgdd.cc/i/035DM8HGN9708FVEvPWo9j.jpg", "https://pic1.imgdd.cc/i/035DM8K1Fp24UObOQkJP3S.jpg", "https://pic1.imgdd.cc/i/035DM8MJZqhkvFmCor7TYB.jpg", "https://pic1.imgdd.cc/i/035DM8NgHmDI7evZyfqp0b.jpg", "https://pic1.imgdd.cc/i/035DM8P4qW0Kl5tjqk1i4h.jpg", "https://pic1.imgdd.cc/i/035DM8RaKIKpH8z4bXvuCz.jpg", "https://pic1.imgdd.cc/i/035DM8TrlitjVL7S2aY20j.jpg", "https://pic1.imgdd.cc/i/035DM8VLaxyP22WOTLzQtF.jpg", "https://pic1.imgdd.cc/i/035DM8Whp1TsZUR6tGZDc4.jpg", "https://pic1.imgdd.cc/i/035DM8Y1bcrx7o3Xi24MGg.jpg", "https://pic1.imgdd.cc/i/035DM8aW0wdwircUlD7xmj.jpg", "https://pic1.imgdd.cc/i/035DM8bwQUlcO0UwlNqM57.jpg", "https://pic1.imgdd.cc/i/035DM8dKJOQSsg74F63Dkq.jpg", "https://pic1.imgdd.cc/i/035DM8ec99RQQ2Vc1MQ579.jpg", "https://pic1.imgdd.cc/i/035DM8frdlCEASc7yLchxM.jpg", "https://pic1.imgdd.cc/i/035DM8iILPSjSpwJPgPSKu.jpg", "https://pic1.imgdd.cc/i/035DM8jfRd2Cw854cvsteh.jpg", "https://pic1.imgdd.cc/i/035DM8lj2vsFU6xXbpf5CB.jpg", "https://pic1.imgdd.cc/i/035DM8nchpAuFq6xC8tnic.jpg", "https://pic1.imgdd.cc/i/035DM8pBP88IMMFPKS83oM.jpg", "https://pic1.imgdd.cc/i/035DM8qFbAryRypwmJhWW7.jpg", "https://pic1.imgdd.cc/i/035DM8rwsFD6ODYjpIywip.jpg", "https://pic1.imgdd.cc/i/035DM8tVTeOjCS74YrygTK.jpg", "https://pic1.imgdd.cc/i/035DM8usTsnN27xhOImzve.jpg", "https://pic1.imgdd.cc/i/035DM8w5vdtDm2xcny79gJ.jpg", "https://pic1.imgdd.cc/i/035DM8xORnyc60Tr29n0WQ.jpg", "https://pic1.imgdd.cc/i/035DM8yQIV3IP9kkVACUR0.jpg"]
+slug: crochet-little-fish-amigurumi-pattern
+draft: true
+---
