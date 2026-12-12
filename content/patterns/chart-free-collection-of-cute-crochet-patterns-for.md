@@ -1,10 +1,10 @@
 ---
 title: "chart free collection of cute crochet patterns for a wizard doll with green hat and black cat"
-date: 2026-12-12T14:13:45+08:00
+date: 2026-12-12T14:20:51+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035DFIiiZn0lUCmV1UP7ZK.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035DFIiiZn0lUCmV1UP7ZK.jpg", "https://pic1.imgdd.cc/i/035DFIlqehiY6gdxVWWvmK.jpg", "https://pic1.imgdd.cc/i/035DFIpcVaL276PI3GLEJW.jpg", "https://pic1.imgdd.cc/i/035DFIuUJMx62KS5ZIw98t.jpg", "https://pic1.imgdd.cc/i/035DFIwo5gv7Ewjweel7G6.jpg", "https://pic1.imgdd.cc/i/035DFJ08YYAoH4tfczeN2b.jpg", "https://pic1.imgdd.cc/i/035DFJ1tRY2DjEuPkfO7Ow.jpg", "https://pic1.imgdd.cc/i/035DFJ47lSHoFk9rKxEYjQ.jpg", "https://pic1.imgdd.cc/i/035DFJ91Plft9qhVSTpHCp.jpg", "https://pic1.imgdd.cc/i/035DFJDUqYxxYwnwnvGRIA.jpg", "https://pic1.imgdd.cc/i/035DFJJEeDgIb4k00iXTec.jpg", "https://pic1.imgdd.cc/i/035DFJMmMs0KBMP5QVojwU.jpg", "https://pic1.imgdd.cc/i/035DFJRTRJUzqbsEsrTpvA.jpg", "https://pic1.imgdd.cc/i/035DFJXDvam6DhO1THMoqb.jpg", "https://pic1.imgdd.cc/i/035DFJYrnOJjbuNU6tq7Lj.jpg", "https://pic1.imgdd.cc/i/035DFJanOzu8MgrmbtCrT5.jpg", "https://pic1.imgdd.cc/i/035DFJcpFIqaGYVXdNa0y7.jpg", "https://pic1.imgdd.cc/i/035DFJg83aKblHDsIqH0tO.jpg", "https://pic1.imgdd.cc/i/035DFJigeUv49T4rhTrd4N.jpg", "https://pic1.imgdd.cc/i/035DFJl9V8iu8wH21VWcag.jpg", "https://pic1.imgdd.cc/i/035DFJpTxxt4mOAwQHNjJZ.jpg", "https://pic1.imgdd.cc/i/035DFJscFABh7U2A396eHE.jpg", "https://pic1.imgdd.cc/i/035DFJwHN501ply2SnaWE1.jpg", "https://pic1.imgdd.cc/i/035DFK0fF1qsMlMwiR9Nq5.jpg", "https://pic1.imgdd.cc/i/035DFK55kM2XuT3oJ17y9A.jpg", "https://pic1.imgdd.cc/i/035DFK9hSixb3x3bmNKSsy.jpg", "https://pic1.imgdd.cc/i/035DFKCmcLqimmAqYRbaAP.jpg", "https://pic1.imgdd.cc/i/035DFKFl3OIB5a5VtV5jNC.jpg", "https://pic1.imgdd.cc/i/035DFKIcGsy9MbBdsyMdiy.jpg", "https://pic1.imgdd.cc/i/035DFKN9zOMqJVNMUQtdHV.jpg", "https://pic1.imgdd.cc/i/035DFKR0EGJxCpnjaQRwv6.jpg", "https://pic1.imgdd.cc/i/035DFKValrTrgWKJxKSGVK.jpg", "https://pic1.imgdd.cc/i/035DFKZWZKOAyXScNO7LDa.jpg"]
 slug: chart-free-collection-of-cute-crochet-patterns-for
-draft: true
+draft: false
 ---

@@ -1,10 +1,10 @@
 ---
 title: "bo suu tap mau moc tui tote va tui cuu con"
-date: 2026-12-12T14:13:45+08:00
+date: 2026-12-12T14:20:51+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035DEbfMzPdE2A3Muk4B2g.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035DEbfMzPdE2A3Muk4B2g.jpg", "https://pic1.imgdd.cc/i/035DEbicmCSEXTKP9bVNPu.jpg", "https://pic1.imgdd.cc/i/035DEblRMgrKBqnl1FNL6e.jpg", "https://pic1.imgdd.cc/i/035DEbpLPJ9QuLY0LMM0lT.jpg", "https://pic1.imgdd.cc/i/035DEbs7MWjtruf15YHTvr.jpg", "https://pic1.imgdd.cc/i/035DEbuABHv4NE9S6D1bs7.jpg", "https://pic1.imgdd.cc/i/035DEbxPTeKhZT5woblbrQ.jpg", "https://pic1.imgdd.cc/i/035DEbzsECbuuw3r7wWzrU.jpg", "https://pic1.imgdd.cc/i/035DEc1suCpgB5hCsXE4KS.jpg", "https://pic1.imgdd.cc/i/035DEc3fFm14nvq565AtFD.jpg", "https://pic1.imgdd.cc/i/035DEc53QY2cioV62xXfrU.jpg", "https://pic1.imgdd.cc/i/035DEc6lsOcduvnaCYnCkk.jpg", "https://pic1.imgdd.cc/i/035DEc9ob0bM2tdVM2g0Gd.jpg", "https://pic1.imgdd.cc/i/035DEcCHpfVQlB9kKvxHOK.jpg", "https://pic1.imgdd.cc/i/035DEcFDvfFkPsCADhcx8y.jpg", "https://pic1.imgdd.cc/i/035DEcKkBQY0lSM7fy5WnC.jpg", "https://pic1.imgdd.cc/i/035DEcMJT01PhLfgnRmMo4.jpg", "https://pic1.imgdd.cc/i/035DEcP7Z7MDgATs3eUMQi.jpg", "https://pic1.imgdd.cc/i/035DEcRPmnMajCZjW7qjMA.jpg", "https://pic1.imgdd.cc/i/035DEcUsR98QmAmzms3nv0.jpg", "https://pic1.imgdd.cc/i/035DEcXR2Pgru0DauaEhHt.jpg", "https://pic1.imgdd.cc/i/035DEcaJEZ1cfxUpRNMLpW.jpg", "https://pic1.imgdd.cc/i/035DEcd5y7iPGgeynBn6sB.jpg", "https://pic1.imgdd.cc/i/035DEch8yn7vuPhq0AeAz0.jpg", "https://pic1.imgdd.cc/i/035DEckE2VAIciUzri32Yk.jpg", "https://pic1.imgdd.cc/i/035DEcqBCFrQ1MU1tIGase.jpg", "https://pic1.imgdd.cc/i/035DEctq2CqBCOPtun4zl3.jpg", "https://pic1.imgdd.cc/i/035DEcwHK0UZRQcIFEP7fE.jpg", "https://pic1.imgdd.cc/i/035DEd12yoOHzEe0ELosLQ.jpg", "https://pic1.imgdd.cc/i/035DEd42BsBJHR6TGEd1za.jpg", "https://pic1.imgdd.cc/i/035DEd6o2y1ZWHnEG0RSFo.jpg", "https://pic1.imgdd.cc/i/035DEd9BpWdmErwgTZHRFi.jpg"]
 slug: bo-suu-tap-mau-moc-tui-tote-va-tui-cuu-con
-draft: true
+draft: false
 ---
