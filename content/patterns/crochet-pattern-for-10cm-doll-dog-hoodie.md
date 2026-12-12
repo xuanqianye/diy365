@@ -1,10 +1,10 @@
 ---
 title: "crochet pattern for 10cm doll dog hoodie"
-date: 2026-12-12T18:41:27+08:00
+date: 2026-12-12T18:50:14+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
 cover: https://pic1.imgdd.cc/i/035DMCqEkAm62OwBCB8QDM.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035DMCqEkAm62OwBCB8QDM.jpg", "https://pic1.imgdd.cc/i/035DMCr8zWApWWViwW6NNB.jpg", "https://pic1.imgdd.cc/i/035DMCs8gw9zVodTZhv62f.jpg", "https://pic1.imgdd.cc/i/035DMCtJ7iy0M1ohpEu402.jpg", "https://pic1.imgdd.cc/i/035DMCuPG9QKuVxVXNpe9O.jpg", "https://pic1.imgdd.cc/i/035DMCvsbMIVBDVaCqie1R.jpg", "https://pic1.imgdd.cc/i/035DMCxAR8xu9gAREX4OXy.jpg", "https://pic1.imgdd.cc/i/035DMCyaeoaEpZk30CfjrF.jpg", "https://pic1.imgdd.cc/i/035DMCzdxt5WoQjPODvZYh.jpg", "https://pic1.imgdd.cc/i/035DMD1SqUyrwWZb53GX3z.jpg", "https://pic1.imgdd.cc/i/035DMD2nDVoZlvygCqFlhL.jpg", "https://pic1.imgdd.cc/i/035DMD4YynYHXY6XUxhDgt.jpg", "https://pic1.imgdd.cc/i/035DMD5Zf7dSGPStRrufyc.jpg", "https://pic1.imgdd.cc/i/035DMD6a9ACeLkSssJ7Z9g.jpg", "https://pic1.imgdd.cc/i/035DMD80YnbvOJ9TNVSXla.jpg", "https://pic1.imgdd.cc/i/035DMD8y7a8U7yJ91DGIdE.jpg", "https://pic1.imgdd.cc/i/035DMDAfz39UE4lBMxdCsb.jpg", "https://pic1.imgdd.cc/i/035DMDBhdrFdBXvdqub2aM.jpg", "https://pic1.imgdd.cc/i/035DMDDoYL3PDMZTnoX2pq.jpg", "https://pic1.imgdd.cc/i/035DMDEns7CXnjMTWPCBEJ.jpg", "https://pic1.imgdd.cc/i/035DMDG8L2lGe0DeIa5Hdp.jpg", "https://pic1.imgdd.cc/i/035DMDHQT7x8Z0xwBxdFWV.jpg", "https://pic1.imgdd.cc/i/035DMDJ02r2mBg2gp58Bty.jpg", "https://pic1.imgdd.cc/i/035DMDK1nWLypUvkqUjrlw.jpg", "https://pic1.imgdd.cc/i/035DMDLd21EOlGoArhhWpy.jpg", "https://pic1.imgdd.cc/i/035DMDMisNcoPxzNCDrxOs.jpg", "https://pic1.imgdd.cc/i/035DMDOY9T2Sj49kEw9n5y.jpg", "https://pic1.imgdd.cc/i/035DMDQBEcFzUtCfmkDPLt.jpg", "https://pic1.imgdd.cc/i/035DMDSILXz6Xk5YFRiQJo.jpg", "https://pic1.imgdd.cc/i/035DMDTRtZrGO3rQIoDvPA.jpg", "https://pic1.imgdd.cc/i/035DMDUe4qqoB8D1Sz6eAk.jpg", "https://pic1.imgdd.cc/i/035DMDVcK0JZI6P0wEODRl.jpg", "https://pic1.imgdd.cc/i/035DMDWbXSosr8321Gqf7h.jpg", "https://pic1.imgdd.cc/i/035DMDXjj8VnYJNC9CQg7f.jpg"]
 slug: crochet-pattern-for-10cm-doll-dog-hoodie
-draft: true
+draft: false
 ---
