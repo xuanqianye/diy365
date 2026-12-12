@@ -1,0 +1,10 @@
+---
+title: "crochet birthday cake amigurumi collection"
+date: 2026-12-12T17:34:00+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "Vietnamese"]
+cover: https://pic1.imgdd.cc/i/035DK2IsD94OLuyYZBTZia.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035DK2IsD94OLuyYZBTZia.jpg", "https://pic1.imgdd.cc/i/035DK2KOlsNxklCeg0KeZ2.jpg", "https://pic1.imgdd.cc/i/035DK2NwscgqVV1UknmhWn.jpg", "https://pic1.imgdd.cc/i/035DK2QnbzLquTr0xQL8p7.jpg", "https://pic1.imgdd.cc/i/035DK2STciEfYXljUgGizd.jpg", "https://pic1.imgdd.cc/i/035DK2Vyu9sJc8vzgR44rG.jpg", "https://pic1.imgdd.cc/i/035DK2YuDdY1WPzqsBNKa3.jpg", "https://pic1.imgdd.cc/i/035DK2b9VzxTtNqWVT2Qj4.jpg", "https://pic1.imgdd.cc/i/035DK39QyLilGIoDgM4aOU.jpg", "https://pic1.imgdd.cc/i/035DK3O8DWvzPCqEnaTnwz.jpg", "https://pic1.imgdd.cc/i/035DK3TGgZLIkwJ3TIUELz.jpg", "https://pic1.imgdd.cc/i/035DK3XVgaxRYsiINSmoBi.jpg", "https://pic1.imgdd.cc/i/035DK3b7hNFscytCvUHTCU.jpg", "https://pic1.imgdd.cc/i/035DK3eGYYNIx5wD2m4GZr.jpg", "https://pic1.imgdd.cc/i/035DK3fucR7YZRziMXeZgq.jpg", "https://pic1.imgdd.cc/i/035DK3hwN3TIRrxUdURWpB.jpg", "https://pic1.imgdd.cc/i/035DK3jJ4yiTCHNjlLQdS9.jpg", "https://pic1.imgdd.cc/i/035DK3mkkllYoYWUjGjxuz.jpg", "https://pic1.imgdd.cc/i/035DK3oDzo6tLYqlMgya9j.jpg", "https://pic1.imgdd.cc/i/035DK3qsLskt8FYkGk5YVO.jpg", "https://pic1.imgdd.cc/i/035DK3tzSQTeMlRcSWKbCS.jpg", "https://pic1.imgdd.cc/i/035DK44CacEnlknz9AjaRJ.jpg", "https://pic1.imgdd.cc/i/035DK49BtTWzDsGmooo0Gk.jpg", "https://pic1.imgdd.cc/i/035DK4Cpr8G4EBKilnjx0v.jpg", "https://pic1.imgdd.cc/i/035DK4FO45xJT7KG2v55xq.jpg", "https://pic1.imgdd.cc/i/035DK4I9dBHpN0vRgltY73.jpg", "https://pic1.imgdd.cc/i/035DK4KM0PKbot6wKS0ArT.jpg", "https://pic1.imgdd.cc/i/035DK4MqVh3ZnbbALhGV0n.jpg", "https://pic1.imgdd.cc/i/035DK4Ou6sj21LgG7yZzBM.jpg", "https://pic1.imgdd.cc/i/035DK4R6O3YOKfMJmPCgYB.jpg", "https://pic1.imgdd.cc/i/035DK4SyaN16ObCZWRfLOR.jpg", "https://pic1.imgdd.cc/i/035DK4Va6hbWCYU8phkApF.jpg"]
+slug: crochet-birthday-cake-amigurumi-collection
+draft: true
+---
