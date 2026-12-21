@@ -1,0 +1,10 @@
+---
+title: "amigurumi groom doll benjamin in formal suit and hat with pink tie and bouquet"
+date: 2026-12-21T19:11:03+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "English"]
+cover: https://pic1.imgdd.cc/i/035IU2UAhHdhPBdR26rgRS.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035IU2UAhHdhPBdR26rgRS.jpg", "https://pic1.imgdd.cc/i/035IU2Unmz6p08S8xnM7Oy.jpg", "https://pic1.imgdd.cc/i/035IU2VRMlFC1YzvgjOAnd.jpg", "https://pic1.imgdd.cc/i/035IU2W3xxg7GOWuRF2BzP.jpg", "https://pic1.imgdd.cc/i/035IU2WkxQJ74desCUIY9u.jpg", "https://pic1.imgdd.cc/i/035IU2XNGMn5ZTxZMgvccK.jpg", "https://pic1.imgdd.cc/i/035IU2Y4FmH3oRQqOGXC2O.jpg", "https://pic1.imgdd.cc/i/035IU2YgGytYk64nDLFpiu.jpg", "https://pic1.imgdd.cc/i/035IU2ZLDD0Vm22S6mu8z1.jpg", "https://pic1.imgdd.cc/i/035IU2a0Lr5fHQFnjMLMlC.jpg", "https://pic1.imgdd.cc/i/035IU2au0hQZ4nJWdJT1pc.jpg", "https://pic1.imgdd.cc/i/035IU2dFeABKI3glUWSH5w.jpg", "https://pic1.imgdd.cc/i/035IU2e08yGwVU9gGkt5rX.jpg", "https://pic1.imgdd.cc/i/035IU2eby1JVci2Jlugbo6.jpg", "https://pic1.imgdd.cc/i/035IU2fDUq1oULo24GwzPG.jpg", "https://pic1.imgdd.cc/i/035IU2foXIKcNFd0fHPhmY.jpg", "https://pic1.imgdd.cc/i/035IU2hGJq2yI8nJ5LeT6r.jpg", "https://pic1.imgdd.cc/i/035IU2nV1Kx1rxPXyC9C4C.jpg", "https://pic1.imgdd.cc/i/035IU2oxy62wNf6zG1pnC5.jpg", "https://pic1.imgdd.cc/i/035IU2qIF8HjKQ9sUobGzb.jpg", "https://pic1.imgdd.cc/i/035IU2qvokrJwpostrCAXo.jpg", "https://pic1.imgdd.cc/i/035IU2rYEJ2kRsKvJHh4eC.jpg", "https://pic1.imgdd.cc/i/035IU2s9YilCoEvvIHXJx3.jpg", "https://pic1.imgdd.cc/i/035IU2sw6Vrj8NFriEftpV.jpg", "https://pic1.imgdd.cc/i/035IU2uCxvlubNqVakhhQy.jpg", "https://pic1.imgdd.cc/i/035IU2v3zinPHzaS4CDZgG.jpg", "https://pic1.imgdd.cc/i/035IU2vm9aBm2bUedYkdGd.jpg", "https://pic1.imgdd.cc/i/035IU2wmpzmGnbjUeYIe8P.jpg", "https://pic1.imgdd.cc/i/035IU2xT8v8kMLXGbbotfi.jpg", "https://pic1.imgdd.cc/i/035IU2yAoTc2ckhvM35Ic9.jpg", "https://pic1.imgdd.cc/i/035IU2ykyiSa6QNaMgFDkw.jpg", "https://pic1.imgdd.cc/i/035IU30caWXyYJIyMCePzw.jpg"]
+slug: amigurumi-groom-doll-benjamin-in-formal-suit-and-h
+draft: true
+---
