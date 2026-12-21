@@ -1,0 +1,10 @@
+---
+title: "adorable red and white christmas elf amigurumi doll crochet pattern with hood bell hat and puff stitch details"
+date: 2026-12-21T12:54:18+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "English"]
+cover: https://pic1.imgdd.cc/i/035ILcgD8QpNJFNmdDuuZR.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035ILcgD8QpNJFNmdDuuZR.jpg", "https://pic1.imgdd.cc/i/035ILcgpjinqBnIPwyFg6m.jpg", "https://pic1.imgdd.cc/i/035ILchN4Ws5VPBMAkU8Jo.jpg", "https://pic1.imgdd.cc/i/035ILchvHtBTD2DYVGr3Yh.jpg", "https://pic1.imgdd.cc/i/035ILciRwoUq4HHrrvMHcW.jpg", "https://pic1.imgdd.cc/i/035ILcj6OvzfljdhOfsh30.jpg", "https://pic1.imgdd.cc/i/035ILcjdjy5AHmrc9rx4GF.jpg", "https://pic1.imgdd.cc/i/035ILckK8negJ5qyvpN31q.jpg", "https://pic1.imgdd.cc/i/035ILcl1E46T6pw7n1RZ25.jpg", "https://pic1.imgdd.cc/i/035ILcldRZqP6VlHevidaR.jpg", "https://pic1.imgdd.cc/i/035ILcmKQj5Kw70rpfbuA7.jpg", "https://pic1.imgdd.cc/i/035ILcn03HsWCiAeYtesLd.jpg", "https://pic1.imgdd.cc/i/035ILcnaJhlSulKQizL4xA.jpg", "https://pic1.imgdd.cc/i/035ILcoJRuCDuOdb8HCyrZ.jpg", "https://pic1.imgdd.cc/i/035ILcowLPROzOm9kKPaKs.jpg", "https://pic1.imgdd.cc/i/035ILcrKnxVw7NZhZe1Kwh.jpg", "https://pic1.imgdd.cc/i/035ILcrusNzHLn3LqrfmKy.jpg", "https://pic1.imgdd.cc/i/035ILcsTy4ZWA3Krn5Dokt.jpg", "https://pic1.imgdd.cc/i/035ILctArHPYCEeeqGTVUJ.jpg", "https://pic1.imgdd.cc/i/035ILctpVcIJTyE723EAMW.jpg", "https://pic1.imgdd.cc/i/035ILcuNijg7wdh8xlvgmX.jpg", "https://pic1.imgdd.cc/i/035ILcuw29oGCPB5elhi51.jpg", "https://pic1.imgdd.cc/i/035ILcvg93VUiO8vy4hwaX.jpg", "https://pic1.imgdd.cc/i/035ILcwJWfJCXCco2UlGcT.jpg", "https://pic1.imgdd.cc/i/035ILcx24UWYVX9y7hnidV.jpg", "https://pic1.imgdd.cc/i/035ILcxgiqZgaHAR9vrHzb.jpg", "https://pic1.imgdd.cc/i/035ILcyMpffbaoDFV1k4aE.jpg", "https://pic1.imgdd.cc/i/035ILcyzvHehKJERKYBSYP.jpg", "https://pic1.imgdd.cc/i/035ILd0BWW8TWhmrqxmUhB.jpg", "https://pic1.imgdd.cc/i/035ILd0k1uJKo4MmpQVtRD.jpg", "https://pic1.imgdd.cc/i/035ILd1MFCQsLQWyQHqXHc.jpg", "https://pic1.imgdd.cc/i/035ILd21ZbRh4IpRqI3KEa.jpg"]
+slug: adorable-red-and-white-christmas-elf-amigurumi-dol
+draft: true
+---
