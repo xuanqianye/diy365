@@ -1,10 +1,10 @@
 ---
 title: "amigurumi patterns for mushroom chestnut bear and dog"
-date: 2026-12-22T20:31:21+08:00
+date: 2026-12-22T20:43:51+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "English"]
 cover: https://pic1.imgdd.cc/i/035J5bc1XXTZ5YgNOfzr9q.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035J5bc1XXTZ5YgNOfzr9q.jpg", "https://pic1.imgdd.cc/i/035J5bqesxb7rjTKTIDCqB.jpg", "https://pic1.imgdd.cc/i/035J5c4gnTyesvcG99UuRt.jpg", "https://pic1.imgdd.cc/i/035J5c8lMy5HcaZKG6V2j5.jpg", "https://pic1.imgdd.cc/i/035J5cAvnFyHCab8k1cgNS.jpg", "https://pic1.imgdd.cc/i/035J5cCSw2FdFZ3UUd0vOq.jpg", "https://pic1.imgdd.cc/i/035J5cIB4sE9xwauA1iAIi.jpg", "https://pic1.imgdd.cc/i/035J5cN4vOL4cqTaQrIHZ2.jpg", "https://pic1.imgdd.cc/i/035J5cTIeiBuuQX65ofqxl.jpg", "https://pic1.imgdd.cc/i/035J5cbNDGrRhpyKZBv0Dn.jpg", "https://pic1.imgdd.cc/i/035J5cidxXuuyJRSovaSLf.jpg", "https://pic1.imgdd.cc/i/035J5ct5iYo7gCIXK4KjGX.jpg", "https://pic1.imgdd.cc/i/035J5d6HNfuzkN6AT9TKuI.jpg", "https://pic1.imgdd.cc/i/035J5dD8aSLJFC4pgomVvs.jpg", "https://pic1.imgdd.cc/i/035J5dEuw2cltWWxBzhO49.jpg", "https://pic1.imgdd.cc/i/035J5dGUDYCMGTh324fRZe.jpg", "https://pic1.imgdd.cc/i/035J5dILXMtV7LzFiKP2Zo.jpg", "https://pic1.imgdd.cc/i/035J5dJQDJjYSkggyr28H5.jpg", "https://pic1.imgdd.cc/i/035J5dKdxSwFM8xn2wGf2q.jpg", "https://pic1.imgdd.cc/i/035J5dLXcKzmZ1ZJNG1o42.jpg", "https://pic1.imgdd.cc/i/035J5dN7OGRVZVzCZkTJRb.jpg", "https://pic1.imgdd.cc/i/035J5dQmW8xfIoLQCuliYK.jpg", "https://pic1.imgdd.cc/i/035J5dWPaxK7cc6Pd8bYYB.jpg", "https://pic1.imgdd.cc/i/035J5dYgSASUQUHm869LVI.jpg", "https://pic1.imgdd.cc/i/035J5ddbTJSM36ohoPkKrs.jpg", "https://pic1.imgdd.cc/i/035J5desp14mYoOeAjvOjZ.jpg", "https://pic1.imgdd.cc/i/035J5dhIjzZMDdyV8CFsTX.jpg", "https://pic1.imgdd.cc/i/035J5dikWYdTkb1toMkWkc.jpg", "https://pic1.imgdd.cc/i/035J5dn380He7A004fpiEl.jpg", "https://pic1.imgdd.cc/i/035J5dtXuygVHVec4Hvjr2.jpg", "https://pic1.imgdd.cc/i/035J5dwzb2kvLwCaR6zUZg.jpg", "https://pic1.imgdd.cc/i/035J5e4Rwha42K54UcyHsP.jpg", "https://pic1.imgdd.cc/i/035J5e9uywiNoYGIjjV2fe.jpg", "https://pic1.imgdd.cc/i/035J5eDmmU9WSd8uWOmuaW.jpg"]
 slug: amigurumi-patterns-for-mushroom-chestnut-bear-and-
-draft: true
+draft: false
 ---
