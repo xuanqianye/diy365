@@ -1,10 +1,10 @@
 ---
 title: "christmas wreath with reindeer and ornaments crochet pattern by rnata detailed step by step instructions for creating festive holiday decora"
-date: 2026-12-26T14:33:46+08:00
+date: 2026-12-26T14:40:51+08:00
 categories: ["Amigurumi"]
 tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "English"]
 cover: https://pic1.imgdd.cc/i/035LDUxvEm6PUJ3SY53H0e.jpg
 pinImage: ["https://pic1.imgdd.cc/i/035LDUxvEm6PUJ3SY53H0e.jpg", "https://pic1.imgdd.cc/i/035LDV6bQTXL0wM88JwyfB.jpg", "https://pic1.imgdd.cc/i/035LDVEA0X55kOiwgxuf3V.jpg", "https://pic1.imgdd.cc/i/035LDVLMB7PRev9uGayU4A.jpg", "https://pic1.imgdd.cc/i/035LDVNH6Ldnbsci6bJEuX.jpg", "https://pic1.imgdd.cc/i/035LDVQH5pFYIkKXPwONjn.jpg", "https://pic1.imgdd.cc/i/035LDVVkKJWLG0NpY8aX5j.jpg", "https://pic1.imgdd.cc/i/035LDVXvp4NiNBmozPQNEE.jpg", "https://pic1.imgdd.cc/i/035LDVakzY3cYRKALPrXaX.jpg", "https://pic1.imgdd.cc/i/035LDVfkCetvvPS6XQEpe5.jpg", "https://pic1.imgdd.cc/i/035LDVsxiTENtvDdXn3nuU.jpg", "https://pic1.imgdd.cc/i/035LDW02BKjKfX47WfTeBb.jpg", "https://pic1.imgdd.cc/i/035LDW8nXEtLJvXAmvBrlF.jpg", "https://pic1.imgdd.cc/i/035LDWNP7nZdFD7SZJW076.jpg", "https://pic1.imgdd.cc/i/035LDWWLOwXjLzcXE7dLv0.jpg", "https://pic1.imgdd.cc/i/035LDWcLlx4PUBKJRHUn3w.jpg", "https://pic1.imgdd.cc/i/035LDWjlaXa2Ifp4Iosh8R.jpg", "https://pic1.imgdd.cc/i/035LDWrBV1TJqECw9J6EQr.jpg", "https://pic1.imgdd.cc/i/035LDWtEbxUDq1sEcI0mLF.jpg", "https://pic1.imgdd.cc/i/035LDX4T6ULcqZmqEUtuTm.jpg", "https://pic1.imgdd.cc/i/035LDXFTB1ge4vxClJgs3j.jpg", "https://pic1.imgdd.cc/i/035LDXUQP2Ye0h6eOcokmU.jpg", "https://pic1.imgdd.cc/i/035LDXeBT0lTaG3m8qbb5q.jpg", "https://pic1.imgdd.cc/i/035LDXoD68Pt3CtICiEXSR.jpg", "https://pic1.imgdd.cc/i/035LDXvp5puFQM7xHETPfL.jpg", "https://pic1.imgdd.cc/i/035LDY5UzIh5pfazDAyZQc.jpg", "https://pic1.imgdd.cc/i/035LDYAutyo6v453ueCrJ7.jpg", "https://pic1.imgdd.cc/i/035LDYOcdO6cNc6r3cEvv2.jpg", "https://pic1.imgdd.cc/i/035LDYRyezT9Fp6G6Z2Sgd.jpg", "https://pic1.imgdd.cc/i/035LDYWYQMe2cf8sMR8rZV.jpg"]
 slug: christmas-wreath-with-reindeer-and-ornaments-croch
-draft: true
+draft: false
 ---
