@@ -1,0 +1,10 @@
+---
+title: "christmas nativity amigurumi set pattern angel baby jesus mary joseph donkey and sheep crochet dolls"
+date: 2026-12-26T10:52:40+08:00
+categories: ["Amigurumi"]
+tags: ["Amigurumi", "Crochet", "DIY", "Pattern", "Handmade", "English"]
+cover: https://pic1.imgdd.cc/i/035L9GC1CDLXAC1BdUZCJ3.jpg
+pinImage: ["https://pic1.imgdd.cc/i/035L9GC1CDLXAC1BdUZCJ3.jpg", "https://pic1.imgdd.cc/i/035L9GChPO0j1oAs0reazW.jpg", "https://pic1.imgdd.cc/i/035L9GDJE8A68wsNXEXQF3.jpg", "https://pic1.imgdd.cc/i/035L9GDzR5dZoC4jn4taXx.jpg", "https://pic1.imgdd.cc/i/035L9GEd0vyTLrHmd8l4iW.jpg", "https://pic1.imgdd.cc/i/035L9GFGslJJHqS538rxor.jpg", "https://pic1.imgdd.cc/i/035L9GFv8xpLvQ2MOevwSe.jpg", "https://pic1.imgdd.cc/i/035L9GGX9yFhKiiHHxNh0i.jpg", "https://pic1.imgdd.cc/i/035L9GHMKxPajOWY1j1Egq.jpg", "https://pic1.imgdd.cc/i/035L9GHwtFSjUWYS3tf3qy.jpg", "https://pic1.imgdd.cc/i/035L9GIYQPUvlOR9rKZxS5.jpg", "https://pic1.imgdd.cc/i/035L9GJ7iDWoU76PntEws0.jpg", "https://pic1.imgdd.cc/i/035L9GJieYqouQoRsGcjls.jpg", "https://pic1.imgdd.cc/i/035L9GKQiTMmyGVAqFxLZd.jpg", "https://pic1.imgdd.cc/i/035L9GL0sYKiswmdnUjb0y.jpg", "https://pic1.imgdd.cc/i/035L9GLjKhuc1ssNuJS92z.jpg", "https://pic1.imgdd.cc/i/035L9GMPjYCqzAm2TdnYrX.jpg", "https://pic1.imgdd.cc/i/035L9GN3PZ2YVXv5hDJBHS.jpg", "https://pic1.imgdd.cc/i/035L9GNqFYouaDNU5YMdDt.jpg", "https://pic1.imgdd.cc/i/035L9GOWYGbpmX9P2Je6Rj.jpg", "https://pic1.imgdd.cc/i/035L9GPHjUH3eRlUsgkes9.jpg", "https://pic1.imgdd.cc/i/035L9GPtSTKoUXss3fU1s9.jpg", "https://pic1.imgdd.cc/i/035L9GQSqX5HFyPIBQIR0r.jpg", "https://pic1.imgdd.cc/i/035L9GR28LseqnnFVBDTID.jpg", "https://pic1.imgdd.cc/i/035L9GRfhw2hXgpe5HqF5B.jpg", "https://pic1.imgdd.cc/i/035L9GSJU4LoIJYTcLo9Iw.jpg", "https://pic1.imgdd.cc/i/035L9GSy1vA7T6IqUaLj7B.jpg", "https://pic1.imgdd.cc/i/035L9GTaXH50dPvadGOVx5.jpg", "https://pic1.imgdd.cc/i/035L9GUDQgKaqdRZha3Y8W.jpg", "https://pic1.imgdd.cc/i/035L9GUrn7ERsZZ3zfRxLy.jpg", "https://pic1.imgdd.cc/i/035L9GVYO4H6NfQOVbYQap.jpg", "https://pic1.imgdd.cc/i/035L9GWD2QO6x0s9eSlLlm.jpg"]
+slug: christmas-nativity-amigurumi-set-pattern-angel-bab
+draft: true
+---
